@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 217,
-      "count_30d": 813,
+      "count_7d": 149,
+      "count_30d": 787,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 361,
-      "count_30d": 1370,
+      "count_7d": 287,
+      "count_30d": 1340,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 499,
-      "count_30d": 1699,
+      "count_7d": 281,
+      "count_30d": 1691,
       "kev_count": 32,
       "top": [
         {
@@ -1851,6 +1851,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-141291",
+          "title": "When a sign-in or registration request failed, Postiz sent the error message…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T00:18:10.267+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.2,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-109490",
           "title": "Improper neutralization of input during web page generation ('cross-site…",
           "score": 8,
@@ -2021,6 +2055,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-140388",
+          "title": "phpMyFAQ before 4.1.12 contains a stored cross-site scripting vulnerability…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T00:18:03.617+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-115901",
           "title": "Exploitation requires an identity admitted to a configured trusted IdP…",
           "score": 8,
@@ -2155,81 +2223,13 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-120674",
-          "title": "Joomla! Core - [20261104] - Core - XSS in com_finder search view in Joomla…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-25T03:18:50.9+09:00",
-          "poc_count": 0,
-          "epss": 0.0067,
-          "epss_percentile": 0.53,
-          "cvss": 8.6,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-136128",
-          "title": "WPC Linked Variation plugin for WordPress, all versions before 4.6.1, contain a…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-24T22:17:31.607+09:00",
-          "poc_count": 0,
-          "epss": 0.0046,
-          "epss_percentile": 0.41,
-          "cvss": 8.7,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 702,
+      "count_7d": 557,
       "count_30d": 4312,
       "kev_count": 273,
       "top": [
@@ -2959,8 +2959,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 125,
-      "count_30d": 789,
+      "count_7d": 96,
+      "count_30d": 791,
       "kev_count": 28,
       "top": [
         {
@@ -3666,8 +3666,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 220,
-      "count_30d": 2618,
+      "count_7d": 189,
+      "count_30d": 2579,
       "kev_count": 463,
       "top": [
         {
@@ -4425,8 +4425,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 206,
-      "count_30d": 1060,
+      "count_7d": 175,
+      "count_30d": 1065,
       "kev_count": 14,
       "top": [
         {
@@ -5119,8 +5119,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 140,
-      "count_30d": 831,
+      "count_7d": 112,
+      "count_30d": 819,
       "kev_count": 165,
       "top": [
         {
@@ -5846,8 +5846,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 113,
-      "count_30d": 593,
+      "count_7d": 72,
+      "count_30d": 594,
       "kev_count": 33,
       "top": [
         {
@@ -6207,6 +6207,41 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-141281",
+          "title": "When publishing to WordPress, Postiz sends the post to the site's REST API with…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T00:18:09.6+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "injection",
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-109480",
           "title": "Server-side request forgery in Profile Data Roaming Service (PDRS) allows an…",
           "score": 8,
@@ -6512,48 +6547,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-135840",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Arraytics Timetics timetics…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-25T18:17:20.087+09:00",
-          "poc_count": 0,
-          "epss": 0.0033,
-          "epss_percentile": 0.27,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 369,
-      "count_30d": 2268,
+      "count_7d": 302,
+      "count_30d": 2250,
       "kev_count": 238,
       "top": [
         {
@@ -7317,7 +7318,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 1268,
-      "count_30d": 2299,
+      "count_30d": 2311,
       "kev_count": 286,
       "top": [
         {
@@ -9517,8 +9518,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 467,
-      "count_30d": 1883,
+      "count_7d": 368,
+      "count_30d": 1879,
       "kev_count": 26,
       "top": [
         {
@@ -12487,8 +12488,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 26,
-      "count_30d": 161,
+      "count_7d": 22,
+      "count_30d": 106,
       "kev_count": 141,
       "top": [
         {
