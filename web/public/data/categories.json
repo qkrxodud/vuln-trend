@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 155,
-      "count_30d": 793,
+      "count_7d": 157,
+      "count_30d": 796,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 292,
-      "count_30d": 1346,
+      "count_7d": 295,
+      "count_30d": 1352,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 287,
-      "count_30d": 1697,
+      "count_7d": 289,
+      "count_30d": 1707,
       "kev_count": 32,
       "top": [
         {
@@ -2055,6 +2055,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-128852",
+          "title": "The Web To Print Shop : uDraw WordPress plugin through 3.4.0 does not validate…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.1
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-11-25T16:17:17.19+09:00",
+          "poc_count": 0,
+          "epss": 0.0030,
+          "epss_percentile": 0.24,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-128838",
+          "title": "The ADDRESSYA WordPress plugin through 3.1.1 does not have authorisation and…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.1
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-11-25T16:17:17.07+09:00",
+          "poc_count": 0,
+          "epss": 0.0021,
+          "epss_percentile": 0.11,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-121357",
           "title": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS)…",
           "score": 8,
@@ -2155,82 +2223,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-137471",
-          "title": "SiYuan before 3.8.10 contains a cross-site scripting vulnerability where WebDAV…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.3,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 8.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-27T01:17:55.933+09:00",
-          "poc_count": 0,
-          "epss": 0.0060,
-          "epss_percentile": 0.50,
-          "cvss": 8.3,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-127303",
-          "title": "Joomla! Core - [20261123] - Core - XSS in com_associations modal in Joomla…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-25T03:18:56.917+09:00",
-          "poc_count": 0,
-          "epss": 0.0067,
-          "epss_percentile": 0.53,
-          "cvss": 8.6,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 597,
-      "count_30d": 4353,
+      "count_7d": 628,
+      "count_30d": 4403,
       "kev_count": 273,
       "top": [
         {
@@ -2959,8 +2959,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 100,
-      "count_30d": 795,
+      "count_7d": 101,
+      "count_30d": 800,
       "kev_count": 28,
       "top": [
         {
@@ -3666,8 +3666,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 192,
-      "count_30d": 2583,
+      "count_7d": 212,
+      "count_30d": 2625,
       "kev_count": 463,
       "top": [
         {
@@ -4425,8 +4425,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 185,
-      "count_30d": 1075,
+      "count_7d": 201,
+      "count_30d": 1092,
       "kev_count": 14,
       "top": [
         {
@@ -4666,6 +4666,40 @@
           "product_family": null,
           "attack_types": [
             "auth",
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-141470",
+          "title": "Mongoose is an embedded web server and network library",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T06:17:10.833+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.2,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
             "dos"
           ],
           "summary_what": null,
@@ -5079,48 +5113,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-140011",
-          "title": "permessage-deflate-ruby provides the per-message DEFLATE compression extension…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-01T07:17:31.023+09:00",
-          "poc_count": 0,
-          "epss": 0.0064,
-          "epss_percentile": 0.52,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 124,
-      "count_30d": 831,
+      "count_7d": 129,
+      "count_30d": 840,
       "kev_count": 165,
       "top": [
         {
@@ -5846,8 +5846,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 76,
-      "count_30d": 598,
+      "count_7d": 87,
+      "count_30d": 609,
       "kev_count": 33,
       "top": [
         {
@@ -6276,30 +6276,30 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-118285",
-          "title": "Server-side request forgery in Azure Machine Learning allows an authorized…",
+          "id": "CVE-2026-59041",
+          "title": "In setRequestedApplicationGrammaticalGender of…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.2,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -1.5
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 9.6, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-24T07:19:30.71+09:00",
+          "published_at": "2026-12-02T06:17:21.49+09:00",
           "poc_count": 0,
-          "epss": 0.0069,
-          "epss_percentile": 0.53,
-          "cvss": 9.6,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "3.1",
-          "severity": "CRITICAL",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
@@ -6310,34 +6310,33 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-132669",
-          "title": "Improper Access Control vulnerability in Wikimedia Foundation MediaWiki…",
+          "id": "CVE-2026-59036",
+          "title": "In postNotification of ServiceRecord.java, there is a possible permission…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -1.2
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 9.3, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-25T08:17:21.517+09:00",
+          "published_at": "2026-12-02T06:17:20.687+09:00",
           "poc_count": 0,
-          "epss": 0.0034,
-          "epss_percentile": 0.29,
-          "cvss": 9.3,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
-            "auth",
             "request_forgery"
           ],
           "summary_what": null,
@@ -6345,32 +6344,32 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-134945",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Brainstorm Force SureForms…",
+          "id": "CVE-2026-58932",
+          "title": "In multiple functions of WifiServiceImpl.java, there is a possible permission…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.0
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-26T00:17:39.147+09:00",
+          "published_at": "2026-12-02T05:19:09.573+09:00",
           "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
-          "cvss": 8.8,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
-          "product_family": "web_cms",
+          "product_family": null,
           "attack_types": [
             "request_forgery"
           ],
@@ -6379,32 +6378,32 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-134873",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Brainstorm Force CartFlows…",
+          "id": "CVE-2026-58931",
+          "title": "In updateInternal of MmsProvider.java, there is a possible permission bypass…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.0
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-26T00:17:38.907+09:00",
+          "published_at": "2026-12-02T05:19:09.463+09:00",
           "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
-          "cvss": 8.8,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
-          "product_family": "web_cms",
+          "product_family": null,
           "attack_types": [
             "request_forgery"
           ],
@@ -6413,32 +6412,32 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-135985",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in John-Michael L'Allier Create…",
+          "id": "CVE-2026-58858",
+          "title": "In sendInner of PendingIntentRecord.java, there is a possible permission bypass…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.0
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-26T00:17:45.697+09:00",
+          "published_at": "2026-12-02T05:19:08.167+09:00",
           "poc_count": 0,
-          "epss": 0.0029,
-          "epss_percentile": 0.23,
-          "cvss": 8.8,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
-          "product_family": "web_cms",
+          "product_family": null,
           "attack_types": [
             "request_forgery"
           ],
@@ -6447,32 +6446,32 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-135959",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Paul Shield Security…",
+          "id": "CVE-2026-55296",
+          "title": "In prepare_app_cache_dir of utils.cpp, there is a possible permission bypass…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.1
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-25T20:17:11.457+09:00",
+          "published_at": "2026-12-02T05:19:05.307+09:00",
           "poc_count": 0,
-          "epss": 0.0032,
-          "epss_percentile": 0.26,
-          "cvss": 8.8,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
-          "product_family": "web_cms",
+          "product_family": null,
           "attack_types": [
             "request_forgery"
           ],
@@ -6481,32 +6480,32 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-135937",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Groundhogg Groundhogg…",
+          "id": "CVE-2026-55291",
+          "title": "In multiple locations, there is a possible permission bypass due to a confused…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.1
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-25T20:17:11+09:00",
+          "published_at": "2026-12-02T05:19:04.973+09:00",
           "poc_count": 0,
-          "epss": 0.0030,
-          "epss_percentile": 0.24,
-          "cvss": 8.8,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
-          "product_family": "web_cms",
+          "product_family": null,
           "attack_types": [
             "request_forgery"
           ],
@@ -6515,32 +6514,32 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-135932",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in WP ManageNinja LLC…",
+          "id": "CVE-2026-28670",
+          "title": "In multiple locations, there is a possible permission bypass due to a confused…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.1
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-25T20:17:10.687+09:00",
+          "published_at": "2026-12-02T05:19:03.783+09:00",
           "poc_count": 0,
-          "epss": 0.0030,
-          "epss_percentile": 0.24,
-          "cvss": 8.8,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
-          "product_family": "web_cms",
+          "product_family": null,
           "attack_types": [
             "request_forgery"
           ],
@@ -6553,8 +6552,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 325,
-      "count_30d": 2287,
+      "count_7d": 350,
+      "count_30d": 2314,
       "kev_count": 238,
       "top": [
         {
@@ -12489,8 +12488,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 22,
-      "count_30d": 106,
+      "count_7d": 27,
+      "count_30d": 111,
       "kev_count": 141,
       "top": [
         {
@@ -12669,6 +12668,74 @@
             "9.4.0.029"
           ],
           "patch_url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
+        },
+        {
+          "id": "CVE-2026-128050",
+          "title": "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:18:08.283+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-125130",
+          "title": "An unauthenticated attacker could delete stored objects from a read-only…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:18:01.4+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-130477",
@@ -13079,102 +13146,34 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-95821",
-          "title": "The SOCKS5 client in subsys/net/lib/socks/socks.c passes the addresses of two…",
-          "score": 6,
+          "id": "CVE-2026-128062",
+          "title": "The default installations of Mirth Connect, Open Integration Engine, and…",
+          "score": 7,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -0.2
+            "decay": 0.0
           },
           "why_now": "CVSS 6.5, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-30T06:17:02.987+09:00",
+          "published_at": "2026-12-02T05:18:08.6+09:00",
           "poc_count": 0,
-          "epss": 0.0047,
-          "epss_percentile": 0.41,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 6.5,
           "cvss_version": "3.1",
           "severity": "MEDIUM",
           "primary_product": null,
           "product_family": "ics_iot",
           "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-104929",
-          "title": "The STM32WBA HCI driver (drivers/bluetooth/hci/hci_stm32wba.c) receives every…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.5,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 6.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-30T06:17:01.597+09:00",
-          "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
-          "cvss": 6.5,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-126088",
-          "title": "In Autonomy Logic OpenPLC Runtime versions 4.2.4 and prior, a race condition…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -1.9
-          },
-          "why_now": "CVSS 8.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-20T04:17:18.967+09:00",
-          "poc_count": 0,
-          "epss": 0.0027,
-          "epss_percentile": 0.20,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "other"
+            "auth"
           ],
           "summary_what": null,
           "fix_versions": [],
