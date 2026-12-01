@@ -73,6 +73,40 @@
     "patch_url": "https://github.com/vatesfr/xen-orchestra/commit/50166fe3a49c02069d35ba9046ca4a1f77f4e11d"
   },
   {
+    "id": "CVE-2026-61500",
+    "title": "비암호학적 난수 생성기 출력 노출로 세션 서명 키를 복구할 수 있어, 원격 공격자가 관리자 세션을 위조하고 서버 코드 설정 기능을 통해 원격…",
+    "score": 61,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.7,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-03",
+    "kev_added_at": "2026-11-30",
+    "published_at": "2026-07-14T03:16:29.903+09:00",
+    "poc_count": 0,
+    "epss": 0.023,
+    "epss_percentile": 0.83,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "HTTP File Server (HFS)",
+    "product_family": null,
+    "attack_types": [
+      "other"
+    ],
+    "summary_what": "비암호학적 난수 생성기 출력 노출로 세션 서명 키를 복구할 수 있어, 원격 공격자가 관리자 세션을 위조하고 서버 코드 설정 기능을 통해 원격 코드 실행을 할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
     "id": "CVE-2026-129243",
     "title": "서비스 보안 규칙이 접두사가 붙은 서비스 이름을 확인하지 않아, 익명 사용자가 WFS 저장 쿼리를 생성하거나 삭제할 수 있습니다",
     "score": 59,
@@ -82,7 +116,7 @@
       "epss": 0.0,
       "news": 0.0,
       "poc": 0.0,
-      "cvss": 8.8,
+      "cvss": 8.6,
       "decay": 0.0
     },
     "why_now": "CISA 악용 목록 등재",
@@ -94,17 +128,21 @@
     "poc_count": 0,
     "epss": null,
     "epss_percentile": null,
-    "cvss": 8.8,
-    "cvss_version": "4.0",
+    "cvss": 8.6,
+    "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": "GeoServer",
+    "primary_product": "Geoserver",
     "product_family": null,
     "attack_types": [
       "auth"
     ],
     "summary_what": "서비스 보안 규칙이 접두사가 붙은 서비스 이름을 확인하지 않아, 익명 사용자가 WFS 저장 쿼리를 생성하거나 삭제할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "2.27.7",
+      "2.28.6",
+      "3.0.2"
+    ],
+    "patch_url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj"
   },
   {
     "id": "CVE-2026-120705",
@@ -131,14 +169,18 @@
     "cvss": 8.6,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": "GeoServer",
+    "primary_product": "Geoserver",
     "product_family": null,
     "attack_types": [
       "injection"
     ],
     "summary_what": "인증되지 않은 공격자가 WFS 2.0 저장 질의의 ID 매개변수에 XML을 삽입해 파싱 과정에서 악용할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "2.27.7",
+      "2.28.6",
+      "3.0.2"
+    ],
+    "patch_url": "https://github.com/geoserver/geoserver/pull/9928"
   },
   {
     "id": "CVE-2026-132165",
@@ -250,6 +292,40 @@
     "summary_what": "Mitel MiCollab의 AWV 구성 요소에서 매개변수 검증이 부족해 비인증 공격자가 블라인드 명령 주입을 수행하고 시스템 권한으로 임의 명령을 실행할 수 있습니다.",
     "fix_versions": [],
     "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
+  },
+  {
+    "id": "CVE-2026-125160",
+    "title": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를…",
+    "score": 57,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.2,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 6.3,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-14",
+    "kev_added_at": "2026-11-30",
+    "published_at": "2026-11-17T20:17:25.03+09:00",
+    "poc_count": 0,
+    "epss": 0.0052,
+    "epss_percentile": 0.37,
+    "cvss": 6.3,
+    "cvss_version": "4.0",
+    "severity": "MEDIUM",
+    "primary_product": "TYPO3 CMS",
+    "product_family": null,
+    "attack_types": [
+      "info"
+    ],
+    "summary_what": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를 악용해 교차 사이트 스크립팅을 일으킬 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
   },
   {
     "id": "CVE-2026-90817",
@@ -3616,84 +3692,5 @@
     "summary_what": null,
     "fix_versions": [],
     "patch_url": "https://my.f5.com/manage/s/article/K000162605"
-  },
-  {
-    "id": "CVE-2026-98432",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: free…",
-    "score": 12,
-    "score_breakdown": {
-      "kev": 0.0,
-      "ransomware": 0.0,
-      "epss": 25.5,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -22.9
-    },
-    "why_now": "30일 내 악용 확률 상위 1%",
-    "is_kev": false,
-    "kev_ransomware": false,
-    "kev_due_date": null,
-    "kev_added_at": null,
-    "published_at": "2026-10-15T22:17:13.987+09:00",
-    "poc_count": 0,
-    "epss": 0.85,
-    "epss_percentile": 0.999,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "Linux Kernel",
-    "product_family": "os",
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "5.10.272",
-      "5.15.223",
-      "6.1.190",
-      "6.6.159",
-      "6.12.113",
-      "6.18.56",
-      "7.2.10"
-    ],
-    "patch_url": "https://git.kernel.org/stable/c/11a03ce3c4a62d84c10ccdfe47f8075006498568"
-  },
-  {
-    "id": "CVE-2026-93952",
-    "title": "VeloCloud Orchestrator (VCO) on-prem has a security issue where this issue may…",
-    "score": 12,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.3,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 10.0,
-      "decay": -47.9
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-09-25",
-    "kev_added_at": "2026-09-22",
-    "published_at": "2026-09-22T17:16:43.047+09:00",
-    "poc_count": 0,
-    "epss": 0.0090,
-    "epss_percentile": 0.57,
-    "cvss": 10.0,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "VeloCloud Orchestrator",
-    "product_family": "network",
-    "attack_types": [
-      "other"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "5.2.3.16",
-      "6.4.2.8"
-    ],
-    "patch_url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24765-security-advisory-0183"
   }
 ]

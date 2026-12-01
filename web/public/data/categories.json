@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 196,
-      "count_30d": 792,
+      "count_7d": 201,
+      "count_30d": 797,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 306,
-      "count_30d": 1315,
+      "count_7d": 319,
+      "count_30d": 1328,
       "kev_count": 313,
       "top": [
         {
@@ -809,14 +809,18 @@
           "cvss": 8.6,
           "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": "GeoServer",
+          "primary_product": "Geoserver",
           "product_family": null,
           "attack_types": [
             "injection"
           ],
           "summary_what": "인증되지 않은 공격자가 WFS 2.0 저장 질의의 ID 매개변수에 XML을 삽입해 파싱 과정에서 악용할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "2.27.7",
+            "2.28.6",
+            "3.0.2"
+          ],
+          "patch_url": "https://github.com/geoserver/geoserver/pull/9928"
         },
         {
           "id": "CVE-2026-133323",
@@ -1535,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 482,
-      "count_30d": 1682,
+      "count_7d": 486,
+      "count_30d": 1686,
       "kev_count": 32,
       "top": [
         {
@@ -2225,8 +2229,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 622,
-      "count_30d": 4232,
+      "count_7d": 632,
+      "count_30d": 4242,
       "kev_count": 273,
       "top": [
         {
@@ -2276,7 +2280,7 @@
             "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
+            "cvss": 8.6,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -2288,17 +2292,21 @@
           "poc_count": 0,
           "epss": null,
           "epss_percentile": null,
-          "cvss": 8.8,
-          "cvss_version": "4.0",
+          "cvss": 8.6,
+          "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": "GeoServer",
+          "primary_product": "Geoserver",
           "product_family": null,
           "attack_types": [
             "auth"
           ],
           "summary_what": "서비스 보안 규칙이 접두사가 붙은 서비스 이름을 확인하지 않아, 익명 사용자가 WFS 저장 쿼리를 생성하거나 삭제할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "2.27.7",
+            "2.28.6",
+            "3.0.2"
+          ],
+          "patch_url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj"
         },
         {
           "id": "CVE-2026-132165",
@@ -2951,10 +2959,44 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 103,
-      "count_30d": 767,
-      "kev_count": 27,
+      "count_7d": 109,
+      "count_30d": 773,
+      "kev_count": 28,
       "top": [
+        {
+          "id": "CVE-2026-125160",
+          "title": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.3,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-14",
+          "kev_added_at": "2026-11-30",
+          "published_at": "2026-11-17T20:17:25.03+09:00",
+          "poc_count": 0,
+          "epss": 0.0052,
+          "epss_percentile": 0.37,
+          "cvss": 6.3,
+          "cvss_version": "4.0",
+          "severity": "MEDIUM",
+          "primary_product": "TYPO3 CMS",
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를 악용해 교차 사이트 스크립팅을 일으킬 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
         {
           "id": "CVE-2023-22894",
           "title": "Strapi through 4.5.5 allows attackers (with access to the admin panel) to…",
@@ -2990,6 +3032,40 @@
             "4.8.0"
           ],
           "patch_url": "https://strapi.io/blog/security-disclosure-of-vulnerabilities-cve"
+        },
+        {
+          "id": "CVE-2026-116770",
+          "title": "The Host Group Updater, a standalone tool available with Secure Access prior to…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-01T05:17:45.17+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.0,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-114516",
@@ -3577,82 +3653,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-114956",
-          "title": "Vulnerability in the Oracle Hyperion Planning product of Oracle Hyperion…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -2.3
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-18T07:18:26.023+09:00",
-          "poc_count": 0,
-          "epss": 0.0038,
-          "epss_percentile": 0.24,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-134958",
-          "title": "Insertion of Sensitive Information into Externally-Accessible File or Directory…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-26T22:16:42.717+09:00",
-          "poc_count": 0,
-          "epss": 0.0053,
-          "epss_percentile": 0.38,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 201,
-      "count_30d": 2598,
+      "count_7d": 204,
+      "count_30d": 2602,
       "kev_count": 463,
       "top": [
         {
@@ -4410,8 +4418,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 179,
-      "count_30d": 1033,
+      "count_7d": 194,
+      "count_30d": 1048,
       "kev_count": 14,
       "top": [
         {
@@ -4450,6 +4458,142 @@
             "13.2"
           ],
           "patch_url": "http://kb.juniper.net/InfoCenter/index?page=content&id=JSA10718"
+        },
+        {
+          "id": "CVE-2026-140095",
+          "title": "python-semver is a Python package for working with Semantic Versioning",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-01T08:17:24.08+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-140010",
+          "title": "HTML Minifier Next is a configurable HTML minifier and the enhanced successor…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-01T07:17:30.87+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-140008",
+          "title": "minimatch is a minimal matching utility for converting glob expressions into…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-01T07:17:30.56+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-139998",
+          "title": "React Router is a router for React",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-01T07:17:29.05+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-119225",
@@ -4963,150 +5107,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-137025",
-          "title": "Enclave OS Mini is a Rust-based runtime for confidential applications inside…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-01T03:18:36.43+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-116382",
-          "title": "Allocation of Resources Without Limits or Throttling vulnerability in Erlang…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-25T00:17:12.62+09:00",
-          "poc_count": 0,
-          "epss": 0.0068,
-          "epss_percentile": 0.47,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-137746",
-          "title": "A flaw has been found in Free5GC 4.3.0",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-27T22:17:24.907+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.64,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-134129",
-          "title": "smalot/pdfparser before 2.14.0 contains an inefficient algorithmic complexity…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-28T04:16:59.05+09:00",
-          "poc_count": 0,
-          "epss": 0.0086,
-          "epss_percentile": 0.55,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 119,
-      "count_30d": 810,
+      "count_7d": 121,
+      "count_30d": 812,
       "kev_count": 165,
       "top": [
         {
@@ -5824,8 +5832,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 106,
-      "count_30d": 586,
+      "count_7d": 109,
+      "count_30d": 589,
       "kev_count": 33,
       "top": [
         {
@@ -6033,6 +6041,40 @@
           "product_family": null,
           "attack_types": [
             "xss",
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-93329",
+          "title": "A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-01T06:17:33.97+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
             "request_forgery"
           ],
           "summary_what": null,
@@ -6487,50 +6529,50 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-134706",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Soroseo Soro &#8211; SEO…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.9
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-25T18:17:12.917+09:00",
-          "poc_count": 0,
-          "epss": 0.0033,
-          "epss_percentile": 0.18,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 304,
-      "count_30d": 2202,
-      "kev_count": 237,
+      "count_7d": 326,
+      "count_30d": 2225,
+      "kev_count": 238,
       "top": [
+        {
+          "id": "CVE-2026-61500",
+          "title": "비암호학적 난수 생성기 출력 노출로 세션 서명 키를 복구할 수 있어, 원격 공격자가 관리자 세션을 위조하고 서버 코드 설정 기능을 통해 원격…",
+          "score": 61,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.7,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-03",
+          "kev_added_at": "2026-11-30",
+          "published_at": "2026-07-14T03:16:29.903+09:00",
+          "poc_count": 0,
+          "epss": 0.023,
+          "epss_percentile": 0.83,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "HTTP File Server (HFS)",
+          "product_family": null,
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": "비암호학적 난수 생성기 출력 노출로 세션 서명 키를 복구할 수 있어, 원격 공격자가 관리자 세션을 위조하고 서버 코드 설정 기능을 통해 원격 코드 실행을 할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
         {
           "id": "CVE-2026-136716",
           "title": "예외 상황을 부적절하게 확인하는 취약점으로 공격자가 강제 브라우징을 할 수 있습니다",
@@ -7243,46 +7285,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-76504",
-          "title": "A vulnerability in the API session-based authentication management of Cisco…",
-          "score": 15,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -45.3
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-03",
-          "kev_added_at": "2026-09-30",
-          "published_at": "2026-09-30T22:17:20.247+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.70,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Cisco Catalyst SD-WAN Manager",
-          "product_family": "network",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "20.9.10.1",
-            "20.12.8.2",
-            "20.15.6.1",
-            "20.18.4.1",
-            "26.1.2.1"
-          ],
-          "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-webauth-xr8beuuU"
         }
       ]
     }
@@ -7292,7 +7294,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 1268,
-      "count_30d": 2293,
+      "count_30d": 2300,
       "kev_count": 286,
       "top": [
         {
