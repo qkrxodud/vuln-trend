@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 149,
-      "count_30d": 787,
+      "count_7d": 155,
+      "count_30d": 793,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 287,
-      "count_30d": 1340,
+      "count_7d": 291,
+      "count_30d": 1344,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 281,
-      "count_30d": 1691,
+      "count_7d": 286,
+      "count_30d": 1696,
       "kev_count": 32,
       "top": [
         {
@@ -2229,8 +2229,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 557,
-      "count_30d": 4312,
+      "count_7d": 591,
+      "count_30d": 4346,
       "kev_count": 273,
       "top": [
         {
@@ -2959,8 +2959,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 96,
-      "count_30d": 791,
+      "count_7d": 98,
+      "count_30d": 793,
       "kev_count": 28,
       "top": [
         {
@@ -3666,8 +3666,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 189,
-      "count_30d": 2579,
+      "count_7d": 191,
+      "count_30d": 2581,
       "kev_count": 463,
       "top": [
         {
@@ -4425,8 +4425,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 175,
-      "count_30d": 1065,
+      "count_7d": 184,
+      "count_30d": 1074,
       "kev_count": 14,
       "top": [
         {
@@ -5119,8 +5119,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 112,
-      "count_30d": 819,
+      "count_7d": 115,
+      "count_30d": 822,
       "kev_count": 165,
       "top": [
         {
@@ -5846,8 +5846,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 72,
-      "count_30d": 594,
+      "count_7d": 76,
+      "count_30d": 598,
       "kev_count": 33,
       "top": [
         {
@@ -6553,8 +6553,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 302,
-      "count_30d": 2250,
+      "count_7d": 314,
+      "count_30d": 2264,
       "kev_count": 238,
       "top": [
         {
@@ -7318,7 +7318,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 1268,
-      "count_30d": 2311,
+      "count_30d": 2321,
       "kev_count": 286,
       "top": [
         {
@@ -10277,7 +10277,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 30,
+      "count_30d": 39,
       "kev_count": 166,
       "top": [
         {
@@ -11009,8 +11009,8 @@
     {
       "key": "dev",
       "label": "개발 라이브러리·도구",
-      "count_7d": 1,
-      "count_30d": 129,
+      "count_7d": 4,
+      "count_30d": 132,
       "kev_count": 72,
       "top": [
         {
@@ -11589,6 +11589,44 @@
           "patch_url": "https://github.com/kestra-io/kestra/security/advisories/GHSA-5vc5-wxxq-3fjx"
         },
         {
+          "id": "CVE-2026-133637",
+          "title": "Improper neutralization of special elements used in an expression language…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-11-30T21:18:02.013+09:00",
+          "poc_count": 0,
+          "epss": 0.013,
+          "epss_percentile": 0.70,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Apache Struts",
+          "product_family": "dev",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "6.13.0",
+            "7.5.0"
+          ],
+          "patch_url": "https://cwiki.apache.org/confluence/display/WW/S2-081"
+        },
+        {
           "id": "CVE-2021-23758",
           "title": "All versions of package ajaxpro.2 are vulnerable to Deserialization of…",
           "score": 9,
@@ -11726,43 +11764,6 @@
           "product_family": "dev",
           "attack_types": [
             "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "2025.11.8",
-            "2026.1.4"
-          ],
-          "patch_url": "https://www.jetbrains.com/privacy-security/issues-fixed/"
-        },
-        {
-          "id": "CVE-2026-132909",
-          "title": "In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -2.1
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-19T20:16:57.443+09:00",
-          "poc_count": 0,
-          "epss": 0.0077,
-          "epss_percentile": 0.56,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "JetBrains TeamCity",
-          "product_family": "dev",
-          "attack_types": [
-            "injection"
           ],
           "summary_what": null,
           "fix_versions": [
@@ -13185,7 +13186,7 @@
       "key": "mobile",
       "label": "모바일",
       "count_7d": 0,
-      "count_30d": 148,
+      "count_30d": 149,
       "kev_count": 98,
       "top": [
         {
@@ -13649,6 +13650,42 @@
           "patch_url": "https://support.apple.com/en-us/149227"
         },
         {
+          "id": "CVE-2026-95922",
+          "title": "Heap-based buffer overflow in Windows Graphics Kernel allows an authorized…",
+          "score": 5,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.0,
+            "decay": -2.6
+          },
+          "why_now": "CVSS 7.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-11-11T04:21:45.267+09:00",
+          "poc_count": 0,
+          "epss": 0.0026,
+          "epss_percentile": 0.18,
+          "cvss": 7.0,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "365 Copilot",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "16.0.20625.20014"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95922"
+        },
+        {
           "id": "CVE-2026-21155",
           "title": "Out-of-bounds write in bootloader prior to SMR Nov-2026 Release 1 allows…",
           "score": 4,
@@ -13851,40 +13888,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://source.android.com/docs/security/bulletin/2026/2026-11-01"
-        },
-        {
-          "id": "CVE-2026-59044",
-          "title": "In multiple locations, there is a possible use-after-free due to a logic error…",
-          "score": 4,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -4.0
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-03T05:17:57.703+09:00",
-          "poc_count": 0,
-          "epss": 0.0011,
-          "epss_percentile": 0.01,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://android.googlesource.com/kernel/common/+/a4e59da7cad6b445229ae67c0ebed83a7b18dcb5"
         }
       ]
     },
