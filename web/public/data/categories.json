@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 207,
-      "count_30d": 803,
+      "count_7d": 212,
+      "count_30d": 808,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 330,
-      "count_30d": 1339,
+      "count_7d": 346,
+      "count_30d": 1355,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 492,
-      "count_30d": 1692,
+      "count_7d": 496,
+      "count_30d": 1696,
       "kev_count": 32,
       "top": [
         {
@@ -2229,8 +2229,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 658,
-      "count_30d": 4268,
+      "count_7d": 682,
+      "count_30d": 4292,
       "kev_count": 273,
       "top": [
         {
@@ -2959,21 +2959,21 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 117,
-      "count_30d": 781,
+      "count_7d": 121,
+      "count_30d": 785,
       "kev_count": 28,
       "top": [
         {
           "id": "CVE-2026-125160",
           "title": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를…",
-          "score": 57,
+          "score": 56,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 6.3,
+            "cvss": 5.3,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -2985,17 +2985,23 @@
           "poc_count": 0,
           "epss": 0.0052,
           "epss_percentile": 0.37,
-          "cvss": 6.3,
-          "cvss_version": "4.0",
+          "cvss": 5.3,
+          "cvss_version": "3.1",
           "severity": "MEDIUM",
-          "primary_product": "TYPO3 CMS",
+          "primary_product": "TYPO3",
           "product_family": null,
           "attack_types": [
             "info"
           ],
           "summary_what": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를 악용해 교차 사이트 스크립팅을 일으킬 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "10.4.63",
+            "11.5.57",
+            "12.4.52",
+            "13.4.40",
+            "14.3.12"
+          ],
+          "patch_url": "https://github.com/TYPO3/typo3/commit/9a6ee621672ab2b5cdf49dd9f32ff83dc69b941e"
         },
         {
           "id": "CVE-2023-22894",
@@ -3659,8 +3665,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 215,
-      "count_30d": 2613,
+      "count_7d": 217,
+      "count_30d": 2615,
       "kev_count": 463,
       "top": [
         {
@@ -4418,8 +4424,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 203,
-      "count_30d": 1057,
+      "count_7d": 205,
+      "count_30d": 1059,
       "kev_count": 14,
       "top": [
         {
@@ -5113,8 +5119,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 131,
-      "count_30d": 822,
+      "count_7d": 138,
+      "count_30d": 829,
       "kev_count": 165,
       "top": [
         {
@@ -5658,6 +5664,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-138244",
+          "title": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-01T20:18:54.307+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-125812",
           "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')…",
           "score": 9,
@@ -5792,48 +5832,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-133336",
-          "title": "Joomla Extension - chronoengine.com - Unauthenticated arbitrary file upload in…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.5,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 9.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-26T17:17:06.87+09:00",
-          "poc_count": 0,
-          "epss": 0.0076,
-          "epss_percentile": 0.51,
-          "cvss": 9.5,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 110,
-      "count_30d": 590,
+      "count_7d": 111,
+      "count_30d": 591,
       "kev_count": 33,
       "top": [
         {
@@ -6535,8 +6541,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 353,
-      "count_30d": 2252,
+      "count_7d": 359,
+      "count_30d": 2258,
       "kev_count": 238,
       "top": [
         {
@@ -6564,14 +6570,16 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "HTTP File Server (HFS)",
+          "primary_product": "HTTP File Server",
           "product_family": null,
           "attack_types": [
             "other"
           ],
           "summary_what": "비암호학적 난수 생성기 출력 노출로 세션 서명 키를 복구할 수 있어, 원격 공격자가 관리자 세션을 위조하고 서버 코드 설정 기능을 통해 원격 코드 실행을 할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "3.2.1"
+          ],
+          "patch_url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
         },
         {
           "id": "CVE-2026-136716",
@@ -7294,7 +7302,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 1268,
-      "count_30d": 2300,
+      "count_30d": 2299,
       "kev_count": 286,
       "top": [
         {
@@ -9495,8 +9503,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 465,
-      "count_30d": 1881,
+      "count_7d": 466,
+      "count_30d": 1882,
       "kev_count": 26,
       "top": [
         {
@@ -10113,6 +10121,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-141091",
+          "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-01T20:18:57.78+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.3,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-135202",
           "title": "Several plugins for WordPress published by WP connect (Orders Sync to Airtable…",
           "score": 9,
@@ -10209,40 +10251,6 @@
           "product_family": "web_cms",
           "attack_types": [
             "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-125812",
-          "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-25T22:17:26.063+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.70,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "path"
           ],
           "summary_what": null,
           "fix_versions": [],

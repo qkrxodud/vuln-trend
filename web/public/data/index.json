@@ -97,14 +97,16 @@
     "cvss": 9.8,
     "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "HTTP File Server (HFS)",
+    "primary_product": "HTTP File Server",
     "product_family": null,
     "attack_types": [
       "other"
     ],
     "summary_what": "비암호학적 난수 생성기 출력 노출로 세션 서명 키를 복구할 수 있어, 원격 공격자가 관리자 세션을 위조하고 서버 코드 설정 기능을 통해 원격 코드 실행을 할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "3.2.1"
+    ],
+    "patch_url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
   },
   {
     "id": "CVE-2026-129243",
@@ -296,14 +298,14 @@
   {
     "id": "CVE-2026-125160",
     "title": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를…",
-    "score": 57,
+    "score": 56,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
       "epss": 0.2,
       "news": 0.0,
       "poc": 0.0,
-      "cvss": 6.3,
+      "cvss": 5.3,
       "decay": 0.0
     },
     "why_now": "CISA 악용 목록 등재",
@@ -315,17 +317,23 @@
     "poc_count": 0,
     "epss": 0.0052,
     "epss_percentile": 0.37,
-    "cvss": 6.3,
-    "cvss_version": "4.0",
+    "cvss": 5.3,
+    "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": "TYPO3 CMS",
+    "primary_product": "TYPO3",
     "product_family": null,
     "attack_types": [
       "info"
     ],
     "summary_what": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를 악용해 교차 사이트 스크립팅을 일으킬 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.4.63",
+      "11.5.57",
+      "12.4.52",
+      "13.4.40",
+      "14.3.12"
+    ],
+    "patch_url": "https://github.com/TYPO3/typo3/commit/9a6ee621672ab2b5cdf49dd9f32ff83dc69b941e"
   },
   {
     "id": "CVE-2026-90817",
