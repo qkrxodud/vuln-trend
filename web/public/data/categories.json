@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 207,
-      "count_30d": 863,
+      "count_7d": 183,
+      "count_30d": 833,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 334,
-      "count_30d": 1437,
+      "count_7d": 299,
+      "count_30d": 1395,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 317,
-      "count_30d": 1813,
+      "count_7d": 223,
+      "count_30d": 1774,
       "kev_count": 32,
       "top": [
         {
@@ -2181,14 +2181,14 @@
           "cvss": 9.6,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": null,
+          "primary_product": "Azure Portal",
           "product_family": null,
           "attack_types": [
             "xss"
           ],
           "summary_what": null,
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70305"
         },
         {
           "id": "CVE-2026-125716",
@@ -2215,22 +2215,24 @@
           "cvss": 9.3,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": null,
+          "primary_product": "Campaign",
           "product_family": null,
           "attack_types": [
             "xss"
           ],
           "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "7.4.4"
+          ],
+          "patch_url": "https://www.adobe.com/trust/security/products/campaign/apsb26-194.html"
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 754,
-      "count_30d": 4598,
+      "count_7d": 633,
+      "count_30d": 4399,
       "kev_count": 273,
       "top": [
         {
@@ -2959,8 +2961,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 132,
-      "count_30d": 845,
+      "count_7d": 112,
+      "count_30d": 792,
       "kev_count": 28,
       "top": [
         {
@@ -3665,8 +3667,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 246,
-      "count_30d": 2615,
+      "count_7d": 222,
+      "count_30d": 2465,
       "kev_count": 463,
       "top": [
         {
@@ -4416,8 +4418,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 248,
-      "count_30d": 1171,
+      "count_7d": 211,
+      "count_30d": 1106,
       "kev_count": 14,
       "top": [
         {
@@ -5115,8 +5117,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 190,
-      "count_30d": 901,
+      "count_7d": 151,
+      "count_30d": 857,
       "kev_count": 165,
       "top": [
         {
@@ -5660,6 +5662,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-143966",
+          "title": "Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-03T23:19:13.973+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-142488",
           "title": "Weborf before 1.8 contains a missing authentication and path traversal…",
           "score": 10,
@@ -5794,48 +5830,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-119231",
-          "title": "The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T19:17:12.22+09:00",
-          "poc_count": 0,
-          "epss": 0.0098,
-          "epss_percentile": 0.63,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 145,
-      "count_30d": 660,
+      "count_7d": 138,
+      "count_30d": 638,
       "kev_count": 33,
       "top": [
         {
@@ -6542,8 +6544,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 460,
-      "count_30d": 2420,
+      "count_7d": 411,
+      "count_30d": 2276,
       "kev_count": 238,
       "top": [
         {
@@ -7307,7 +7309,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 1885,
-      "count_30d": 3035,
+      "count_30d": 3062,
       "kev_count": 286,
       "top": [
         {
@@ -8019,7 +8021,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 0,
-      "count_30d": 508,
+      "count_30d": 295,
       "kev_count": 112,
       "top": [
         {
@@ -8748,7 +8750,7 @@
       "key": "network",
       "label": "네트워크·보안 장비",
       "count_7d": 0,
-      "count_30d": 2,
+      "count_30d": 1,
       "kev_count": 175,
       "top": [
         {
@@ -9507,8 +9509,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 306,
-      "count_30d": 1969,
+      "count_7d": 175,
+      "count_30d": 1903,
       "kev_count": 26,
       "top": [
         {
@@ -10267,7 +10269,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 70,
+      "count_30d": 82,
       "kev_count": 166,
       "top": [
         {
@@ -11001,8 +11003,8 @@
     {
       "key": "dev",
       "label": "개발 라이브러리·도구",
-      "count_7d": 4,
-      "count_30d": 132,
+      "count_7d": 13,
+      "count_30d": 142,
       "kev_count": 72,
       "top": [
         {
@@ -12482,7 +12484,7 @@
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
       "count_7d": 28,
-      "count_30d": 113,
+      "count_30d": 103,
       "kev_count": 141,
       "top": [
         {
@@ -13177,8 +13179,8 @@
     {
       "key": "mobile",
       "label": "모바일",
-      "count_7d": 0,
-      "count_30d": 14,
+      "count_7d": 13,
+      "count_30d": 27,
       "kev_count": 98,
       "top": [
         {
@@ -13219,6 +13221,74 @@
           "patch_url": "https://support.apple.com/en-us/149225"
         },
         {
+          "id": "CVE-2026-58897",
+          "title": "In multiple locations, there is a possible permission bypass due to a logic…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -0.3
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:09.357+09:00",
+          "poc_count": 0,
+          "epss": 0.0065,
+          "epss_percentile": 0.52,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58896",
+          "title": "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -0.3
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:09.25+09:00",
+          "poc_count": 0,
+          "epss": 0.0065,
+          "epss_percentile": 0.52,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
           "id": "CVE-2026-58704",
           "title": "In Cellular Modem, there is a possible permission bypass due to a logic error…",
           "score": 10,
@@ -13251,6 +13321,380 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://source.android.com/docs/security/bulletin/pixel/2026/2026-09-01"
+        },
+        {
+          "id": "CVE-2026-58888",
+          "title": "In wpa_bss_update of bss.c, there is a possible use-after-free due to a logic…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -0.3
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:08.82+09:00",
+          "poc_count": 0,
+          "epss": 0.0061,
+          "epss_percentile": 0.50,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58932",
+          "title": "In multiple functions of WifiServiceImpl.java, there is a possible permission…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:09.573+09:00",
+          "poc_count": 0,
+          "epss": 0.0017,
+          "epss_percentile": 0.06,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58931",
+          "title": "In updateInternal of MmsProvider.java, there is a possible permission bypass…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:09.463+09:00",
+          "poc_count": 0,
+          "epss": 0.0017,
+          "epss_percentile": 0.06,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58889",
+          "title": "In sae_pk_set_password of sae_pk.c, there is a possible out-of-bounds write due…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:08.927+09:00",
+          "poc_count": 0,
+          "epss": 0.0017,
+          "epss_percentile": 0.06,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58887",
+          "title": "In DataLeakPrevention of DataLeakPrevention.java, there is a possible…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:08.71+09:00",
+          "poc_count": 0,
+          "epss": 0.0018,
+          "epss_percentile": 0.08,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58864",
+          "title": "In multiple locations, there is a possible permission bypass due to a missing…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.8,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 7.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:08.597+09:00",
+          "poc_count": 0,
+          "epss": 0.0017,
+          "epss_percentile": 0.06,
+          "cvss": 7.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58890",
+          "title": "In ptksa_cache_expire of ptksa_cache.c, there is a possible use-after-free due…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:09.033+09:00",
+          "poc_count": 0,
+          "epss": 0.0054,
+          "epss_percentile": 0.46,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58862",
+          "title": "In multiple locations, there is a possible permission bypass due to a…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.7,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 6.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:08.387+09:00",
+          "poc_count": 0,
+          "epss": 0.0019,
+          "epss_percentile": 0.09,
+          "cvss": 6.7,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58891",
+          "title": "In multiple locations, there is a possible denial of service due to a…",
+          "score": 6,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.2,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 6.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:09.14+09:00",
+          "poc_count": 0,
+          "epss": 0.0018,
+          "epss_percentile": 0.08,
+          "cvss": 6.2,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58863",
+          "title": "In requestLoadAllAdnLike of AdnRecordCache.java, there is a possible denial of…",
+          "score": 6,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.2,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 6.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:08.49+09:00",
+          "poc_count": 0,
+          "epss": 0.0017,
+          "epss_percentile": 0.06,
+          "cvss": 6.2,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-58861",
+          "title": "In acquireWifiLock of WifiServiceImpl.java, there is a possible permission…",
+          "score": 6,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.1,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 6.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T05:19:08.277+09:00",
+          "poc_count": 0,
+          "epss": 0.0026,
+          "epss_percentile": 0.19,
+          "cvss": 6.1,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
         },
         {
           "id": "CVE-2026-58868",
@@ -13425,465 +13869,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://source.android.com/docs/security/bulletin/2026/2026-11-01"
-        },
-        {
-          "id": "CVE-2026-58968",
-          "title": "In oapvd_vlc_metadata of oapv_vlc.c, there is a possible memory corruption due…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -5.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-03T05:17:53.03+09:00",
-          "poc_count": 0,
-          "epss": 0.0036,
-          "epss_percentile": 0.31,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/2026/2026-11-01"
-        },
-        {
-          "id": "CVE-2026-96126",
-          "title": "Heap-based buffer overflow in Windows Graphics Kernel allows an authorized…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -3.2
-          },
-          "why_now": "CVSS 7.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-11T04:22:10+09:00",
-          "poc_count": 0,
-          "epss": 0.0044,
-          "epss_percentile": 0.40,
-          "cvss": 7.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "365 Copilot",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "16.0.20625.20014"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96126"
-        },
-        {
-          "id": "CVE-2026-95953",
-          "title": "Out-of-bounds read in Windows Graphics Kernel allows an authorized attacker to…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -3.2
-          },
-          "why_now": "CVSS 7.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-11T04:21:49.29+09:00",
-          "poc_count": 0,
-          "epss": 0.0033,
-          "epss_percentile": 0.27,
-          "cvss": 7.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "365 Copilot",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "16.0.20625.20014"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95953"
-        },
-        {
-          "id": "CVE-2026-95948",
-          "title": "Stack-based buffer overflow in Windows Graphics Kernel allows an authorized…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -3.2
-          },
-          "why_now": "CVSS 7.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-11T04:21:47.29+09:00",
-          "poc_count": 0,
-          "epss": 0.0035,
-          "epss_percentile": 0.31,
-          "cvss": 7.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "365 Copilot",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "16.0.20625.20014"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95948"
-        },
-        {
-          "id": "CVE-2026-95942",
-          "title": "Out-of-bounds read in Windows Graphics Kernel allows an authorized attacker to…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -3.2
-          },
-          "why_now": "CVSS 7.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-11T04:21:46.6+09:00",
-          "poc_count": 0,
-          "epss": 0.0030,
-          "epss_percentile": 0.24,
-          "cvss": 7.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "365 Copilot",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "16.0.20625.20014"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95942"
-        },
-        {
-          "id": "CVE-2026-95932",
-          "title": "Inclusion of functionality from untrusted control sphere in Windows Graphics…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -3.2
-          },
-          "why_now": "CVSS 7.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-11T04:21:45.663+09:00",
-          "poc_count": 0,
-          "epss": 0.0030,
-          "epss_percentile": 0.24,
-          "cvss": 7.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "365 Copilot",
-          "product_family": "mobile",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "16.0.20625.20014"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95932"
-        },
-        {
-          "id": "CVE-2026-113749",
-          "title": "Heap-based buffer overflow in Microsoft Windows Codecs Library allows an…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -3.1
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-11T04:18:52.763+09:00",
-          "poc_count": 0,
-          "epss": 0.0077,
-          "epss_percentile": 0.57,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "365 Copilot",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "16.0.20625.20014"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-113749"
-        },
-        {
-          "id": "CVE-2026-112690",
-          "title": "This issue was addressed with improved input validation",
-          "score": 4,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -5.9
-          },
-          "why_now": "CVSS 10.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-10-27T06:18:03.507+09:00",
-          "poc_count": 0,
-          "epss": 0.010,
-          "epss_percentile": 0.64,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "iOS·iPadOS",
-          "product_family": "mobile",
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "26.7.2",
-            "27.2"
-          ],
-          "patch_url": "https://support.apple.com/en-us/149227"
-        },
-        {
-          "id": "CVE-2026-95922",
-          "title": "Heap-based buffer overflow in Windows Graphics Kernel allows an authorized…",
-          "score": 4,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.0,
-            "decay": -2.8
-          },
-          "why_now": "CVSS 7.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-11T04:21:45.267+09:00",
-          "poc_count": 0,
-          "epss": 0.0025,
-          "epss_percentile": 0.17,
-          "cvss": 7.0,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "365 Copilot",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "16.0.20625.20014"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95922"
-        },
-        {
-          "id": "CVE-2026-21155",
-          "title": "Out-of-bounds write in bootloader prior to SMR Nov-2026 Release 1 allows…",
-          "score": 4,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.1,
-            "decay": -2.0
-          },
-          "why_now": "CVSS 6.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-16T21:17:56.143+09:00",
-          "poc_count": 0,
-          "epss": 0.0026,
-          "epss_percentile": 0.18,
-          "cvss": 6.1,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://security.samsungmobile.com/securityUpdate.smsb?year=2026&month=11"
-        },
-        {
-          "id": "CVE-2026-58844",
-          "title": "In multiple locations, there is a possible out of bounds read/write due to an…",
-          "score": 4,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -4.2
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-03T05:17:48.403+09:00",
-          "poc_count": 0,
-          "epss": 0.0016,
-          "epss_percentile": 0.05,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://android.googlesource.com/kernel/common/+/2f86c81dc9453ed385c4f0703d6bd664d0997567"
-        },
-        {
-          "id": "CVE-2026-58828",
-          "title": "In multiple functions of base.c, there is a possible use-after-free due to a…",
-          "score": 4,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -4.2
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-03T05:17:47.817+09:00",
-          "poc_count": 0,
-          "epss": 0.0018,
-          "epss_percentile": 0.07,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://android.googlesource.com/kernel/common/+/0285abdfbfb9f99898d647dafb2ea7d4bdd22527"
-        },
-        {
-          "id": "CVE-2026-58826",
-          "title": "In ksys_unshare of fork.c, there is a possible memory corruption due to a use…",
-          "score": 4,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -4.2
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-03T05:17:47.573+09:00",
-          "poc_count": 0,
-          "epss": 0.0018,
-          "epss_percentile": 0.07,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://android.googlesource.com/kernel/common/+/009c5006c969826d37a2c5fc2721a7bb20d72555"
         }
       ]
     },
@@ -13891,7 +13876,7 @@
       "key": "desktop",
       "label": "업무용·데스크톱 앱",
       "count_7d": 0,
-      "count_30d": 176,
+      "count_30d": 177,
       "kev_count": 70,
       "top": [
         {
@@ -13963,6 +13948,40 @@
             "4.0.9.8"
           ],
           "patch_url": "https://cert-portal.siemens.com/productcert/html/ssa-580366.html"
+        },
+        {
+          "id": "CVE-2026-112732",
+          "title": "Double free in Microsoft Office Visio allows an unauthorized attacker to…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.8
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-11-25T05:18:21.96+09:00",
+          "poc_count": 0,
+          "epss": 0.013,
+          "epss_percentile": 0.72,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732"
         },
         {
           "id": "CVE-2026-126526",
@@ -14541,40 +14560,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110067"
-        },
-        {
-          "id": "CVE-2026-110047",
-          "title": "Use after free in Microsoft Office Word allows an unauthorized attacker to…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -3.7
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-11T04:18:21.62+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.66,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110047"
         }
       ]
     }
