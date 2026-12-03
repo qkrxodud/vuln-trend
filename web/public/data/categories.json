@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 285,
-      "count_30d": 1388,
+      "count_7d": 286,
+      "count_30d": 1389,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 281,
-      "count_30d": 1777,
+      "count_7d": 283,
+      "count_30d": 1779,
       "kev_count": 32,
       "top": [
         {
@@ -2229,8 +2229,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 658,
-      "count_30d": 4502,
+      "count_7d": 663,
+      "count_30d": 4507,
       "kev_count": 273,
       "top": [
         {
@@ -3665,8 +3665,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 227,
-      "count_30d": 2596,
+      "count_7d": 228,
+      "count_30d": 2597,
       "kev_count": 463,
       "top": [
         {
@@ -5121,8 +5121,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 164,
-      "count_30d": 875,
+      "count_7d": 168,
+      "count_30d": 879,
       "kev_count": 165,
       "top": [
         {
@@ -5840,8 +5840,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 130,
-      "count_30d": 645,
+      "count_7d": 132,
+      "count_30d": 647,
       "kev_count": 33,
       "top": [
         {
@@ -6271,6 +6271,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-142693",
+          "title": "walt.id Wallet API v2 before 1.2.1 contains an unauthenticated server-side…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-03T10:17:54.79+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.6,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-81087",
           "title": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16…",
           "score": 8,
@@ -6508,48 +6542,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-58932",
-          "title": "In multiple functions of WifiServiceImpl.java, there is a possible permission…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:09.573+09:00",
-          "poc_count": 0,
-          "epss": 0.0017,
-          "epss_percentile": 0.06,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 403,
-      "count_30d": 2363,
+      "count_7d": 407,
+      "count_30d": 2367,
       "kev_count": 238,
       "top": [
         {
