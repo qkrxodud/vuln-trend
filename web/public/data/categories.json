@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 186,
-      "count_30d": 842,
+      "count_7d": 190,
+      "count_30d": 846,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 302,
-      "count_30d": 1405,
+      "count_7d": 314,
+      "count_30d": 1417,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 285,
-      "count_30d": 1781,
+      "count_7d": 300,
+      "count_30d": 1796,
       "kev_count": 32,
       "top": [
         {
@@ -2229,8 +2229,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 684,
-      "count_30d": 4528,
+      "count_7d": 702,
+      "count_30d": 4546,
       "kev_count": 273,
       "top": [
         {
@@ -2959,8 +2959,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 111,
-      "count_30d": 824,
+      "count_7d": 116,
+      "count_30d": 829,
       "kev_count": 28,
       "top": [
         {
@@ -4422,8 +4422,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 232,
-      "count_30d": 1155,
+      "count_7d": 233,
+      "count_30d": 1156,
       "kev_count": 14,
       "top": [
         {
@@ -5121,8 +5121,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 173,
-      "count_30d": 884,
+      "count_7d": 176,
+      "count_30d": 887,
       "kev_count": 165,
       "top": [
         {
@@ -5840,8 +5840,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 136,
-      "count_30d": 651,
+      "count_7d": 137,
+      "count_30d": 652,
       "kev_count": 33,
       "top": [
         {
@@ -6547,8 +6547,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 421,
-      "count_30d": 2381,
+      "count_7d": 427,
+      "count_30d": 2387,
       "kev_count": 238,
       "top": [
         {
@@ -7311,8 +7311,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 1261,
-      "count_30d": 2411,
+      "count_7d": 1432,
+      "count_30d": 2582,
       "kev_count": 286,
       "top": [
         {
@@ -9512,8 +9512,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 278,
-      "count_30d": 1941,
+      "count_7d": 306,
+      "count_30d": 1969,
       "kev_count": 26,
       "top": [
         {
@@ -9958,6 +9958,41 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-141455",
+          "title": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-03T16:17:24.77+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-136043",
           "title": "Incorrect Privilege Assignment vulnerability in ShopApper Mobile App for…",
           "score": 10,
@@ -10219,40 +10254,6 @@
           "poc_count": 0,
           "epss": 0.0055,
           "epss_percentile": 0.47,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-135933",
-          "title": "Incorrect Privilege Assignment vulnerability in Tobias WebinarIgnition…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-27T22:17:23.983+09:00",
-          "poc_count": 0,
-          "epss": 0.0063,
-          "epss_percentile": 0.51,
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
