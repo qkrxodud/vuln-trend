@@ -222,6 +222,40 @@
     "patch_url": "https://github.com/vatesfr/xen-orchestra/commit/50166fe3a49c02069d35ba9046ca4a1f77f4e11d"
   },
   {
+    "id": "CVE-2026-87887",
+    "title": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다",
+    "score": 58,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 7.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-17",
+    "kev_added_at": "2026-12-03",
+    "published_at": "2026-12-04T00:17:16.633+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 7.5,
+    "cvss_version": "3.0",
+    "severity": "HIGH",
+    "primary_product": "Acronis Backup",
+    "product_family": "server",
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
     "id": "CVE-2026-90436",
     "title": "인증되지 않은 원격 공격자가 SOAP 결함 역직렬화를 악용해 클래스 초기화 또는 인스턴스 생성을 유발하고, 조건에 따라 원격 코드 실행을 할…",
     "score": 56,
@@ -3665,39 +3699,5 @@
       "19.3.2"
     ],
     "patch_url": null
-  },
-  {
-    "id": "CVE-2026-94127",
-    "title": "When a BIG-IP APM access policy and an OAuth profile are configured on a…",
-    "score": 13,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 8.4,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -55.1
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-09-25",
-    "kev_added_at": "2026-09-22",
-    "published_at": "2026-09-23T00:17:24.313+09:00",
-    "poc_count": 0,
-    "epss": 0.28,
-    "epss_percentile": 0.98,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "F5 BIG-IP",
-    "product_family": "network",
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": "https://my.f5.com/manage/s/article/K000162605"
   }
 ]

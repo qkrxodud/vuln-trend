@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 185,
-      "count_30d": 835,
+      "count_7d": 191,
+      "count_30d": 841,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 305,
-      "count_30d": 1401,
+      "count_7d": 311,
+      "count_30d": 1407,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 227,
-      "count_30d": 1778,
+      "count_7d": 229,
+      "count_30d": 1780,
       "kev_count": 32,
       "top": [
         {
@@ -2229,9 +2229,9 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 650,
-      "count_30d": 4418,
-      "kev_count": 273,
+      "count_7d": 680,
+      "count_30d": 4448,
+      "kev_count": 274,
       "top": [
         {
           "id": "CVE-2026-129243",
@@ -2307,6 +2307,40 @@
             "5.213.1"
           ],
           "patch_url": "https://github.com/vatesfr/xen-orchestra/commit/50166fe3a49c02069d35ba9046ca4a1f77f4e11d"
+        },
+        {
+          "id": "CVE-2026-87887",
+          "title": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-17",
+          "kev_added_at": "2026-12-03",
+          "published_at": "2026-12-04T00:17:16.633+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.5,
+          "cvss_version": "3.0",
+          "severity": "HIGH",
+          "primary_product": "Acronis Backup",
+          "product_family": "server",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-132165",
@@ -2917,42 +2951,6 @@
             "4.6.0.22"
           ],
           "patch_url": "https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2026/WSO2-2026-5328/"
-        },
-        {
-          "id": "CVE-2026-102490",
-          "title": "Zammad packages built with packager.io (DEB and RPM) could have allowed a local…",
-          "score": 15,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 3.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -46.8
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-05",
-          "kev_added_at": "2026-10-02",
-          "published_at": "2026-10-01T02:16:40.707+09:00",
-          "poc_count": 0,
-          "epss": 0.12,
-          "epss_percentile": 0.96,
-          "cvss": 7.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Zammad",
-          "product_family": "server",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "7.2.2"
-          ],
-          "patch_url": "https://github.com/zammad/zammad/security/advisories/GHSA-p97w-927q-8vxq"
         }
       ]
     },
@@ -4416,8 +4414,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 215,
-      "count_30d": 1110,
+      "count_7d": 226,
+      "count_30d": 1121,
       "kev_count": 14,
       "top": [
         {
@@ -5115,8 +5113,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 152,
-      "count_30d": 858,
+      "count_7d": 165,
+      "count_30d": 871,
       "kev_count": 165,
       "top": [
         {
@@ -5796,29 +5794,29 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-69179",
-          "title": "TastyIgniter is an open-source online ordering, table reservation, and…",
+          "id": "CVE-2026-107668",
+          "title": "A vulnerability allowing a low-privileged local user to write arbitrary files…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.3,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -0.1
+            "cvss": 9.3,
+            "decay": 0.0
           },
-          "why_now": "CVSS 9.1, 최근 공개",
+          "why_now": "CVSS 9.3, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-03T00:17:28.697+09:00",
+          "published_at": "2026-12-04T04:17:15.11+09:00",
           "poc_count": 0,
-          "epss": 0.0093,
-          "epss_percentile": 0.61,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.3,
+          "cvss_version": "4.0",
           "severity": "CRITICAL",
           "primary_product": null,
           "product_family": null,
@@ -5834,8 +5832,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 153,
-      "count_30d": 653,
+      "count_7d": 156,
+      "count_30d": 656,
       "kev_count": 33,
       "top": [
         {
@@ -6265,6 +6263,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-87905",
+          "title": "A vulnerability in Veeam Backup & Replication allows an authenticated user with…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-04T04:17:35.977+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.5,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-35224",
           "title": "Joomla Extension - rsjoomla.com - Cross-site request forgery in backend tasks…",
           "score": 9,
@@ -6460,14 +6492,14 @@
           "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
+          "primary_product": "Android",
+          "product_family": "mobile",
           "attack_types": [
             "request_forgery"
           ],
           "summary_what": null,
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
         },
         {
           "id": "CVE-2026-59036",
@@ -6494,56 +6526,22 @@
           "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
+          "primary_product": "Android",
+          "product_family": "mobile",
           "attack_types": [
             "request_forgery"
           ],
           "summary_what": null,
           "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-59025",
-          "title": "In multiple functions of ConnectionServiceWrapper.java, there is a possible…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T06:17:19.827+09:00",
-          "poc_count": 0,
-          "epss": 0.0017,
-          "epss_percentile": 0.06,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 424,
-      "count_30d": 2289,
+      "count_7d": 447,
+      "count_30d": 2312,
       "kev_count": 238,
       "top": [
         {
@@ -7307,7 +7305,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 1885,
-      "count_30d": 3077,
+      "count_30d": 3108,
       "kev_count": 286,
       "top": [
         {
@@ -10266,10 +10264,44 @@
     {
       "key": "server",
       "label": "서버·DB·미들웨어",
-      "count_7d": 0,
-      "count_30d": 82,
-      "kev_count": 166,
+      "count_7d": 1,
+      "count_30d": 83,
+      "kev_count": 167,
       "top": [
+        {
+          "id": "CVE-2026-87887",
+          "title": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-17",
+          "kev_added_at": "2026-12-03",
+          "published_at": "2026-12-04T00:17:16.633+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.5,
+          "cvss_version": "3.0",
+          "severity": "HIGH",
+          "primary_product": "Acronis Backup",
+          "product_family": "server",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
         {
           "id": "CVE-2026-123158",
           "title": "musl libc를 PAM 없이 사용하는 Linux의 OpenSSH에서 비밀번호 인증 우회 취약점으로, 일부 계정 구성에서 256자 이상…",
@@ -10959,50 +10991,14 @@
             "26.0.4"
           ],
           "patch_url": "https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/"
-        },
-        {
-          "id": "CVE-2026-84869",
-          "title": "A condition in the ScreenConnect client may allow files to be transferred and…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -51.4
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-14",
-          "kev_added_at": "2026-09-11",
-          "published_at": "2026-09-09T05:18:51.147+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.71,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "ConnectWise ScreenConnect",
-          "product_family": "server",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "26.6.5.9742"
-          ],
-          "patch_url": "https://www.connectwise.com/company/trust/advisories"
         }
       ]
     },
     {
       "key": "dev",
       "label": "개발 라이브러리·도구",
-      "count_7d": 13,
-      "count_30d": 142,
+      "count_7d": 15,
+      "count_30d": 144,
       "kev_count": 72,
       "top": [
         {
@@ -11655,6 +11651,43 @@
           "patch_url": "https://github.com/michaelschwarz/Ajax.NET-Professional/commit/b0e63be5f0bb20dfce507cb8a1a9568f6e73de57"
         },
         {
+          "id": "CVE-2026-133641",
+          "title": "Asymmetric resource consumption (amplification) vulnerability in Apache Struts",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": -0.4
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-11-30T21:18:02.497+09:00",
+          "poc_count": 0,
+          "epss": 0.012,
+          "epss_percentile": 0.70,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Apache Struts",
+          "product_family": "dev",
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "6.13.0",
+            "7.5.0"
+          ],
+          "patch_url": "https://cwiki.apache.org/confluence/display/WW/S2-085"
+        },
+        {
           "id": "CVE-2026-59822",
           "title": "LiteLLM is a proxy server (AI Gateway) to call LLM APIs in OpenAI (or native)…",
           "score": 8,
@@ -11691,45 +11724,8 @@
           "patch_url": "https://github.com/BerriAI/litellm/commit/73869f0faf7d11ee21adcb5f91b8c33a340b6c2c"
         },
         {
-          "id": "CVE-2026-132891",
-          "title": "In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -2.7
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-19T20:16:55.263+09:00",
-          "poc_count": 0,
-          "epss": 0.0074,
-          "epss_percentile": 0.56,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "JetBrains TeamCity",
-          "product_family": "dev",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "2025.11.8",
-            "2026.1.4"
-          ],
-          "patch_url": "https://www.jetbrains.com/privacy-security/issues-fixed/"
-        },
-        {
-          "id": "CVE-2026-132917",
-          "title": "In JetBrains TeamCity before 2026.2, 2026.1.4, 2025.11.8 remote code execution…",
+          "id": "CVE-2026-133640",
+          "title": "Asymmetric resource consumption (amplification) vulnerability in Apache Struts",
           "score": 7,
           "score_breakdown": {
             "kev": 0.0,
@@ -11737,32 +11733,32 @@
             "epss": 0.3,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -2.4
+            "cvss": 7.5,
+            "decay": -0.4
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 7.5, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-19T20:16:58.4+09:00",
+          "published_at": "2026-11-30T21:18:02.38+09:00",
           "poc_count": 0,
-          "epss": 0.0096,
-          "epss_percentile": 0.62,
-          "cvss": 8.8,
+          "epss": 0.011,
+          "epss_percentile": 0.66,
+          "cvss": 7.5,
           "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": "JetBrains TeamCity",
+          "primary_product": "Apache Struts",
           "product_family": "dev",
           "attack_types": [
-            "path"
+            "dos"
           ],
           "summary_what": null,
           "fix_versions": [
-            "2025.11.8",
-            "2026.1.4"
+            "6.13.0",
+            "7.5.0"
           ],
-          "patch_url": "https://www.jetbrains.com/privacy-security/issues-fixed/"
+          "patch_url": "https://cwiki.apache.org/confluence/display/WW/S2-084"
         }
       ]
     },
@@ -13177,8 +13173,8 @@
     {
       "key": "mobile",
       "label": "모바일",
-      "count_7d": 42,
-      "count_30d": 63,
+      "count_7d": 57,
+      "count_30d": 78,
       "kev_count": 98,
       "top": [
         {
@@ -13457,6 +13453,142 @@
           "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
         },
         {
+          "id": "CVE-2026-59041",
+          "title": "In setRequestedApplicationGrammaticalGender of…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T06:17:21.49+09:00",
+          "poc_count": 0,
+          "epss": 0.0017,
+          "epss_percentile": 0.06,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-59040",
+          "title": "In multiple functions of RemoteViews.java, there is a possible permission…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T06:17:21.37+09:00",
+          "poc_count": 0,
+          "epss": 0.0019,
+          "epss_percentile": 0.08,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-59037",
+          "title": "In onCallRedirectionComplete of CallsManager.java, there is a possible…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T06:17:20.91+09:00",
+          "poc_count": 0,
+          "epss": 0.0018,
+          "epss_percentile": 0.08,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
+          "id": "CVE-2026-59036",
+          "title": "In postNotification of ServiceRecord.java, there is a possible permission…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T06:17:20.687+09:00",
+          "poc_count": 0,
+          "epss": 0.0017,
+          "epss_percentile": 0.06,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Android",
+          "product_family": "mobile",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
+        },
+        {
           "id": "CVE-2026-28646",
           "title": "In setDeveloperVerificationResult of PackageInstallerService.java, there is a…",
           "score": 8,
@@ -13661,8 +13793,8 @@
           "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
         },
         {
-          "id": "CVE-2026-58830",
-          "title": "In multiple locations, there is a possible out-of-bounds write due to a missing…",
+          "id": "CVE-2026-58858",
+          "title": "In sendInner of PendingIntentRecord.java, there is a possible permission bypass…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -13678,41 +13810,7 @@
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:06.807+09:00",
-          "poc_count": 0,
-          "epss": 0.0017,
-          "epss_percentile": 0.07,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-55296",
-          "title": "In prepare_app_cache_dir of utils.cpp, there is a possible permission bypass…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:05.307+09:00",
+          "published_at": "2026-12-02T05:19:08.167+09:00",
           "poc_count": 0,
           "epss": 0.0018,
           "epss_percentile": 0.07,
@@ -13729,8 +13827,8 @@
           "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
         },
         {
-          "id": "CVE-2026-55293",
-          "title": "In onDataPathRequest of WifiAwareDataPathStateManager.java, there is a possible…",
+          "id": "CVE-2026-58852",
+          "title": "In addOverlayWindowLocked of DreamOverlayService.java, there is a possible…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -13746,7 +13844,7 @@
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:05.083+09:00",
+          "published_at": "2026-12-02T05:19:07.93+09:00",
           "poc_count": 0,
           "epss": 0.0018,
           "epss_percentile": 0.07,
@@ -13757,108 +13855,6 @@
           "product_family": "mobile",
           "attack_types": [
             "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-55291",
-          "title": "In multiple locations, there is a possible permission bypass due to a confused…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:04.973+09:00",
-          "poc_count": 0,
-          "epss": 0.0018,
-          "epss_percentile": 0.07,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-55267",
-          "title": "In multiple functions of PhoneInterfaceManager.java, there is a possible…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:04.857+09:00",
-          "poc_count": 0,
-          "epss": 0.0018,
-          "epss_percentile": 0.07,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-45530",
-          "title": "In ParseManifest of apex_manifest.cpp, there is a possible permission bypass…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:04.023+09:00",
-          "poc_count": 0,
-          "epss": 0.0018,
-          "epss_percentile": 0.08,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "other"
           ],
           "summary_what": null,
           "fix_versions": [],
