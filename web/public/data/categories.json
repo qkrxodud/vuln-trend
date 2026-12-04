@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 202,
-      "count_30d": 852,
+      "count_7d": 211,
+      "count_30d": 861,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 322,
-      "count_30d": 1418,
+      "count_7d": 330,
+      "count_30d": 1426,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 233,
-      "count_30d": 1784,
+      "count_7d": 234,
+      "count_30d": 1785,
       "kev_count": 32,
       "top": [
         {
@@ -2229,8 +2229,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 708,
-      "count_30d": 4476,
+      "count_7d": 715,
+      "count_30d": 4483,
       "kev_count": 274,
       "top": [
         {
@@ -3666,8 +3666,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 225,
-      "count_30d": 2468,
+      "count_7d": 236,
+      "count_30d": 2479,
       "kev_count": 463,
       "top": [
         {
@@ -4417,8 +4417,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 227,
-      "count_30d": 1122,
+      "count_7d": 231,
+      "count_30d": 1126,
       "kev_count": 14,
       "top": [
         {
@@ -5113,8 +5113,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 170,
-      "count_30d": 876,
+      "count_7d": 175,
+      "count_30d": 881,
       "kev_count": 165,
       "top": [
         {
@@ -5832,8 +5832,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 156,
-      "count_30d": 656,
+      "count_7d": 159,
+      "count_30d": 659,
       "kev_count": 33,
       "top": [
         {
@@ -5980,6 +5980,40 @@
             "12.5.0-02952"
           ],
           "patch_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0016"
+        },
+        {
+          "id": "CVE-2026-118743",
+          "title": "Server-side request forgery in Microsoft Copilot allows an authorized attacker…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-04T09:19:10.76+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-76812",
@@ -6501,48 +6535,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-59041",
-          "title": "In setRequestedApplicationGrammaticalGender of…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T06:17:21.49+09:00",
-          "poc_count": 0,
-          "epss": 0.0017,
-          "epss_percentile": 0.06,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 466,
-      "count_30d": 2331,
+      "count_7d": 474,
+      "count_30d": 2339,
       "kev_count": 238,
       "top": [
         {
