@@ -172,14 +172,14 @@
     "cvss": 9.8,
     "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "Azure API Management (APIM)",
+    "primary_product": "Azure API Management",
     "product_family": null,
     "attack_types": [
       "auth"
     ],
     "summary_what": "Azure API Management의 권한 부여 오류로 인증되지 않은 공격자가 네트워크를 통해 권한을 상승시킬 수 있습니다.",
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
   },
   {
     "id": "CVE-2026-80325",
@@ -191,7 +191,7 @@
       "epss": 0.2,
       "news": 0.0,
       "poc": 0.0,
-      "cvss": 9.3,
+      "cvss": 9.9,
       "decay": 0.0
     },
     "why_now": "CISA 악용 목록 등재",
@@ -203,10 +203,10 @@
     "poc_count": 0,
     "epss": 0.0070,
     "epss_percentile": 0.54,
-    "cvss": 9.3,
-    "cvss_version": "4.0",
+    "cvss": 9.9,
+    "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "PingIDM",
+    "primary_product": "Pingidm",
     "product_family": null,
     "attack_types": [
       "auth"
@@ -218,14 +218,14 @@
   {
     "id": "CVE-2026-80326",
     "title": "관리 객체 복사 과정에서 필드 수준 접근 제어가 제대로 보존되지 않아 권한이 낮은 사용자가 이를 우회하고 권한을 높이거나 애플리케이션을…",
-    "score": 60,
+    "score": 59,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
       "epss": 0.2,
       "news": 0.0,
       "poc": 0.0,
-      "cvss": 9.3,
+      "cvss": 8.8,
       "decay": 0.0
     },
     "why_now": "CISA 악용 목록 등재",
@@ -237,10 +237,10 @@
     "poc_count": 0,
     "epss": 0.0061,
     "epss_percentile": 0.50,
-    "cvss": 9.3,
-    "cvss_version": "4.0",
-    "severity": "CRITICAL",
-    "primary_product": "PingIDM",
+    "cvss": 8.8,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Pingidm",
     "product_family": null,
     "attack_types": [
       "other"
