@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 351,
-      "count_30d": 1411,
+      "count_7d": 353,
+      "count_30d": 1413,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 237,
-      "count_30d": 1786,
+      "count_7d": 240,
+      "count_30d": 1789,
       "kev_count": 32,
       "top": [
         {
@@ -1735,6 +1735,40 @@
           "poc_count": 0,
           "epss": 0.0040,
           "epss_percentile": 0.35,
+          "cvss": 9.3,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-144337",
+          "title": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-05T03:17:29.057+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 9.3,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
@@ -2189,49 +2223,15 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-141291",
-          "title": "When a sign-in or registration request failed, Postiz sent the error message…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T00:18:10.267+09:00",
-          "poc_count": 0,
-          "epss": 0.0056,
-          "epss_percentile": 0.48,
-          "cvss": 8.2,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 800,
-      "count_30d": 4475,
-      "kev_count": 274,
+      "count_7d": 802,
+      "count_30d": 4477,
+      "kev_count": 276,
       "top": [
         {
           "id": "CVE-2026-129243",
@@ -2270,6 +2270,74 @@
             "3.0.2"
           ],
           "patch_url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj"
+        },
+        {
+          "id": "CVE-2026-139934",
+          "title": "Azure API Management의 권한 부여 오류로 인증되지 않은 공격자가 네트워크를 통해 권한을 상승시킬 수 있습니다",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-07",
+          "kev_added_at": "2026-12-04",
+          "published_at": "2026-12-04T09:19:11.34+09:00",
+          "poc_count": 0,
+          "epss": 0.015,
+          "epss_percentile": 0.75,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Azure API Management (APIM)",
+          "product_family": null,
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "Azure API Management의 권한 부여 오류로 인증되지 않은 공격자가 네트워크를 통해 권한을 상승시킬 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-80325",
+          "title": "인증된 사용자가 정책 객체 검증을 악용해 IDM 서버에서 임의 스크립트를 실행하고 애플리케이션을 무단으로 제어할 수 있는 취약점입니다",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-07",
+          "kev_added_at": "2026-12-04",
+          "published_at": "2026-12-03T06:18:17.43+09:00",
+          "poc_count": 0,
+          "epss": 0.0070,
+          "epss_percentile": 0.54,
+          "cvss": 9.3,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "PingIDM",
+          "product_family": null,
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "인증된 사용자가 정책 객체 검증을 악용해 IDM 서버에서 임의 스크립트를 실행하고 애플리케이션을 무단으로 제어할 수 있는 취약점입니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-87887",
@@ -2881,87 +2949,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://community.zammad.org/t/take-care-local-privilege-escalation-cve-2026-102490-is-reported-as-being-actively-exploited/21297/2"
-        },
-        {
-          "id": "CVE-2026-71362",
-          "title": "Adobe Commerce is affected by an Incorrect Authorization vulnerability that…",
-          "score": 17,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 27.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -69.8
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-27",
-          "kev_added_at": "2026-09-24",
-          "published_at": "2026-08-12T03:18:21.61+09:00",
-          "poc_count": 0,
-          "epss": 0.92,
-          "epss_percentile": 0.999,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Adobe Commerce",
-          "product_family": "web_cms",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "2.4.4"
-          ],
-          "patch_url": "https://helpx.adobe.com/security/products/magento/apsb26-92.html"
-        },
-        {
-          "id": "CVE-2026-5430",
-          "title": "The JWT authentication mechanism accepts tokens signed with algorithms other…",
-          "score": 16,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 24.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -67.7
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-27",
-          "kev_added_at": "2026-09-24",
-          "published_at": "2026-08-06T17:16:33.24+09:00",
-          "poc_count": 0,
-          "epss": 0.80,
-          "epss_percentile": 0.997,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "WSO2 API Control Plane",
-          "product_family": "server",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "4.5.0.58",
-            "4.6.0.22"
-          ],
-          "patch_url": "https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2026/WSO2-2026-5328/"
         }
       ]
     },
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 145,
-      "count_30d": 808,
+      "count_7d": 146,
+      "count_30d": 809,
       "kev_count": 28,
       "top": [
         {
@@ -3665,8 +3660,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 234,
-      "count_30d": 2446,
+      "count_7d": 237,
+      "count_30d": 2449,
       "kev_count": 463,
       "top": [
         {
@@ -5111,8 +5106,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 192,
-      "count_30d": 881,
+      "count_7d": 193,
+      "count_30d": 882,
       "kev_count": 165,
       "top": [
         {
@@ -5588,6 +5583,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-77526",
+          "title": "FacturaScripts is an open source accounting and invoicing software",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-05T03:17:39.027+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-125812",
           "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')…",
           "score": 10,
@@ -5790,48 +5819,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-129109",
-          "title": "Calico installations managed by the Tigera Operator install a FlexVolume driver…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.4,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 9.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T02:19:05.47+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 9.4,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 165,
-      "count_30d": 666,
+      "count_7d": 166,
+      "count_30d": 667,
       "kev_count": 33,
       "top": [
         {
@@ -6538,9 +6533,9 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 508,
-      "count_30d": 2321,
-      "kev_count": 238,
+      "count_7d": 510,
+      "count_30d": 2323,
+      "kev_count": 239,
       "top": [
         {
           "id": "CVE-2026-61500",
@@ -6577,6 +6572,40 @@
             "3.2.1"
           ],
           "patch_url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
+        },
+        {
+          "id": "CVE-2026-80326",
+          "title": "관리 객체 복사 과정에서 필드 수준 접근 제어가 제대로 보존되지 않아 권한이 낮은 사용자가 이를 우회하고 권한을 높이거나 애플리케이션을…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-07",
+          "kev_added_at": "2026-12-04",
+          "published_at": "2026-12-03T06:18:17.59+09:00",
+          "poc_count": 0,
+          "epss": 0.0061,
+          "epss_percentile": 0.50,
+          "cvss": 9.3,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "PingIDM",
+          "product_family": null,
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": "관리 객체 복사 과정에서 필드 수준 접근 제어가 제대로 보존되지 않아 권한이 낮은 사용자가 이를 우회하고 권한을 높이거나 애플리케이션을 무단으로 제어할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-136716",
@@ -7256,44 +7285,6 @@
             "4.0.9.8"
           ],
           "patch_url": "https://cert-portal.siemens.com/productcert/html/ssa-580366.html"
-        },
-        {
-          "id": "CVE-2026-88771",
-          "title": "Improper input validation vulnerability in Citrix NetScaler ADC and Citrix…",
-          "score": 18,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 24.9,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -66.8
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-30",
-          "kev_added_at": "2026-09-27",
-          "published_at": "2026-09-28T02:16:56.26+09:00",
-          "poc_count": 0,
-          "epss": 0.83,
-          "epss_percentile": 0.997,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Citrix NetScaler ADC·Gateway",
-          "product_family": "network",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "13.1-64.23",
-            "13.1.37.279",
-            "14.1-73.37"
-          ],
-          "patch_url": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697096"
         }
       ]
     }
