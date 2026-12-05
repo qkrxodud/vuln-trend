@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 224,
-      "count_30d": 858,
+      "count_7d": 230,
+      "count_30d": 864,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 362,
-      "count_30d": 1422,
+      "count_7d": 374,
+      "count_30d": 1434,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 251,
-      "count_30d": 1800,
+      "count_7d": 396,
+      "count_30d": 1945,
       "kev_count": 32,
       "top": [
         {
@@ -2229,8 +2229,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 882,
-      "count_30d": 4557,
+      "count_7d": 1003,
+      "count_30d": 4678,
       "kev_count": 276,
       "top": [
         {
@@ -2955,8 +2955,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 159,
-      "count_30d": 822,
+      "count_7d": 166,
+      "count_30d": 829,
       "kev_count": 28,
       "top": [
         {
@@ -3660,8 +3660,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 240,
-      "count_30d": 2452,
+      "count_7d": 255,
+      "count_30d": 2467,
       "kev_count": 463,
       "top": [
         {
@@ -4411,8 +4411,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 283,
-      "count_30d": 1159,
+      "count_7d": 296,
+      "count_30d": 1172,
       "kev_count": 14,
       "top": [
         {
@@ -5106,8 +5106,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 199,
-      "count_30d": 888,
+      "count_7d": 208,
+      "count_30d": 897,
       "kev_count": 165,
       "top": [
         {
@@ -5825,8 +5825,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 170,
-      "count_30d": 671,
+      "count_7d": 178,
+      "count_30d": 679,
       "kev_count": 33,
       "top": [
         {
@@ -6533,8 +6533,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 532,
-      "count_30d": 2345,
+      "count_7d": 551,
+      "count_30d": 2364,
       "kev_count": 239,
       "top": [
         {
@@ -7293,8 +7293,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 1887,
-      "count_30d": 3135,
+      "count_7d": 1950,
+      "count_30d": 3198,
       "kev_count": 286,
       "top": [
         {
@@ -9496,8 +9496,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 175,
-      "count_30d": 1899,
+      "count_7d": 447,
+      "count_30d": 2171,
       "kev_count": 26,
       "top": [
         {
@@ -9943,6 +9943,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-142685",
+          "title": "The Essential Widgets plugin for WordPress is vulnerable to Privilege…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-05T19:17:34.993+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-142640",
+          "title": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-05T19:17:34.797+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-136043",
           "title": "Incorrect Privilege Assignment vulnerability in ShopApper Mobile App for…",
           "score": 10,
@@ -10176,75 +10244,6 @@
           "product_family": "web_cms",
           "attack_types": [
             "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-134963",
-          "title": "Improper Control of Generation of Code ('Code Injection') vulnerability in…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 9.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-27T22:17:23.347+09:00",
-          "poc_count": 0,
-          "epss": 0.0079,
-          "epss_percentile": 0.57,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-136115",
-          "title": "Incorrect Privilege Assignment vulnerability in expresstechsoftware MemberPress…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-28T04:16:59.73+09:00",
-          "poc_count": 0,
-          "epss": 0.0055,
-          "epss_percentile": 0.47,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "auth"
           ],
           "summary_what": null,
           "fix_versions": [],
