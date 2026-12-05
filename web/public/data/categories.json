@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 231,
-      "count_30d": 860,
+      "count_7d": 235,
+      "count_30d": 864,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 354,
-      "count_30d": 1391,
+      "count_7d": 357,
+      "count_30d": 1394,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 481,
-      "count_30d": 1989,
+      "count_7d": 485,
+      "count_30d": 1993,
       "kev_count": 32,
       "top": [
         {
@@ -2228,8 +2228,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 994,
-      "count_30d": 4539,
+      "count_7d": 996,
+      "count_30d": 4541,
       "kev_count": 276,
       "top": [
         {
@@ -2954,8 +2954,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 174,
-      "count_30d": 811,
+      "count_7d": 175,
+      "count_30d": 812,
       "kev_count": 28,
       "top": [
         {
@@ -5814,8 +5814,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 183,
-      "count_30d": 666,
+      "count_7d": 184,
+      "count_30d": 667,
       "kev_count": 33,
       "top": [
         {
@@ -6095,6 +6095,40 @@
           "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-141087",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in WPFunnels Team Mail Mint…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-06T01:18:25.76+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
           "attack_types": [
             "request_forgery"
           ],
@@ -6477,40 +6511,6 @@
           "product_family": null,
           "attack_types": [
             "auth",
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-87905",
-          "title": "A vulnerability in Veeam Backup & Replication allows an authenticated user with…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.5,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 8.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-04T04:17:35.977+09:00",
-          "poc_count": 0,
-          "epss": 0.0048,
-          "epss_percentile": 0.43,
-          "cvss": 8.5,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
             "request_forgery"
           ],
           "summary_what": null,
@@ -9485,8 +9485,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 571,
-      "count_30d": 2229,
+      "count_7d": 578,
+      "count_30d": 2236,
       "kev_count": 26,
       "top": [
         {
@@ -9932,6 +9932,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-141056",
+          "title": "Deserialization of Untrusted Data vulnerability in ExpressTech Quiz And Survey…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-06T01:18:24.24+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "rce"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-136071",
           "title": "Incorrect Privilege Assignment vulnerability in Tim's Solutions Tim’s Nextcloud…",
           "score": 10,
@@ -10198,40 +10232,6 @@
           "product_family": "web_cms",
           "attack_types": [
             "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-136043",
-          "title": "Incorrect Privilege Assignment vulnerability in ShopApper Mobile App for…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T22:17:13.33+09:00",
-          "poc_count": 0,
-          "epss": 0.0061,
-          "epss_percentile": 0.50,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "auth"
           ],
           "summary_what": null,
           "fix_versions": [],
