@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 240,
-      "count_30d": 874,
+      "count_7d": 231,
+      "count_30d": 860,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 381,
-      "count_30d": 1441,
+      "count_7d": 354,
+      "count_30d": 1391,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 458,
-      "count_30d": 2007,
+      "count_7d": 481,
+      "count_30d": 1989,
       "kev_count": 32,
       "top": [
         {
@@ -2122,6 +2122,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-145556",
+          "title": "SiYuan before 3.9.0-alpha.14 contains a stored cross-site scripting…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-05T23:17:18.58+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.1,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-133941",
           "title": "The country manager page of the JTL-Shop administration backend…",
           "score": 8,
@@ -2188,49 +2222,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-133938",
-          "title": "The backend language switch action (quick_change_language) of the JTL-Shop…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -1.5
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-27T18:17:01.53+09:00",
-          "poc_count": 0,
-          "epss": 0.0026,
-          "epss_percentile": 0.18,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss",
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1013,
-      "count_30d": 4688,
+      "count_7d": 994,
+      "count_30d": 4539,
       "kev_count": 276,
       "top": [
         {
@@ -2956,7 +2955,7 @@
       "key": "info",
       "label": "정보 노출",
       "count_7d": 174,
-      "count_30d": 837,
+      "count_30d": 811,
       "kev_count": 28,
       "top": [
         {
@@ -3660,8 +3659,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 256,
-      "count_30d": 2468,
+      "count_7d": 240,
+      "count_30d": 2425,
       "kev_count": 463,
       "top": [
         {
@@ -4363,56 +4362,46 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-53266",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter…",
+          "id": "CVE-2026-144937",
+          "title": "A vulnerability has been found in Tenda AC5 03.03.14.11",
           "score": 10,
           "score_breakdown": {
-            "kev": 50.0,
+            "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.3,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -49.3
+            "cvss": 9.9,
+            "decay": 0.0
           },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
           "kev_ransomware": false,
-          "kev_due_date": "2026-09-21",
-          "kev_added_at": "2026-09-18",
-          "published_at": "2026-06-25T18:16:44.643+09:00",
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-06T00:17:33.103+09:00",
           "poc_count": 0,
-          "epss": 0.0093,
-          "epss_percentile": 0.62,
-          "cvss": 8.8,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
           "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Linux Kernel",
-          "product_family": "os",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
           "attack_types": [
             "memory"
           ],
           "summary_what": null,
-          "fix_versions": [
-            "5.5",
-            "5.9",
-            "5.10.259",
-            "5.15.210",
-            "6.1.176",
-            "6.6.143",
-            "6.12.94",
-            "6.18.36",
-            "7.0.13"
-          ],
-          "patch_url": "https://git.kernel.org/stable/c/153ea96c806aea395daba907a4f88480b6ad5093"
+          "fix_versions": [],
+          "patch_url": null
         }
       ]
     },
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 297,
-      "count_30d": 1173,
+      "count_7d": 299,
+      "count_30d": 1152,
       "kev_count": 14,
       "top": [
         {
@@ -5106,8 +5095,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 214,
-      "count_30d": 903,
+      "count_7d": 213,
+      "count_30d": 881,
       "kev_count": 165,
       "top": [
         {
@@ -5825,8 +5814,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 180,
-      "count_30d": 681,
+      "count_7d": 183,
+      "count_30d": 666,
       "kev_count": 33,
       "top": [
         {
@@ -6106,6 +6095,108 @@
           "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-136107",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in weDevs Dokan dokan-lite…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-05T23:17:13.467+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-136047",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Code Snippets Pro Code…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-05T23:17:12.6+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-135996",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in NSquared Simply Schedule…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-05T23:17:11.18+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
           "attack_types": [
             "request_forgery"
           ],
@@ -6425,116 +6516,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-126984",
-          "title": "A **server-side request forgery** flaw has been found in the…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -1.8
-          },
-          "why_now": "CVSS 10.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-27T01:17:50.623+09:00",
-          "poc_count": 0,
-          "epss": 0.0066,
-          "epss_percentile": 0.52,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-142693",
-          "title": "walt.id Wallet API v2 before 1.2.1 contains an unauthenticated server-side…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T10:17:54.79+09:00",
-          "poc_count": 0,
-          "epss": 0.0061,
-          "epss_percentile": 0.50,
-          "cvss": 8.6,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-128877",
-          "title": "IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.5,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 8.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T12:18:43.697+09:00",
-          "poc_count": 0,
-          "epss": 0.0037,
-          "epss_percentile": 0.33,
-          "cvss": 8.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 560,
-      "count_30d": 2373,
+      "count_7d": 555,
+      "count_30d": 2300,
       "kev_count": 239,
       "top": [
         {
@@ -9496,8 +9485,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 537,
-      "count_30d": 2261,
+      "count_7d": 571,
+      "count_30d": 2229,
       "kev_count": 26,
       "top": [
         {
@@ -9943,6 +9932,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-136071",
+          "title": "Incorrect Privilege Assignment vulnerability in Tim's Solutions Tim’s Nextcloud…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-05T23:17:13.117+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-141050",
           "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP…",
           "score": 10,
@@ -10213,41 +10236,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-141060",
-          "title": "Improper Control of Generation of Code ('Code Injection') vulnerability in…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.4,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 9.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T22:18:21.19+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 9.4,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
@@ -10255,7 +10243,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 1,
-      "count_30d": 83,
+      "count_30d": 82,
       "kev_count": 167,
       "top": [
         {
@@ -12471,7 +12459,7 @@
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
       "count_7d": 26,
-      "count_30d": 104,
+      "count_30d": 102,
       "kev_count": 141,
       "top": [
         {
