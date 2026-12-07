@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 218,
-      "count_30d": 851,
+      "count_7d": 223,
+      "count_30d": 856,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 323,
-      "count_30d": 1349,
+      "count_7d": 329,
+      "count_30d": 1355,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 489,
-      "count_30d": 1890,
+      "count_7d": 492,
+      "count_30d": 1893,
       "kev_count": 32,
       "top": [
         {
@@ -2228,8 +2228,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 987,
-      "count_30d": 4396,
+      "count_7d": 990,
+      "count_30d": 4399,
       "kev_count": 276,
       "top": [
         {
@@ -2954,8 +2954,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 178,
-      "count_30d": 797,
+      "count_7d": 183,
+      "count_30d": 802,
       "kev_count": 28,
       "top": [
         {
@@ -3659,8 +3659,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 211,
-      "count_30d": 2414,
+      "count_7d": 278,
+      "count_30d": 2481,
       "kev_count": 463,
       "top": [
         {
@@ -4361,35 +4361,34 @@
           "patch_url": "https://github.com/chainguard-forks/ingress-nginx/pull/68"
         },
         {
-          "id": "CVE-2026-138716",
-          "title": "A stack-based buffer overflow vulnerability in the POP3 protocol parser used by…",
+          "id": "CVE-2026-145861",
+          "title": "A vulnerability was determined in Edimax BR-6288ACL 1.12",
           "score": 10,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.5,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -0.8
+            "cvss": 9.9,
+            "decay": 0.0
           },
-          "why_now": "CVSS 10.0, 최근 공개",
+          "why_now": "CVSS 9.9, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-03T02:17:27.237+09:00",
+          "published_at": "2026-12-07T14:19:03.43+09:00",
           "poc_count": 0,
-          "epss": 0.015,
-          "epss_percentile": 0.75,
-          "cvss": 10.0,
-          "cvss_version": "4.0",
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
-            "memory",
-            "dos"
+            "memory"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -4400,8 +4399,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 298,
-      "count_30d": 1151,
+      "count_7d": 306,
+      "count_30d": 1159,
       "kev_count": 14,
       "top": [
         {
@@ -4533,6 +4532,40 @@
           "poc_count": 0,
           "epss": 0.010,
           "epss_percentile": 0.64,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-125657",
+          "title": "Allocation of Resources Without Limits or Throttling vulnerability in…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-07T14:19:00.347+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 8.7,
           "cvss_version": "4.0",
           "severity": "HIGH",
@@ -4853,6 +4886,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-130415",
+          "title": "Inefficient Algorithmic Complexity vulnerability in Absinthe.Relay.Connection…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-07T14:19:01.667+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.2,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-135843",
           "title": "Net::Server::PSGI versions through 2.018 for Perl allow a client that stops…",
           "score": 8,
@@ -5021,82 +5088,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-140010",
-          "title": "HTML Minifier Next is a configurable HTML minifier and the enhanced successor…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-01T07:17:30.87+09:00",
-          "poc_count": 0,
-          "epss": 0.0077,
-          "epss_percentile": 0.56,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-139998",
-          "title": "React Router is a router for React",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-01T07:17:29.05+09:00",
-          "poc_count": 0,
-          "epss": 0.0075,
-          "epss_percentile": 0.56,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 211,
-      "count_30d": 840,
+      "count_7d": 215,
+      "count_30d": 844,
       "kev_count": 165,
       "top": [
         {
@@ -5814,8 +5813,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 193,
-      "count_30d": 604,
+      "count_7d": 194,
+      "count_30d": 605,
       "kev_count": 33,
       "top": [
         {
@@ -6515,8 +6514,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 545,
-      "count_30d": 2265,
+      "count_7d": 557,
+      "count_30d": 2277,
       "kev_count": 239,
       "top": [
         {
@@ -7275,8 +7274,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 689,
-      "count_30d": 3183,
+      "count_7d": 1039,
+      "count_30d": 3533,
       "kev_count": 286,
       "top": [
         {
