@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 223,
-      "count_30d": 856,
+      "count_7d": 230,
+      "count_30d": 863,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 329,
-      "count_30d": 1355,
+      "count_7d": 341,
+      "count_30d": 1367,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 492,
-      "count_30d": 1893,
+      "count_7d": 503,
+      "count_30d": 1904,
       "kev_count": 32,
       "top": [
         {
@@ -2228,8 +2228,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 990,
-      "count_30d": 4399,
+      "count_7d": 1021,
+      "count_30d": 4430,
       "kev_count": 276,
       "top": [
         {
@@ -2954,8 +2954,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 183,
-      "count_30d": 802,
+      "count_7d": 188,
+      "count_30d": 807,
       "kev_count": 28,
       "top": [
         {
@@ -3659,8 +3659,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 278,
-      "count_30d": 2481,
+      "count_7d": 286,
+      "count_30d": 2489,
       "kev_count": 463,
       "top": [
         {
@@ -4361,8 +4361,8 @@
           "patch_url": "https://github.com/chainguard-forks/ingress-nginx/pull/68"
         },
         {
-          "id": "CVE-2026-145861",
-          "title": "A vulnerability was determined in Edimax BR-6288ACL 1.12",
+          "id": "CVE-2026-145883",
+          "title": "A security vulnerability has been detected in Tenda AC8 02.03.01.90_multi",
           "score": 10,
           "score_breakdown": {
             "kev": 0.0,
@@ -4378,7 +4378,7 @@
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-07T14:19:03.43+09:00",
+          "published_at": "2026-12-07T20:17:34.03+09:00",
           "poc_count": 0,
           "epss": null,
           "epss_percentile": null,
@@ -4399,8 +4399,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 306,
-      "count_30d": 1159,
+      "count_7d": 312,
+      "count_30d": 1165,
       "kev_count": 14,
       "top": [
         {
@@ -5094,8 +5094,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 215,
-      "count_30d": 844,
+      "count_7d": 221,
+      "count_30d": 850,
       "kev_count": 165,
       "top": [
         {
@@ -5673,6 +5673,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-146463",
+          "title": "The Electronic Bulletin Board System developed by Excellent Infotek has an…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-07T18:18:53.77+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-64883",
           "title": "Path traversal in the WebDAV interface (DotWebdavHelper and the WebDAV…",
           "score": 10,
@@ -5773,48 +5807,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-129109",
-          "title": "Calico installations managed by the Tigera Operator install a FlexVolume driver…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.4,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 9.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T02:19:05.47+09:00",
-          "poc_count": 0,
-          "epss": 0.0091,
-          "epss_percentile": 0.61,
-          "cvss": 9.4,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 194,
-      "count_30d": 605,
+      "count_7d": 198,
+      "count_30d": 609,
       "kev_count": 33,
       "top": [
         {
@@ -6514,8 +6514,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 557,
-      "count_30d": 2277,
+      "count_7d": 563,
+      "count_30d": 2283,
       "kev_count": 239,
       "top": [
         {
@@ -9477,8 +9477,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 600,
-      "count_30d": 2053,
+      "count_7d": 616,
+      "count_30d": 2069,
       "kev_count": 26,
       "top": [
         {
