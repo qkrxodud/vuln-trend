@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 242,
-      "count_30d": 898,
+      "count_7d": 206,
+      "count_30d": 874,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 337,
-      "count_30d": 1423,
+      "count_7d": 297,
+      "count_30d": 1396,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 562,
-      "count_30d": 1966,
+      "count_7d": 485,
+      "count_30d": 1936,
       "kev_count": 33,
       "top": [
         {
@@ -2045,14 +2045,16 @@
           "cvss": 8.7,
           "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": null,
+          "primary_product": "Snipe-It",
           "product_family": null,
           "attack_types": [
             "xss"
           ],
           "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "8.8.0"
+          ],
+          "patch_url": "https://github.com/grokability/snipe-it/commit/0130a89ddb3d64f54aef5d3e93157d0352bfaa31"
         },
         {
           "id": "CVE-2026-145062",
@@ -2229,8 +2231,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1078,
-      "count_30d": 4512,
+      "count_7d": 934,
+      "count_30d": 4468,
       "kev_count": 276,
       "top": [
         {
@@ -2955,8 +2957,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 190,
-      "count_30d": 816,
+      "count_7d": 178,
+      "count_30d": 814,
       "kev_count": 28,
       "top": [
         {
@@ -3070,6 +3072,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-71412",
+          "title": "The proprietary 2.4G radio protocol used by the Natec Octopus 2 wireless…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T00:18:08.213+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.6,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-76812",
           "title": "CKAN MCP Server is a tool for querying CKAN open data portals",
           "score": 8,
@@ -3100,6 +3136,40 @@
             "auth",
             "info",
             "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-59367",
+          "title": "The embedded LDAP server provided by the spring-ldap-test artifact listens on…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.4,
+            "decay": -1.2
+          },
+          "why_now": "CVSS 9.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-02T17:17:41.13+09:00",
+          "poc_count": 0,
+          "epss": 0.0053,
+          "epss_percentile": 0.46,
+          "cvss": 9.4,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -3197,6 +3267,40 @@
           "epss": 0.011,
           "epss_percentile": 0.65,
           "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-144308",
+          "title": "A maliciously crafted webpage, when visited by a user with the Autodesk Fusion…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T00:17:48.617+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.0,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -3549,117 +3653,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-138727",
-          "title": "An uncontrolled resource consumption vulnerability in WatchGuard Endpoint…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -0.9
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T02:17:29.073+09:00",
-          "poc_count": 0,
-          "epss": 0.0022,
-          "epss_percentile": 0.12,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info",
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-142136",
-          "title": "A flaw was found in the Keycloak Operator, which is used to manage Keycloak…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 8.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T01:17:54.177+09:00",
-          "poc_count": 0,
-          "epss": 0.0053,
-          "epss_percentile": 0.46,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-141018",
-          "title": "Insertion of Sensitive Information into Externally-Accessible File or Directory…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T22:18:19.597+09:00",
-          "poc_count": 0,
-          "epss": 0.0068,
-          "epss_percentile": 0.53,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 392,
-      "count_30d": 2609,
+      "count_7d": 374,
+      "count_30d": 2644,
       "kev_count": 463,
       "top": [
         {
@@ -4394,8 +4395,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 302,
-      "count_30d": 1160,
+      "count_7d": 250,
+      "count_30d": 1162,
       "kev_count": 14,
       "top": [
         {
@@ -5090,8 +5091,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 245,
-      "count_30d": 884,
+      "count_7d": 203,
+      "count_30d": 861,
       "kev_count": 165,
       "top": [
         {
@@ -5809,8 +5810,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 224,
-      "count_30d": 637,
+      "count_7d": 182,
+      "count_30d": 630,
       "kev_count": 33,
       "top": [
         {
@@ -5978,6 +5979,40 @@
           "epss": 0.0050,
           "epss_percentile": 0.44,
           "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-126260",
+          "title": "A server-side request forgery (ssrf) vulnerability in Fortinet FortiAnalyzer…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T00:17:44.22+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -6468,48 +6503,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-58909",
-          "title": "In pinItem of DockViewModel.kt, there is a possible permission bypass due to a…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T04:17:43.173+09:00",
-          "poc_count": 0,
-          "epss": 0.0023,
-          "epss_percentile": 0.15,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 570,
-      "count_30d": 2332,
+      "count_7d": 488,
+      "count_30d": 2319,
       "kev_count": 239,
       "top": [
         {
@@ -9471,8 +9472,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 678,
-      "count_30d": 2115,
+      "count_7d": 591,
+      "count_30d": 2055,
       "kev_count": 26,
       "top": [
         {
@@ -10960,8 +10961,8 @@
     {
       "key": "dev",
       "label": "개발 라이브러리·도구",
-      "count_7d": 13,
-      "count_30d": 176,
+      "count_7d": 14,
+      "count_30d": 195,
       "kev_count": 72,
       "top": [
         {
@@ -11687,8 +11688,8 @@
           "patch_url": "https://github.com/michaelschwarz/Ajax.NET-Professional/commit/b0e63be5f0bb20dfce507cb8a1a9568f6e73de57"
         },
         {
-          "id": "CVE-2026-142072",
-          "title": "Directus 11.0.0 before 12.4.0 contains an incorrect authorization vulnerability…",
+          "id": "CVE-2026-137980",
+          "title": "undici is an HTTP client for Node.js",
           "score": 7,
           "score_breakdown": {
             "kev": 0.0,
@@ -11696,31 +11697,32 @@
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -1.0
+            "cvss": 7.5,
+            "decay": -0.4
           },
-          "why_now": "CVSS 8.1, 최근 공개",
+          "why_now": "CVSS 7.5, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-02T21:17:24.28+09:00",
+          "published_at": "2026-12-05T19:17:32.183+09:00",
           "poc_count": 0,
-          "epss": 0.0054,
-          "epss_percentile": 0.47,
-          "cvss": 8.1,
+          "epss": 0.0074,
+          "epss_percentile": 0.56,
+          "cvss": 7.5,
           "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": "Directus",
+          "primary_product": "Undici",
           "product_family": "dev",
           "attack_types": [
-            "auth"
+            "dos"
           ],
           "summary_what": null,
           "fix_versions": [
-            "12.4.0"
+            "7.30.4",
+            "8.14.1"
           ],
-          "patch_url": "https://github.com/directus/directus/pull/27813"
+          "patch_url": "https://cna.openjsf.org/security-advisories.html"
         }
       ]
     },
@@ -12439,7 +12441,7 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 24,
+      "count_7d": 15,
       "count_30d": 110,
       "kev_count": 141,
       "top": [
@@ -13135,8 +13137,8 @@
     {
       "key": "mobile",
       "label": "모바일",
-      "count_7d": 83,
-      "count_30d": 106,
+      "count_7d": 0,
+      "count_30d": 107,
       "kev_count": 98,
       "top": [
         {
