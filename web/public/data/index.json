@@ -1,5 +1,40 @@
 [
   {
+    "id": "CVE-2026-142748",
+    "title": ".NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다",
+    "score": 63,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 2.8,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-12",
+    "kev_added_at": "2026-12-09",
+    "published_at": "2026-12-09T03:23:30.16+09:00",
+    "poc_count": 0,
+    "epss": 0.092,
+    "epss_percentile": 0.95,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": ".NET",
+    "product_family": "dev",
+    "attack_types": [
+      "rce",
+      "injection"
+    ],
+    "summary_what": " .NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
     "id": "CVE-2026-61500",
     "title": "비암호학적 난수 생성기 출력 노출로 세션 서명 키를 복구할 수 있어, 원격 공격자가 관리자 세션을 위조하고 서버 코드 설정 기능을 통해 원격…",
     "score": 62,
@@ -3660,39 +3695,5 @@
       "26.7.1"
     ],
     "patch_url": "https://support.apple.com/en-us/149225"
-  },
-  {
-    "id": "CVE-2026-130196",
-    "title": "Deserialization of untrusted data in Microsoft Office SharePoint allows an…",
-    "score": 13,
-    "score_breakdown": {
-      "kev": 0.0,
-      "ransomware": 0.0,
-      "epss": 3.2,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -0.1
-    },
-    "why_now": "30일 내 악용 확률 상위 4%",
-    "is_kev": false,
-    "kev_ransomware": false,
-    "kev_due_date": null,
-    "kev_added_at": null,
-    "published_at": "2026-12-09T03:21:40.003+09:00",
-    "poc_count": 0,
-    "epss": 0.11,
-    "epss_percentile": 0.96,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": null,
-    "product_family": null,
-    "attack_types": [
-      "rce"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
   }
 ]
