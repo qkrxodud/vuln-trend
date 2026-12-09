@@ -32,7 +32,7 @@
     ],
     "summary_what": " .NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
   },
   {
     "id": "CVE-2026-61500",
@@ -137,7 +137,7 @@
     ],
     "summary_what": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행 취약점입니다.",
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://my.f5.com/manage/s/article/K000163963"
   },
   {
     "id": "CVE-2026-145693",
@@ -288,6 +288,83 @@
     "patch_url": "https://www.drupal.org/sa-core-2026-019"
   },
   {
+    "id": "CVE-2026-52910",
+    "title": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다",
+    "score": 58,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 7.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-12",
+    "kev_added_at": "2026-12-09",
+    "published_at": "2026-06-20T00:16:35.487+09:00",
+    "poc_count": 0,
+    "epss": 0.0016,
+    "epss_percentile": 0.04,
+    "cvss": 7.8,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Linux Kernel",
+    "product_family": "os",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다.",
+    "fix_versions": [
+      "5.10.259",
+      "5.15.210",
+      "6.1.176",
+      "6.6.143",
+      "6.12.94",
+      "6.18.36",
+      "7.0.13"
+    ],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2026-131530",
+    "title": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는…",
+    "score": 57,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 6.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-12",
+    "kev_added_at": "2026-12-09",
+    "published_at": "2026-12-10T05:23:35.39+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 6.5,
+    "cvss_version": "3.1",
+    "severity": "MEDIUM",
+    "primary_product": "Cisco AsyncOS",
+    "product_family": "network",
+    "attack_types": [
+      "rce",
+      "injection"
+    ],
+    "summary_what": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는 취약점입니다.",
+    "fix_versions": [],
+    "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+  },
+  {
     "id": "CVE-2026-144435",
     "title": "특정 설정이 기본값이 아닌 True일 때, 높은 수준의 관리자 권한을 가진 인증된 공격자가 로컬 네트워크의 HTTP 서비스에 요청을 보낼 수…",
     "score": 57,
@@ -312,14 +389,16 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": "AI Guardrails and Red Team",
+    "primary_product": "AI Guardrails",
     "product_family": null,
     "attack_types": [
       "request_forgery"
     ],
     "summary_what": "특정 설정이 기본값이 아닌 True일 때, 높은 수준의 관리자 권한을 가진 인증된 공격자가 로컬 네트워크의 HTTP 서비스에 요청을 보낼 수 있으며 실제 악용된 사례가 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.160.5.1"
+    ],
+    "patch_url": "https://my.f5.com/manage/s/article/K000163962"
   },
   {
     "id": "CVE-2026-139934",
@@ -390,6 +469,40 @@
       "0.8.6"
     ],
     "patch_url": "https://github.com/Project-MONAI/MONAILabel/pull/1915"
+  },
+  {
+    "id": "CVE-2026-23871",
+    "title": "외부 광고 응답 URL 검증이 불완전해, 공격자가 조작한 메시지를 표시할 때 피해자 기기의 IP 정보가 노출될 수 있습니다",
+    "score": 54,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 3.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-23",
+    "kev_added_at": "2026-12-09",
+    "published_at": "2026-11-21T02:18:25.933+09:00",
+    "poc_count": 0,
+    "epss": 0.0048,
+    "epss_percentile": 0.43,
+    "cvss": 3.5,
+    "cvss_version": "3.1",
+    "severity": "LOW",
+    "primary_product": "Whatsapp",
+    "product_family": "mobile",
+    "attack_types": [
+      "request_forgery"
+    ],
+    "summary_what": "외부 광고 응답 URL 검증이 불완전해, 공격자가 조작한 메시지를 표시할 때 피해자 기기의 IP 정보가 노출될 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": "https://www.facebook.com/security/advisories/cve-2026-23871"
   },
   {
     "id": "CVE-2026-80326",
@@ -3584,110 +3697,5 @@
       "4.6.0.22"
     ],
     "patch_url": "https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2026/WSO2-2026-5328/"
-  },
-  {
-    "id": "CVE-2026-123007",
-    "title": "This issue affects NGINX Plus or NGINX Open Source configurations that use…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 0.0,
-      "ransomware": 0.0,
-      "epss": 14.7,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.1,
-      "decay": -8.5
-    },
-    "why_now": "30일 내 악용 확률 상위 1%",
-    "is_kev": false,
-    "kev_ransomware": false,
-    "kev_due_date": null,
-    "kev_added_at": null,
-    "published_at": "2026-11-19T01:18:04.047+09:00",
-    "poc_count": 0,
-    "epss": 0.49,
-    "epss_percentile": 0.98,
-    "cvss": 8.1,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Dos",
-    "product_family": null,
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": "https://github.com/chainguard-forks/ingress-nginx/pull/69"
-  },
-  {
-    "id": "CVE-2026-125682",
-    "title": "Zohocorp ManageEngine ADManager Plus version below 8043 was affected by an…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 0.0,
-      "ransomware": 0.0,
-      "epss": 7.1,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.8,
-      "decay": -2.2
-    },
-    "why_now": "30일 내 악용 확률 상위 2%",
-    "is_kev": false,
-    "kev_ransomware": false,
-    "kev_due_date": null,
-    "kev_added_at": null,
-    "published_at": "2026-12-02T20:17:36.35+09:00",
-    "poc_count": 0,
-    "epss": 0.24,
-    "epss_percentile": 0.97,
-    "cvss": 8.8,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
-    "attack_types": [
-      "rce",
-      "injection"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
-  },
-  {
-    "id": "CVE-2023-22894",
-    "title": "Strapi through 4.5.5 allows attackers (with access to the admin panel) to…",
-    "score": 13,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 1.1,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 4.9,
-      "decay": -42.7
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-11",
-    "kev_added_at": "2026-10-08",
-    "published_at": "2023-04-20T01:15:07.303+09:00",
-    "poc_count": 0,
-    "epss": 0.038,
-    "epss_percentile": 0.90,
-    "cvss": 4.9,
-    "cvss_version": "3.1",
-    "severity": "MEDIUM",
-    "primary_product": "Strapi",
-    "product_family": "web_cms",
-    "attack_types": [
-      "info"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "4.8.0"
-    ],
-    "patch_url": "https://strapi.io/blog/security-disclosure-of-vulnerabilities-cve"
   }
 ]

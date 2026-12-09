@@ -3,9 +3,9 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 211,
-      "count_30d": 918,
-      "kev_count": 333,
+      "count_7d": 244,
+      "count_30d": 951,
+      "kev_count": 334,
       "top": [
         {
           "id": "CVE-2026-142748",
@@ -40,7 +40,7 @@
           ],
           "summary_what": " .NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
         },
         {
           "id": "CVE-2026-145717",
@@ -75,7 +75,42 @@
           ],
           "summary_what": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행 취약점입니다.",
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://my.f5.com/manage/s/article/K000163963"
+        },
+        {
+          "id": "CVE-2026-131530",
+          "title": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-12",
+          "kev_added_at": "2026-12-09",
+          "published_at": "2026-12-10T05:23:35.39+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 6.5,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": "Cisco AsyncOS",
+          "product_family": "network",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는 취약점입니다.",
+          "fix_versions": [],
+          "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
         },
         {
           "id": "CVE-2026-40217",
@@ -714,53 +749,15 @@
             "12.2.4"
           ],
           "patch_url": "https://security.paloaltonetworks.com/CVE-2026-0322"
-        },
-        {
-          "id": "CVE-2026-129245",
-          "title": "GeoServer is an open source server that allows users to share and edit…",
-          "score": 16,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 6.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.2,
-            "decay": 0.0
-          },
-          "why_now": "30일 내 악용 확률 상위 2%",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T06:20:15.57+09:00",
-          "poc_count": 0,
-          "epss": 0.22,
-          "epss_percentile": 0.97,
-          "cvss": 9.2,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection",
-            "auth",
-            "info",
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 300,
-      "count_30d": 1451,
-      "kev_count": 315,
+      "count_7d": 344,
+      "count_30d": 1495,
+      "kev_count": 316,
       "top": [
         {
           "id": "CVE-2026-142748",
@@ -795,7 +792,7 @@
           ],
           "summary_what": " .NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
         },
         {
           "id": "CVE-2026-145717",
@@ -830,7 +827,7 @@
           ],
           "summary_what": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행 취약점입니다.",
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://my.f5.com/manage/s/article/K000163963"
         },
         {
           "id": "CVE-2026-120705",
@@ -869,6 +866,41 @@
             "3.0.2"
           ],
           "patch_url": "https://github.com/geoserver/geoserver/pull/9928"
+        },
+        {
+          "id": "CVE-2026-131530",
+          "title": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-12",
+          "kev_added_at": "2026-12-09",
+          "published_at": "2026-12-10T05:23:35.39+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 6.5,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": "Cisco AsyncOS",
+          "product_family": "network",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는 취약점입니다.",
+          "fix_versions": [],
+          "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
         },
         {
           "id": "CVE-2026-40217",
@@ -1473,52 +1505,14 @@
             "10.0.26100.33650"
           ],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96951"
-        },
-        {
-          "id": "CVE-2026-0322",
-          "title": "A remote code execution (RCE) vulnerability in the management interface of Palo…",
-          "score": 16,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.2,
-            "decay": -41.7
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-17",
-          "kev_added_at": "2026-10-14",
-          "published_at": "2026-10-15T03:17:07.743+09:00",
-          "poc_count": 0,
-          "epss": 0.024,
-          "epss_percentile": 0.84,
-          "cvss": 7.2,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Palo Alto PAN-OS",
-          "product_family": "network",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "10.2.0",
-            "12.2.4"
-          ],
-          "patch_url": "https://security.paloaltonetworks.com/CVE-2026-0322"
         }
       ]
     },
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 450,
-      "count_30d": 1949,
+      "count_7d": 527,
+      "count_30d": 2026,
       "kev_count": 33,
       "top": [
         {
@@ -1624,6 +1618,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-52881",
+          "title": "MantisBT is an open source bug tracker",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T05:25:15.477+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-52847",
+          "title": "MantisBT is an open source bug tracker",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T05:25:15.3+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-110781",
           "title": "ESPHome is a system to control microcontrollers remotely through Home…",
           "score": 9,
@@ -1658,6 +1720,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-93837",
+          "title": "Sucuri Security is vulnerable to second-order Stored Cross-Site Scripting via…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:23:44.457+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-144337",
           "title": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated…",
           "score": 9,
@@ -1682,6 +1778,40 @@
           "cvss": 9.3,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-62944",
+          "title": "MantisBT is an open source bug tracker",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T05:25:55.18+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.6,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
@@ -1789,6 +1919,41 @@
           "product_family": null,
           "attack_types": [
             "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-122256",
+          "title": "PicPeak is an open-source, self-hosted photo and video gallery platform for…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T06:41:20.903+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss",
+            "path"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -2031,186 +2196,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-145627",
-          "title": "Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-06T10:18:19.123+09:00",
-          "poc_count": 0,
-          "epss": 0.0065,
-          "epss_percentile": 0.52,
-          "cvss": 8.7,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-145620",
-          "title": "Snipe-IT before 8.8.0 contains a stored cross-site scripting vulnerability…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-06T10:18:17.767+09:00",
-          "poc_count": 0,
-          "epss": 0.0051,
-          "epss_percentile": 0.44,
-          "cvss": 8.7,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Snipe-It",
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "8.8.0"
-          ],
-          "patch_url": "https://github.com/grokability/snipe-it/commit/0130a89ddb3d64f54aef5d3e93157d0352bfaa31"
-        },
-        {
-          "id": "CVE-2026-18543",
-          "title": "GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T04:18:05.88+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-124042",
-          "title": "In Progress WhatsUp Gold versions prior to 26.1.0, multiple DOM-based…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.3,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 8.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T02:17:38.167+09:00",
-          "poc_count": 0,
-          "epss": 0.0066,
-          "epss_percentile": 0.52,
-          "cvss": 8.3,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-145062",
-          "title": "SiYuan 3.8.10 before 3.8.11 fails to escape custom block attribute names from…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.9
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T02:19:36.963+09:00",
-          "poc_count": 0,
-          "epss": 0.010,
-          "epss_percentile": 0.65,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 924,
-      "count_30d": 4571,
+      "count_7d": 1151,
+      "count_30d": 4796,
       "kev_count": 276,
       "top": [
         {
@@ -2939,8 +2932,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 175,
-      "count_30d": 837,
+      "count_7d": 219,
+      "count_30d": 881,
       "kev_count": 28,
       "top": [
         {
@@ -3155,6 +3148,40 @@
           "product_family": null,
           "attack_types": [
             "auth",
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-146431",
+          "title": "Dropbear SSH before 2026.95 allows rapid extraction of private keys over a…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T05:24:04.69+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
             "info"
           ],
           "summary_what": null,
@@ -3606,50 +3633,58 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-116770",
-          "title": "The Host Group Updater, a standalone tool available with Secure Access prior to…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.0,
-            "decay": -1.6
-          },
-          "why_now": "CVSS 9.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-01T05:17:45.17+09:00",
-          "poc_count": 0,
-          "epss": 0.0066,
-          "epss_percentile": 0.53,
-          "cvss": 9.0,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1364,
-      "count_30d": 3525,
-      "kev_count": 463,
+      "count_7d": 1397,
+      "count_30d": 3558,
+      "kev_count": 464,
       "top": [
+        {
+          "id": "CVE-2026-52910",
+          "title": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-12",
+          "kev_added_at": "2026-12-09",
+          "published_at": "2026-06-20T00:16:35.487+09:00",
+          "poc_count": 0,
+          "epss": 0.0016,
+          "epss_percentile": 0.04,
+          "cvss": 7.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Linux Kernel",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다.",
+          "fix_versions": [
+            "5.10.259",
+            "5.15.210",
+            "6.1.176",
+            "6.6.143",
+            "6.12.94",
+            "6.18.36",
+            "7.0.13"
+          ],
+          "patch_url": null
+        },
         {
           "id": "CVE-2026-111497",
           "title": "Brotli 디코더의 버퍼 오버플로 취약점으로 원격 비인증 공격자가 메모리를 손상·노출하거나 서비스 거부 및 임의 코드 실행을 유발할 수…",
@@ -4334,48 +4369,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-135352",
-          "title": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:22:35.573+09:00",
-          "poc_count": 0,
-          "epss": 0.025,
-          "epss_percentile": 0.85,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 271,
-      "count_30d": 1207,
+      "count_7d": 293,
+      "count_30d": 1229,
       "kev_count": 14,
       "top": [
         {
@@ -5069,8 +5070,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 190,
-      "count_30d": 878,
+      "count_7d": 236,
+      "count_30d": 924,
       "kev_count": 165,
       "top": [
         {
@@ -5614,6 +5615,108 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-144060",
+          "title": "Unrestricted Upload of File with Dangerous Type vulnerability in Pdfcrowd Dev…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T00:18:35.99+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-147650",
+          "title": "Froxlor 2.1.0 before 2.3.17 contains a link-following vulnerability in…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:22:36.863+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-147484",
+          "title": "A vulnerability has been found in Finsys Dockhand up to 1.0.54",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:22:20.973+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-110388",
           "title": "Path Traversal Vulnerability in JP1/File Transmission Server/FTP",
           "score": 10,
@@ -5680,117 +5783,15 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-129563",
-          "title": "Path Traversal Vulnerability in JP1/IT Desktop Management 2",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T14:18:47.727+09:00",
-          "poc_count": 0,
-          "epss": 0.0067,
-          "epss_percentile": 0.53,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-146463",
-          "title": "The Electronic Bulletin Board System developed by Excellent Infotek has an…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-07T18:18:53.77+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.72,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-136469",
-          "title": "HP has identified potential security vulnerabilities in the HP advance software…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T07:19:20.507+09:00",
-          "poc_count": 0,
-          "epss": 0.016,
-          "epss_percentile": 0.76,
-          "cvss": 9.3,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 167,
-      "count_30d": 651,
-      "kev_count": 34,
+      "count_7d": 192,
+      "count_30d": 675,
+      "kev_count": 35,
       "top": [
         {
           "id": "CVE-2026-144435",
@@ -5817,14 +5818,50 @@
           "cvss": 6.5,
           "cvss_version": "3.1",
           "severity": "MEDIUM",
-          "primary_product": "AI Guardrails and Red Team",
+          "primary_product": "AI Guardrails",
           "product_family": null,
           "attack_types": [
             "request_forgery"
           ],
           "summary_what": "특정 설정이 기본값이 아닌 True일 때, 높은 수준의 관리자 권한을 가진 인증된 공격자가 로컬 네트워크의 HTTP 서비스에 요청을 보낼 수 있으며 실제 악용된 사례가 있습니다.",
+          "fix_versions": [
+            "10.160.5.1"
+          ],
+          "patch_url": "https://my.f5.com/manage/s/article/K000163962"
+        },
+        {
+          "id": "CVE-2026-23871",
+          "title": "외부 광고 응답 URL 검증이 불완전해, 공격자가 조작한 메시지를 표시할 때 피해자 기기의 IP 정보가 노출될 수 있습니다",
+          "score": 54,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 3.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-23",
+          "kev_added_at": "2026-12-09",
+          "published_at": "2026-11-21T02:18:25.933+09:00",
+          "poc_count": 0,
+          "epss": 0.0048,
+          "epss_percentile": 0.43,
+          "cvss": 3.5,
+          "cvss_version": "3.1",
+          "severity": "LOW",
+          "primary_product": "Whatsapp",
+          "product_family": "mobile",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": "외부 광고 응답 URL 검증이 불완전해, 공격자가 조작한 메시지를 표시할 때 피해자 기기의 IP 정보가 노출될 수 있습니다.",
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://www.facebook.com/security/advisories/cve-2026-23871"
         },
         {
           "id": "CVE-2026-134624",
@@ -6314,40 +6351,6 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-118743",
-          "title": "Server-side request forgery in Microsoft Copilot allows an authorized attacker…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-04T09:19:10.76+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.68,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2026-136475",
           "title": "HP has identified potential security vulnerabilities in the HP advance software…",
           "score": 9,
@@ -6382,64 +6385,27 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-83548",
-          "title": "A Pre-authentication SSRF vulnerability exists in the SMA1000 Appliance Work…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 23.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -74.9
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-05",
-          "kev_added_at": "2026-09-02",
-          "published_at": "2026-09-02T07:17:13.17+09:00",
-          "poc_count": 0,
-          "epss": 0.79,
-          "epss_percentile": 0.997,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "SonicWall SMA 1000",
-          "product_family": "network",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "12.4.3-03526",
-            "12.5.0-02952"
-          ],
-          "patch_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0016"
-        },
-        {
-          "id": "CVE-2026-104156",
-          "title": "In handleIntent of BluetoothPeripheralHandover.java, there is a possible way to…",
+          "id": "CVE-2026-144316",
+          "title": "Description\nNGINX Gateway Fabric applies tenant-supplied deployment patches…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.2
+            "decay": 0.0
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-08T04:17:27.337+09:00",
+          "published_at": "2026-12-10T00:56:15.707+09:00",
           "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -6453,32 +6419,66 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-77245",
-          "title": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products…",
+          "id": "CVE-2026-144078",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Forge12 Interactive GmbH…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.2,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -0.3
+            "cvss": 8.8,
+            "decay": 0.0
           },
-          "why_now": "CVSS 8.7, 최근 공개",
+          "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-08T01:18:26.35+09:00",
+          "published_at": "2026-12-10T00:18:36.843+09:00",
           "poc_count": 0,
-          "epss": 0.0067,
-          "epss_percentile": 0.53,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
-          "product_family": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-138448",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in VillaTheme Email Template…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T00:18:15.173+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
           "attack_types": [
             "request_forgery"
           ],
@@ -6491,8 +6491,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 560,
-      "count_30d": 2428,
+      "count_7d": 660,
+      "count_30d": 2529,
       "kev_count": 239,
       "top": [
         {
@@ -7253,8 +7253,50 @@
       "label": "운영체제",
       "count_7d": 417,
       "count_30d": 3544,
-      "kev_count": 286,
+      "kev_count": 287,
       "top": [
+        {
+          "id": "CVE-2026-52910",
+          "title": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-12",
+          "kev_added_at": "2026-12-09",
+          "published_at": "2026-06-20T00:16:35.487+09:00",
+          "poc_count": 0,
+          "epss": 0.0016,
+          "epss_percentile": 0.04,
+          "cvss": 7.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Linux Kernel",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다.",
+          "fix_versions": [
+            "5.10.259",
+            "5.15.210",
+            "6.1.176",
+            "6.6.143",
+            "6.12.94",
+            "6.18.36",
+            "7.0.13"
+          ],
+          "patch_url": null
+        },
         {
           "id": "CVE-2026-46300",
           "title": "skb 병합 과정에서 공유 프래그먼트 표시가 사라져 ESP가 페이지 캐시 데이터를 제자리에서 복호화할 수 있는 커널 취약점입니다",
@@ -7927,46 +7969,14 @@
             "6.16.9"
           ],
           "patch_url": "https://git.kernel.org/stable/c/0f28c4adbc4a97437874c9b669fd7958a8c6d6ce"
-        },
-        {
-          "id": "CVE-2026-139121",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nblk-mq…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -1.8
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-30T23:18:23.64+09:00",
-          "poc_count": 0,
-          "epss": 0.014,
-          "epss_percentile": 0.72,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "browser",
       "label": "브라우저",
-      "count_7d": 15,
-      "count_30d": 310,
+      "count_7d": 77,
+      "count_30d": 372,
       "kev_count": 112,
       "top": [
         {
@@ -8040,6 +8050,114 @@
             "17.5"
           ],
           "patch_url": "https://support.apple.com/en-us/120896"
+        },
+        {
+          "id": "CVE-2026-148093",
+          "title": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:23:34.443+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "159.0.8154.58"
+          ],
+          "patch_url": "https://issues.chromium.org/issues/577371959"
+        },
+        {
+          "id": "CVE-2026-141736",
+          "title": "Buffer overflow in ANGLE in Google Chrome prior to 158.0.8127.107 allowed a…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:21:27.643+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "158.0.8127.107"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+        },
+        {
+          "id": "CVE-2026-141729",
+          "title": "Buffer overflow in ANGLE in Google Chrome on on Android prior to 158.0.8127.107…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:21:26.373+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "158.0.8127.107"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
         },
         {
           "id": "CVE-2026-141722",
@@ -8150,6 +8268,42 @@
           "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
         },
         {
+          "id": "CVE-2026-148124",
+          "title": "Use after free in WebRTC in Google Chrome prior to 159.0.8154.58 allowed a…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:23:39.967+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "159.0.8154.58"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+        },
+        {
           "id": "CVE-2026-141735",
           "title": "Use after free in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote…",
           "score": 9,
@@ -8168,6 +8322,114 @@
           "kev_due_date": null,
           "kev_added_at": null,
           "published_at": "2026-12-09T16:21:27.44+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "158.0.8127.107"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+        },
+        {
+          "id": "CVE-2026-141732",
+          "title": "Use after free in Skia in Google Chrome prior to 158.0.8127.107 allowed a…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:21:26.923+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "158.0.8127.107"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+        },
+        {
+          "id": "CVE-2026-141728",
+          "title": "Use after free in Animation in Google Chrome prior to 158.0.8127.107 allowed a…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:21:26.17+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "158.0.8127.107"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+        },
+        {
+          "id": "CVE-2026-141727",
+          "title": "Use after free in Paint in Google Chrome prior to 158.0.8127.107 allowed a…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:21:25.957+09:00",
           "poc_count": 0,
           "epss": null,
           "epss_percentile": null,
@@ -8366,6 +8628,42 @@
           "patch_url": "https://github.com/v8/v8/commit/e0562d87ad9c17042b581582c99237d798572e67"
         },
         {
+          "id": "CVE-2026-141738",
+          "title": "Use after free in ANGLE in Google Chrome prior to 158.0.8127.107 allowed a…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:21:27.997+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.3,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "158.0.8127.107"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+        },
+        {
           "id": "CVE-2026-141718",
           "title": "Use after free in ServiceWorker in Google Chrome prior to 158.0.8127.107…",
           "score": 8,
@@ -8400,303 +8698,15 @@
             "158.0.8127.107"
           ],
           "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
-        },
-        {
-          "id": "CVE-2026-87491",
-          "title": "Out of bounds write in V8 in Google Chrome prior to 153.0.8010.36 allowed a…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 1.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -52.6
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-23",
-          "kev_added_at": "2026-09-09",
-          "published_at": "2026-09-09T10:17:05.887+09:00",
-          "poc_count": 0,
-          "epss": 0.038,
-          "epss_percentile": 0.90,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "153.0.8010.36"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_0808145027.html"
-        },
-        {
-          "id": "CVE-2026-134401",
-          "title": "Improper input validation in Variations in Google Chrome prior to 158.0.8127.88…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -3.0
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-24T09:17:30.46+09:00",
-          "poc_count": 0,
-          "epss": 0.022,
-          "epss_percentile": 0.83,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "158.0.8127.88"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html"
-        },
-        {
-          "id": "CVE-2026-147106",
-          "title": "Information disclosure in the Crash Reporting component",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.5,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 6.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T23:19:09.157+09:00",
-          "poc_count": 0,
-          "epss": 0.0064,
-          "epss_percentile": 0.52,
-          "cvss": 6.5,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "Firefox",
-          "product_family": "browser",
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "162.0"
-          ],
-          "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
-        },
-        {
-          "id": "CVE-2026-147104",
-          "title": "Information disclosure in the Layout: Form Controls component",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.5,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 6.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T23:19:07.467+09:00",
-          "poc_count": 0,
-          "epss": 0.0064,
-          "epss_percentile": 0.52,
-          "cvss": 6.5,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "Firefox",
-          "product_family": "browser",
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "162.0"
-          ],
-          "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
-        },
-        {
-          "id": "CVE-2026-147102",
-          "title": "Information disclosure in the Crash Reporting component",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.5,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 6.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T23:19:07.187+09:00",
-          "poc_count": 0,
-          "epss": 0.0064,
-          "epss_percentile": 0.52,
-          "cvss": 6.5,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "Firefox",
-          "product_family": "browser",
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "162.0"
-          ],
-          "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
-        },
-        {
-          "id": "CVE-2026-147138",
-          "title": "Denial-of-service in the Networking: HTTP component",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.5,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 6.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T23:19:12.293+09:00",
-          "poc_count": 0,
-          "epss": 0.0056,
-          "epss_percentile": 0.47,
-          "cvss": 6.5,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "Firefox",
-          "product_family": "browser",
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "162.0"
-          ],
-          "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
-        },
-        {
-          "id": "CVE-2026-131031",
-          "title": "Out of bounds write in GPU in Google Chrome prior to 158.0.8127.36 allowed a…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -3.8
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-18T06:18:00.92+09:00",
-          "poc_count": 0,
-          "epss": 0.0060,
-          "epss_percentile": 0.50,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "158.0.8127.36"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html"
-        },
-        {
-          "id": "CVE-2026-131077",
-          "title": "Out of bounds write in Tint in Google Chrome prior to 158.0.8127.36 allowed a…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -3.8
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-18T06:18:07.363+09:00",
-          "poc_count": 0,
-          "epss": 0.0044,
-          "epss_percentile": 0.40,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "158.0.8127.36"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html"
         }
       ]
     },
     {
       "key": "network",
       "label": "네트워크·보안 장비",
-      "count_7d": 1,
-      "count_30d": 1,
-      "kev_count": 176,
+      "count_7d": 2,
+      "count_30d": 2,
+      "kev_count": 177,
       "top": [
         {
           "id": "CVE-2026-145717",
@@ -8731,7 +8741,42 @@
           ],
           "summary_what": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행 취약점입니다.",
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://my.f5.com/manage/s/article/K000163963"
+        },
+        {
+          "id": "CVE-2026-131530",
+          "title": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-12",
+          "kev_added_at": "2026-12-09",
+          "published_at": "2026-12-10T05:23:35.39+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 6.5,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": "Cisco AsyncOS",
+          "product_family": "network",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는 취약점입니다.",
+          "fix_versions": [],
+          "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
         },
         {
           "id": "CVE-2026-118527",
@@ -9407,52 +9452,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://my.f5.com/manage/s/article/K000162605"
-        },
-        {
-          "id": "CVE-2026-86060",
-          "title": "RouterOS contains an argument-handling flaw in the SSH login\npath involving…",
-          "score": 11,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 26.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -75.6
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-13",
-          "kev_added_at": "2026-09-10",
-          "published_at": "2026-09-06T05:17:18.703+09:00",
-          "poc_count": 0,
-          "epss": 0.89,
-          "epss_percentile": 0.998,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "MikroTik RouterOS",
-          "product_family": "network",
-          "attack_types": [
-            "injection"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "6.49.21",
-            "7.23.4",
-            "7.24.2"
-          ],
-          "patch_url": "https://mikrotik.com/supportsec/september-2026-vulnerability/"
         }
       ]
     },
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 562,
-      "count_30d": 2037,
+      "count_7d": 693,
+      "count_30d": 2168,
       "kev_count": 26,
       "top": [
         {
@@ -9829,6 +9836,177 @@
           "patch_url": "https://helpx.adobe.com/security/products/magento/apsb26-146.html"
         },
         {
+          "id": "CVE-2026-118044",
+          "title": "The Black-Desk WordPress plugin before 1.10.14 does not perform capability or…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 10.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 10.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:19:12.947+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 10.0,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-144060",
+          "title": "Unrestricted Upload of File with Dangerous Type vulnerability in Pdfcrowd Dev…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T00:18:35.99+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-128839",
+          "title": "The Sirat Demo Importer WordPress plugin before 0.0.2 does not have…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:20:28.073+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-146629",
+          "title": "The Nav Menu Manager plugin for WordPress is vulnerable to Privilege Escalation…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T21:17:23.49+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-126674",
+          "title": "The HelpGent  WordPress plugin before 3.1.6 does not validate the extension of…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:20:26.693+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-141050",
           "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP…",
           "score": 9,
@@ -9891,6 +10069,40 @@
           "product_family": "web_cms",
           "attack_types": [
             "rce"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-127023",
+          "title": "The Coupon API WordPress plugin before 6.2.18 does not properly verify the API…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:20:27.57+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.3,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "injection"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -9989,211 +10201,6 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-138520",
-          "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T22:18:16.047+09:00",
-          "poc_count": 0,
-          "epss": 0.0083,
-          "epss_percentile": 0.59,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-142685",
-          "title": "The Essential Widgets plugin for WordPress is vulnerable to Privilege…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T19:17:34.993+09:00",
-          "poc_count": 0,
-          "epss": 0.0093,
-          "epss_percentile": 0.62,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-142640",
-          "title": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T19:17:34.797+09:00",
-          "poc_count": 0,
-          "epss": 0.0089,
-          "epss_percentile": 0.60,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-136071",
-          "title": "Incorrect Privilege Assignment vulnerability in Tim's Solutions Tim’s Nextcloud…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T23:17:13.117+09:00",
-          "poc_count": 0,
-          "epss": 0.0061,
-          "epss_percentile": 0.51,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-141455",
-          "title": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T16:17:24.77+09:00",
-          "poc_count": 0,
-          "epss": 0.017,
-          "epss_percentile": 0.78,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-144014",
-          "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T21:18:58.87+09:00",
-          "poc_count": 0,
-          "epss": 0.0075,
-          "epss_percentile": 0.56,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
           "primary_product": null,
           "product_family": "web_cms",
           "attack_types": [
@@ -10941,7 +10948,7 @@
       "key": "dev",
       "label": "개발 라이브러리·도구",
       "count_7d": 18,
-      "count_30d": 203,
+      "count_30d": 206,
       "kev_count": 73,
       "top": [
         {
@@ -10977,7 +10984,7 @@
           ],
           "summary_what": " .NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
         },
         {
           "id": "CVE-2026-40217",
@@ -13114,8 +13121,42 @@
       "label": "모바일",
       "count_7d": 0,
       "count_30d": 109,
-      "kev_count": 98,
+      "kev_count": 99,
       "top": [
+        {
+          "id": "CVE-2026-23871",
+          "title": "외부 광고 응답 URL 검증이 불완전해, 공격자가 조작한 메시지를 표시할 때 피해자 기기의 IP 정보가 노출될 수 있습니다",
+          "score": 54,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 3.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-23",
+          "kev_added_at": "2026-12-09",
+          "published_at": "2026-11-21T02:18:25.933+09:00",
+          "poc_count": 0,
+          "epss": 0.0048,
+          "epss_percentile": 0.43,
+          "cvss": 3.5,
+          "cvss_version": "3.1",
+          "severity": "LOW",
+          "primary_product": "Whatsapp",
+          "product_family": "mobile",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": "외부 광고 응답 URL 검증이 불완전해, 공격자가 조작한 메시지를 표시할 때 피해자 기기의 IP 정보가 노출될 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": "https://www.facebook.com/security/advisories/cve-2026-23871"
+        },
         {
           "id": "CVE-2026-86950",
           "title": "An out-of-bounds write issue was addressed with improved bounds checking",
@@ -13764,48 +13805,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-28646",
-          "title": "In setDeveloperVerificationResult of PackageInstallerService.java, there is a…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:03.533+09:00",
-          "poc_count": 0,
-          "epss": 0.0018,
-          "epss_percentile": 0.08,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
         }
       ]
     },
     {
       "key": "desktop",
       "label": "업무용·데스크톱 앱",
-      "count_7d": 30,
-      "count_30d": 208,
+      "count_7d": 37,
+      "count_30d": 215,
       "kev_count": 70,
       "top": [
         {
