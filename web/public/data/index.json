@@ -105,6 +105,41 @@
     "patch_url": null
   },
   {
+    "id": "CVE-2026-145717",
+    "title": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-12",
+    "kev_added_at": "2026-12-09",
+    "published_at": "2026-12-10T00:56:16.117+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "F5 BIG-IP",
+    "product_family": "network",
+    "attack_types": [
+      "rce",
+      "injection"
+    ],
+    "summary_what": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행 취약점입니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
     "id": "CVE-2026-145693",
     "title": "웹 페이지 생성 과정의 입력값 처리 오류로 발생한 교차 사이트 스크립팅 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 스푸핑을 수행할 수…",
     "score": 59,
@@ -251,6 +286,40 @@
       "11.4.14"
     ],
     "patch_url": "https://www.drupal.org/sa-core-2026-019"
+  },
+  {
+    "id": "CVE-2026-144435",
+    "title": "특정 설정이 기본값이 아닌 True일 때, 높은 수준의 관리자 권한을 가진 인증된 공격자가 로컬 네트워크의 HTTP 서비스에 요청을 보낼 수…",
+    "score": 57,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 6.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-23",
+    "kev_added_at": "2026-12-09",
+    "published_at": "2026-12-10T00:56:15.9+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 6.5,
+    "cvss_version": "3.1",
+    "severity": "MEDIUM",
+    "primary_product": "AI Guardrails and Red Team",
+    "product_family": null,
+    "attack_types": [
+      "request_forgery"
+    ],
+    "summary_what": "특정 설정이 기본값이 아닌 True일 때, 높은 수준의 관리자 권한을 가진 인증된 공격자가 로컬 네트워크의 HTTP 서비스에 요청을 보낼 수 있으며 실제 악용된 사례가 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
   },
   {
     "id": "CVE-2026-139934",
@@ -3620,80 +3689,5 @@
       "4.8.0"
     ],
     "patch_url": "https://strapi.io/blog/security-disclosure-of-vulnerabilities-cve"
-  },
-  {
-    "id": "CVE-2026-88779",
-    "title": "Vulnerability in NetScaler ADC and NetScaler Gateway",
-    "score": 13,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 3.4,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 7.5,
-      "decay": -47.6
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-07",
-    "kev_added_at": "2026-10-04",
-    "published_at": "2026-10-04T13:16:43.68+09:00",
-    "poc_count": 0,
-    "epss": 0.11,
-    "epss_percentile": 0.96,
-    "cvss": 7.5,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Citrix NetScaler ADC·Gateway",
-    "product_family": "network",
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "13.1-37.282",
-      "13.1-64.28",
-      "14.1-73.41"
-    ],
-    "patch_url": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697174"
-  },
-  {
-    "id": "CVE-2026-86950",
-    "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "score": 13,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 8.2,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.8,
-      "decay": -54.0
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-13",
-    "kev_added_at": "2026-09-29",
-    "published_at": "2026-09-29T05:17:11.193+09:00",
-    "poc_count": 0,
-    "epss": 0.27,
-    "epss_percentile": 0.98,
-    "cvss": 8.8,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "iOS·iPadOS",
-    "product_family": "mobile",
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "18.7.11",
-      "26.7.1"
-    ],
-    "patch_url": "https://support.apple.com/en-us/149225"
   }
 ]

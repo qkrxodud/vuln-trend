@@ -1,5 +1,362 @@
 [
   {
+    "id": "CVE-2026-145717",
+    "title": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-12",
+    "kev_added_at": "2026-12-09",
+    "published_at": "2026-12-10T00:56:16.117+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "F5 BIG-IP",
+    "product_family": "network",
+    "attack_types": [
+      "rce",
+      "injection"
+    ],
+    "summary_what": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행 취약점입니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2026-144435",
+    "title": "특정 설정이 기본값이 아닌 True일 때, 높은 수준의 관리자 권한을 가진 인증된 공격자가 로컬 네트워크의 HTTP 서비스에 요청을 보낼 수…",
+    "score": 57,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 6.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-23",
+    "kev_added_at": "2026-12-09",
+    "published_at": "2026-12-10T00:56:15.9+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 6.5,
+    "cvss_version": "3.1",
+    "severity": "MEDIUM",
+    "primary_product": "AI Guardrails and Red Team",
+    "product_family": null,
+    "attack_types": [
+      "request_forgery"
+    ],
+    "summary_what": "특정 설정이 기본값이 아닌 True일 때, 높은 수준의 관리자 권한을 가진 인증된 공격자가 로컬 네트워크의 HTTP 서비스에 요청을 보낼 수 있으며 실제 악용된 사례가 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2026-141735",
+    "title": "Use after free in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote…",
+    "score": 9,
+    "score_breakdown": {
+      "kev": 0.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 8.8,
+      "decay": 0.0
+    },
+    "why_now": "CVSS 8.8, 최근 공개",
+    "is_kev": false,
+    "kev_ransomware": false,
+    "kev_due_date": null,
+    "kev_added_at": null,
+    "published_at": "2026-12-09T16:21:27.44+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 8.8,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Chrome",
+    "product_family": "browser",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "158.0.8127.107"
+    ],
+    "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+  },
+  {
+    "id": "CVE-2026-141724",
+    "title": "Use after free in DOM in Google Chrome prior to 158.0.8127.107 allowed a remote…",
+    "score": 9,
+    "score_breakdown": {
+      "kev": 0.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 8.8,
+      "decay": 0.0
+    },
+    "why_now": "CVSS 8.8, 최근 공개",
+    "is_kev": false,
+    "kev_ransomware": false,
+    "kev_due_date": null,
+    "kev_added_at": null,
+    "published_at": "2026-12-09T16:21:24.543+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 8.8,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Chrome",
+    "product_family": "browser",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "158.0.8127.107"
+    ],
+    "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+  },
+  {
+    "id": "CVE-2026-141722",
+    "title": "Use after free in Preload in Google Chrome prior to 158.0.8127.107 allowed a…",
+    "score": 10,
+    "score_breakdown": {
+      "kev": 0.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.6,
+      "decay": 0.0
+    },
+    "why_now": "CVSS 9.6, 최근 공개",
+    "is_kev": false,
+    "kev_ransomware": false,
+    "kev_due_date": null,
+    "kev_added_at": null,
+    "published_at": "2026-12-09T16:21:24.173+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 9.6,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Chrome",
+    "product_family": "browser",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "158.0.8127.107"
+    ],
+    "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+  },
+  {
+    "id": "CVE-2026-141721",
+    "title": "Use after free in Loader in Google Chrome prior to 158.0.8127.107 allowed a…",
+    "score": 9,
+    "score_breakdown": {
+      "kev": 0.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 8.8,
+      "decay": 0.0
+    },
+    "why_now": "CVSS 8.8, 최근 공개",
+    "is_kev": false,
+    "kev_ransomware": false,
+    "kev_due_date": null,
+    "kev_added_at": null,
+    "published_at": "2026-12-09T16:21:23.76+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 8.8,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Chrome",
+    "product_family": "browser",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "158.0.8127.107"
+    ],
+    "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+  },
+  {
+    "id": "CVE-2026-141720",
+    "title": "Use after free in Media in Google Chrome prior to 158.0.8127.107 allowed a…",
+    "score": 9,
+    "score_breakdown": {
+      "kev": 0.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 8.8,
+      "decay": 0.0
+    },
+    "why_now": "CVSS 8.8, 최근 공개",
+    "is_kev": false,
+    "kev_ransomware": false,
+    "kev_due_date": null,
+    "kev_added_at": null,
+    "published_at": "2026-12-09T16:21:23.55+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 8.8,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Chrome",
+    "product_family": "browser",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "158.0.8127.107"
+    ],
+    "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+  },
+  {
+    "id": "CVE-2026-141719",
+    "title": "Use after free in Browser in Google Chrome prior to 158.0.8127.107 allowed a…",
+    "score": 10,
+    "score_breakdown": {
+      "kev": 0.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.6,
+      "decay": 0.0
+    },
+    "why_now": "CVSS 9.6, 최근 공개",
+    "is_kev": false,
+    "kev_ransomware": false,
+    "kev_due_date": null,
+    "kev_added_at": null,
+    "published_at": "2026-12-09T16:21:23.34+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 9.6,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Chrome",
+    "product_family": "browser",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "158.0.8127.107"
+    ],
+    "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+  },
+  {
+    "id": "CVE-2026-141718",
+    "title": "Use after free in ServiceWorker in Google Chrome prior to 158.0.8127.107…",
+    "score": 8,
+    "score_breakdown": {
+      "kev": 0.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 8.3,
+      "decay": 0.0
+    },
+    "why_now": "CVSS 8.3, 최근 공개",
+    "is_kev": false,
+    "kev_ransomware": false,
+    "kev_due_date": null,
+    "kev_added_at": null,
+    "published_at": "2026-12-09T16:21:23.107+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 8.3,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Chrome",
+    "product_family": "browser",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "158.0.8127.107"
+    ],
+    "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+  },
+  {
+    "id": "CVE-2026-141717",
+    "title": "Use after free in Forms in Google Chrome prior to 158.0.8127.107 allowed a…",
+    "score": 9,
+    "score_breakdown": {
+      "kev": 0.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 8.8,
+      "decay": 0.0
+    },
+    "why_now": "CVSS 8.8, 최근 공개",
+    "is_kev": false,
+    "kev_ransomware": false,
+    "kev_due_date": null,
+    "kev_added_at": null,
+    "published_at": "2026-12-09T16:21:22.897+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 8.8,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Chrome",
+    "product_family": "browser",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "158.0.8127.107"
+    ],
+    "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+  },
+  {
     "id": "CVE-2026-71359",
     "title": "Adobe Experience Manager Forms JEE is affected by a stored Cross-Site Scripting…",
     "score": 6,
@@ -19898,14 +20255,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141664"
   },
   {
     "id": "CVE-2026-141662",
@@ -20374,14 +20731,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141649"
   },
   {
     "id": "CVE-2026-141586",
@@ -23709,14 +24066,14 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135343"
   },
   {
     "id": "CVE-2026-135342",
@@ -23777,14 +24134,14 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135341"
   },
   {
     "id": "CVE-2026-135340",
@@ -23811,14 +24168,14 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135340"
   },
   {
     "id": "CVE-2026-135339",
@@ -23845,14 +24202,14 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135339"
   },
   {
     "id": "CVE-2026-135338",
@@ -33027,14 +33384,14 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130208"
   },
   {
     "id": "CVE-2026-130207",
@@ -33061,14 +33418,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130207"
   },
   {
     "id": "CVE-2026-130205",
@@ -33197,14 +33554,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130202"
   },
   {
     "id": "CVE-2026-130201",
@@ -33639,14 +33996,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130189"
   },
   {
     "id": "CVE-2026-130188",
@@ -34354,14 +34711,14 @@
     "cvss": 7.5,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130136"
   },
   {
     "id": "CVE-2026-130135",
@@ -34524,14 +34881,14 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130131"
   },
   {
     "id": "CVE-2026-130130",
@@ -34660,14 +35017,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130127"
   },
   {
     "id": "CVE-2026-130126",
@@ -34966,14 +35323,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130117"
   },
   {
     "id": "CVE-2026-130116",
@@ -35068,14 +35425,14 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130114"
   },
   {
     "id": "CVE-2026-130113",
@@ -35102,14 +35459,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130113"
   },
   {
     "id": "CVE-2026-130112",
@@ -35170,14 +35527,14 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130111"
   },
   {
     "id": "CVE-2026-130110",
@@ -35204,14 +35561,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130110"
   },
   {
     "id": "CVE-2026-130109",
@@ -35272,14 +35629,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130108"
   },
   {
     "id": "CVE-2026-130107",
@@ -35306,14 +35663,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130107"
   },
   {
     "id": "CVE-2026-130106",
@@ -35340,14 +35697,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130106"
   },
   {
     "id": "CVE-2026-130105",
@@ -35374,14 +35731,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130105"
   },
   {
     "id": "CVE-2026-130104",
@@ -35442,14 +35799,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130103"
   },
   {
     "id": "CVE-2026-130102",
@@ -35510,14 +35867,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130101"
   },
   {
     "id": "CVE-2026-130100",
@@ -35646,14 +36003,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130097"
   },
   {
     "id": "CVE-2026-130096",
@@ -35782,14 +36139,14 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129215"
   },
   {
     "id": "CVE-2026-129214",
@@ -36054,14 +36411,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129207"
   },
   {
     "id": "CVE-2026-129206",
@@ -36122,14 +36479,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129205"
   },
   {
     "id": "CVE-2026-129204",
@@ -36598,14 +36955,14 @@
     "cvss": 7.5,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129191"
   },
   {
     "id": "CVE-2026-128319",
@@ -47480,14 +47837,14 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Microsoft Office",
+    "product_family": "desktop",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122945"
   },
   {
     "id": "CVE-2026-122943",
@@ -65246,14 +65603,16 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Firefox",
+    "product_family": "browser",
     "attack_types": [
       "dos"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "162.0"
+    ],
+    "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
   },
   {
     "id": "CVE-2026-147137",
@@ -65604,14 +65963,16 @@
     "cvss": 4.2,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Firefox",
+    "product_family": "browser",
     "attack_types": [
       "other"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "162.0"
+    ],
+    "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
   },
   {
     "id": "CVE-2026-147126",
@@ -65638,14 +65999,16 @@
     "cvss": 4.2,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Firefox",
+    "product_family": "browser",
     "attack_types": [
       "other"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "162.0"
+    ],
+    "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
   },
   {
     "id": "CVE-2026-147125",
@@ -66290,14 +66653,16 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Firefox",
+    "product_family": "browser",
     "attack_types": [
       "info"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "162.0"
+    ],
+    "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
   },
   {
     "id": "CVE-2026-147105",
@@ -66356,14 +66721,16 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Firefox",
+    "product_family": "browser",
     "attack_types": [
       "info"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "162.0"
+    ],
+    "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
   },
   {
     "id": "CVE-2026-147103",
@@ -66424,14 +66791,16 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Firefox",
+    "product_family": "browser",
     "attack_types": [
       "info"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "162.0"
+    ],
+    "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
   },
   {
     "id": "CVE-2026-147101",
@@ -66654,14 +67023,16 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
+    "primary_product": "Firefox",
+    "product_family": "browser",
     "attack_types": [
       "memory"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "162.0"
+    ],
+    "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
   },
   {
     "id": "CVE-2026-147094",
