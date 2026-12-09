@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 259,
-      "count_30d": 931,
+      "count_7d": 271,
+      "count_30d": 943,
       "kev_count": 331,
       "top": [
         {
@@ -780,8 +780,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 375,
-      "count_30d": 1474,
+      "count_7d": 391,
+      "count_30d": 1490,
       "kev_count": 313,
       "top": [
         {
@@ -1539,8 +1539,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 511,
-      "count_30d": 1962,
+      "count_7d": 519,
+      "count_30d": 1970,
       "kev_count": 33,
       "top": [
         {
@@ -2193,29 +2193,29 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-137841",
-          "title": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra…",
+          "id": "CVE-2026-129293",
+          "title": "GeoServer is an open source server that allows users to share and edit…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -0.9
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 8.7, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-03T21:18:06.71+09:00",
+          "published_at": "2026-12-09T07:19:06.7+09:00",
           "poc_count": 0,
-          "epss": 0.0047,
-          "epss_percentile": 0.41,
-          "cvss": 8.7,
-          "cvss_version": "3.1",
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
+          "cvss_version": "4.0",
           "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
@@ -2231,8 +2231,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1124,
-      "count_30d": 4667,
+      "count_7d": 1144,
+      "count_30d": 4687,
       "kev_count": 276,
       "top": [
         {
@@ -2957,8 +2957,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 211,
-      "count_30d": 849,
+      "count_7d": 219,
+      "count_30d": 857,
       "kev_count": 28,
       "top": [
         {
@@ -3664,8 +3664,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1350,
-      "count_30d": 3620,
+      "count_7d": 1411,
+      "count_30d": 3681,
       "kev_count": 463,
       "top": [
         {
@@ -4400,8 +4400,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 343,
-      "count_30d": 1263,
+      "count_7d": 352,
+      "count_30d": 1272,
       "kev_count": 14,
       "top": [
         {
@@ -4566,6 +4566,74 @@
           "poc_count": 0,
           "epss": 0.0073,
           "epss_percentile": 0.55,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-136477",
+          "title": "HP has identified potential security vulnerabilities in the HP advance software…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T08:18:22.717+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-136476",
+          "title": "HP has identified potential security vulnerabilities in the HP advance software…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T08:18:22.6+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 8.7,
           "cvss_version": "4.0",
           "severity": "HIGH",
@@ -5021,83 +5089,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-138709",
-          "title": "An uncontrolled resource consumption vulnerability in WatchGuard Endpoint…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T02:17:26+09:00",
-          "poc_count": 0,
-          "epss": 0.0055,
-          "epss_percentile": 0.47,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory",
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-84991",
-          "title": "whatsapp-api-js is a TypeScript server agnostic Whatsapp's Official API…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T03:18:04.853+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.70,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 245,
-      "count_30d": 905,
+      "count_7d": 250,
+      "count_30d": 910,
       "kev_count": 165,
       "top": [
         {
@@ -5815,8 +5814,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 210,
-      "count_30d": 658,
+      "count_7d": 223,
+      "count_30d": 671,
       "kev_count": 33,
       "top": [
         {
@@ -6052,6 +6051,40 @@
           "epss": null,
           "epss_percentile": null,
           "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-132874",
+          "title": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T08:18:20.9+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -6446,66 +6479,32 @@
           "patch_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0016"
         },
         {
-          "id": "CVE-2026-145805",
-          "title": "FiftyOne through 1.22.1 contains a cross-site request forgery vulnerability in…",
+          "id": "CVE-2026-136475",
+          "title": "HP has identified potential security vulnerabilities in the HP advance software…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.2
+            "cvss": 8.7,
+            "decay": 0.0
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-07T04:16:56.04+09:00",
+          "published_at": "2026-12-09T08:18:22.49+09:00",
           "poc_count": 0,
-          "epss": 0.0027,
-          "epss_percentile": 0.20,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
           "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-144009",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in ThemeAtelier Chat Help…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-06T22:17:16.917+09:00",
-          "poc_count": 0,
-          "epss": 0.0032,
-          "epss_percentile": 0.26,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
           "attack_types": [
             "request_forgery"
           ],
@@ -6518,8 +6517,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 689,
-      "count_30d": 2533,
+      "count_7d": 706,
+      "count_30d": 2550,
       "kev_count": 239,
       "top": [
         {
