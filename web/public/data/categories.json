@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 271,
-      "count_30d": 978,
+      "count_7d": 273,
+      "count_30d": 980,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 372,
-      "count_30d": 1523,
+      "count_7d": 376,
+      "count_30d": 1527,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 585,
-      "count_30d": 2084,
+      "count_7d": 601,
+      "count_30d": 2100,
       "kev_count": 33,
       "top": [
         {
@@ -1812,6 +1812,40 @@
           "cvss": 9.3,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-145523",
+          "title": "Joomla Extension - kunena.org - Stored XSS via soundcloud BBCode tag in Kunena…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T19:17:31.42+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.6,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
@@ -2162,48 +2196,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-137836",
-          "title": "A stored cross-site scripting vulnerability in the XML sanitizer of Zimbra…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T21:18:06.113+09:00",
-          "poc_count": 0,
-          "epss": 0.0050,
-          "epss_percentile": 0.44,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1227,
-      "count_30d": 4872,
+      "count_7d": 1246,
+      "count_30d": 4891,
       "kev_count": 276,
       "top": [
         {
@@ -2932,8 +2932,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 229,
-      "count_30d": 891,
+      "count_7d": 232,
+      "count_30d": 894,
       "kev_count": 28,
       "top": [
         {
@@ -3604,28 +3604,28 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-144308",
-          "title": "A maliciously crafted webpage, when visited by a user with the Autodesk Fusion…",
+          "id": "CVE-2026-137800",
+          "title": "An unauthenticated remote attacker in a man-in-the-middle position is able to…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.0,
-            "decay": -0.1
+            "cvss": 8.1,
+            "decay": 0.0
           },
-          "why_now": "CVSS 8.0, 최근 공개",
+          "why_now": "CVSS 8.1, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-09T00:17:48.617+09:00",
+          "published_at": "2026-12-10T20:17:52.12+09:00",
           "poc_count": 0,
-          "epss": 0.0043,
-          "epss_percentile": 0.39,
-          "cvss": 8.0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.1,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -3642,8 +3642,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1467,
-      "count_30d": 3628,
+      "count_7d": 1473,
+      "count_30d": 3634,
       "kev_count": 464,
       "top": [
         {
@@ -4378,8 +4378,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 315,
-      "count_30d": 1251,
+      "count_7d": 326,
+      "count_30d": 1262,
       "kev_count": 14,
       "top": [
         {
@@ -5073,8 +5073,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 255,
-      "count_30d": 943,
+      "count_7d": 262,
+      "count_30d": 950,
       "kev_count": 165,
       "top": [
         {
@@ -5792,8 +5792,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 199,
-      "count_30d": 682,
+      "count_7d": 207,
+      "count_30d": 690,
       "kev_count": 35,
       "top": [
         {
@@ -6422,6 +6422,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-144156",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Arraytics WP Event Solution…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T20:17:56.83+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-144316",
           "title": "Description\nNGINX Gateway Fabric applies tenant-supplied deployment patches…",
           "score": 9,
@@ -6454,48 +6488,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-144078",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Forge12 Interactive GmbH…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T00:18:36.843+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 693,
-      "count_30d": 2562,
+      "count_7d": 700,
+      "count_30d": 2569,
       "kev_count": 239,
       "top": [
         {
@@ -7254,8 +7254,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 417,
-      "count_30d": 3544,
+      "count_7d": 422,
+      "count_30d": 3549,
       "kev_count": 287,
       "top": [
         {
@@ -9427,8 +9427,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 827,
-      "count_30d": 2302,
+      "count_7d": 844,
+      "count_30d": 2319,
       "kev_count": 26,
       "top": [
         {
