@@ -140,6 +140,111 @@
     "patch_url": null
   },
   {
+    "id": "CVE-2026-147577",
+    "title": "부적절한 인증 취약점으로 인증되지 않은 공격자가 조작된 HTTP 또는 HTTPS 요청을 보내 허가되지 않은 코드나 명령을 실행할 수 있습니다",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.3,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-13",
+    "kev_added_at": "2026-12-10",
+    "published_at": "2026-12-10T07:17:53.057+09:00",
+    "poc_count": 0,
+    "epss": 0.0099,
+    "epss_percentile": 0.64,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "FortiAnalyzer and FortiManager",
+    "product_family": null,
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "부적절한 인증 취약점으로 인증되지 않은 공격자가 조작된 HTTP 또는 HTTPS 요청을 보내 허가되지 않은 코드나 명령을 실행할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2026-136858",
+    "title": "에이전트 등록 과정의 인증 우회 취약점으로 공격자가 권한이 있는 빌드 에이전트를 탈취할 수 있습니다",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.5,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-13",
+    "kev_added_at": "2026-12-10",
+    "published_at": "2026-12-03T07:18:30.427+09:00",
+    "poc_count": 0,
+    "epss": 0.017,
+    "epss_percentile": 0.77,
+    "cvss": 9.1,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "JetBrains TeamCity",
+    "product_family": "dev",
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "에이전트 등록 과정의 인증 우회 취약점으로 공격자가 권한이 있는 빌드 에이전트를 탈취할 수 있습니다.",
+    "fix_versions": [
+      "2026.1.7",
+      "2026.2.3"
+    ],
+    "patch_url": "https://www.jetbrains.com/privacy-security/issues-fixed/"
+  },
+  {
+    "id": "CVE-2026-0342",
+    "title": "SAML 인증의 부적절한 검증 취약점으로 인증되지 않은 공격자가 서비스 거부를 일으키거나 방화벽에서 내부 서비스로 무단 요청을 보낼 수…",
+    "score": 58,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 8.3,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-24",
+    "kev_added_at": "2026-12-10",
+    "published_at": "2026-12-10T08:17:06.5+09:00",
+    "poc_count": 0,
+    "epss": 0.0043,
+    "epss_percentile": 0.38,
+    "cvss": 8.3,
+    "cvss_version": "4.0",
+    "severity": "HIGH",
+    "primary_product": "Palo Alto PAN-OS",
+    "product_family": "network",
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "SAML 인증의 부적절한 검증 취약점으로 인증되지 않은 공격자가 서비스 거부를 일으키거나 방화벽에서 내부 서비스로 무단 요청을 보낼 수 있으며, 반복 공격 시 방화벽이 재부팅되어 유지보수 모드에 진입할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
     "id": "CVE-2026-145693",
     "title": "웹 페이지 생성 과정의 입력값 처리 오류로 발생한 교차 사이트 스크립팅 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 스푸핑을 수행할 수…",
     "score": 57,
@@ -360,7 +465,7 @@
       "6.18.36",
       "7.0.13"
     ],
-    "patch_url": null
+    "patch_url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
   },
   {
     "id": "CVE-2026-136716",
@@ -3588,114 +3693,5 @@
       "14.1-73.37"
     ],
     "patch_url": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697096&articleTitle=Citrix_NetScaler_ADC_and_Citrix_NetScaler_Gateway_Security_Bulletin_for_CVE_2026_88771_CVE_2026_88772_CVE_2026_88773_CVE_2026_88774_CVE_2026_88775_CVE_2026_88776_CVE_2026_88777_and_CVE_2026_88778"
-  },
-  {
-    "id": "CVE-2026-71362",
-    "title": "Adobe Commerce is affected by an Incorrect Authorization vulnerability that…",
-    "score": 15,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 27.5,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.1,
-      "decay": -72.0
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-09-27",
-    "kev_added_at": "2026-09-24",
-    "published_at": "2026-08-12T03:18:21.61+09:00",
-    "poc_count": 0,
-    "epss": 0.92,
-    "epss_percentile": 0.999,
-    "cvss": 9.1,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "Adobe Commerce",
-    "product_family": "web_cms",
-    "attack_types": [
-      "auth"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "2.4.4"
-    ],
-    "patch_url": "https://helpx.adobe.com/security/products/magento/apsb26-92.html"
-  },
-  {
-    "id": "CVE-2026-93616",
-    "title": "A directory traversal and file upload vulnerability allows an unauthenticated…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 27.5,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -73.0
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-09-25",
-    "kev_added_at": "2026-09-22",
-    "published_at": "2026-09-22T22:17:11.963+09:00",
-    "poc_count": 0,
-    "epss": 0.92,
-    "epss_percentile": 0.999,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "Check Point Multi-Domain Security Management",
-    "product_family": "network",
-    "attack_types": [
-      "path"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "r81.10"
-    ],
-    "patch_url": "https://support.checkpoint.com/results/sk/sk1000171"
-  },
-  {
-    "id": "CVE-2026-5430",
-    "title": "The JWT authentication mechanism accepts tokens signed with algorithms other…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 24.0,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 10.0,
-      "decay": -69.9
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-09-27",
-    "kev_added_at": "2026-09-24",
-    "published_at": "2026-08-06T17:16:33.24+09:00",
-    "poc_count": 0,
-    "epss": 0.80,
-    "epss_percentile": 0.997,
-    "cvss": 10.0,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "WSO2 API Control Plane",
-    "product_family": "server",
-    "attack_types": [
-      "auth"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "4.5.0.58",
-      "4.6.0.22"
-    ],
-    "patch_url": "https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2026/WSO2-2026-5328/"
   }
 ]
