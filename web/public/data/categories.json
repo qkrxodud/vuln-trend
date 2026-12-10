@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 371,
-      "count_30d": 1522,
+      "count_7d": 372,
+      "count_30d": 1523,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 576,
-      "count_30d": 2075,
+      "count_7d": 585,
+      "count_30d": 2084,
       "kev_count": 33,
       "top": [
         {
@@ -2202,8 +2202,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1219,
-      "count_30d": 4864,
+      "count_7d": 1227,
+      "count_30d": 4872,
       "kev_count": 276,
       "top": [
         {
@@ -2932,8 +2932,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 228,
-      "count_30d": 890,
+      "count_7d": 229,
+      "count_30d": 891,
       "kev_count": 28,
       "top": [
         {
@@ -3642,8 +3642,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1463,
-      "count_30d": 3624,
+      "count_7d": 1467,
+      "count_30d": 3628,
       "kev_count": 464,
       "top": [
         {
@@ -4378,8 +4378,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 306,
-      "count_30d": 1242,
+      "count_7d": 315,
+      "count_30d": 1251,
       "kev_count": 14,
       "top": [
         {
@@ -5073,8 +5073,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 249,
-      "count_30d": 937,
+      "count_7d": 255,
+      "count_30d": 943,
       "kev_count": 165,
       "top": [
         {
@@ -5792,8 +5792,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 197,
-      "count_30d": 680,
+      "count_7d": 199,
+      "count_30d": 682,
       "kev_count": 35,
       "top": [
         {
@@ -6494,8 +6494,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 688,
-      "count_30d": 2557,
+      "count_7d": 693,
+      "count_30d": 2562,
       "kev_count": 239,
       "top": [
         {
@@ -9427,8 +9427,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 763,
-      "count_30d": 2238,
+      "count_7d": 827,
+      "count_30d": 2302,
       "kev_count": 26,
       "top": [
         {
@@ -9908,6 +9908,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-130636",
+          "title": "The Infocob CRM Forms plugin for WordPress is vulnerable to Arbitrary File…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T16:18:01.75+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-116625",
+          "title": "The LocateAndFilter plugin for WordPress is vulnerable to Remote Code Execution…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T16:17:59.873+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-146629",
           "title": "The Nav Menu Manager plugin for WordPress is vulnerable to Privilege Escalation…",
           "score": 10,
@@ -10099,74 +10167,6 @@
           "poc_count": 0,
           "epss": 0.0079,
           "epss_percentile": 0.57,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-140992",
-          "title": "Deserialization of Untrusted Data vulnerability in ThemeREX Flexify flexify…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T22:18:17.807+09:00",
-          "poc_count": 0,
-          "epss": 0.0086,
-          "epss_percentile": 0.60,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-138540",
-          "title": "Deserialization of Untrusted Data vulnerability in Gravity Wiz GP Populate…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T22:18:16.767+09:00",
-          "poc_count": 0,
-          "epss": 0.0086,
-          "epss_percentile": 0.60,
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
