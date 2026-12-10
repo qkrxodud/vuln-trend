@@ -3,26 +3,26 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 279,
-      "count_30d": 976,
+      "count_7d": 303,
+      "count_30d": 1000,
       "kev_count": 334,
       "top": [
         {
           "id": "CVE-2026-142748",
           "title": ".NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다",
-          "score": 88,
+          "score": 97,
           "score_breakdown": {
             "kev": 50.0,
-            "ransomware": 0.0,
+            "ransomware": 10.0,
             "epss": 29.7,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.0
+            "decay": -2.3
           },
-          "why_now": "CISA 악용 목록 등재",
+          "why_now": "랜섬웨어 캠페인에 사용 중",
           "is_kev": true,
-          "kev_ransomware": false,
+          "kev_ransomware": true,
           "kev_due_date": "2026-12-12",
           "kev_added_at": "2026-12-09",
           "published_at": "2026-12-09T03:23:30.16+09:00",
@@ -755,26 +755,26 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 375,
-      "count_30d": 1497,
+      "count_7d": 400,
+      "count_30d": 1522,
       "kev_count": 316,
       "top": [
         {
           "id": "CVE-2026-142748",
           "title": ".NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다",
-          "score": 88,
+          "score": 97,
           "score_breakdown": {
             "kev": 50.0,
-            "ransomware": 0.0,
+            "ransomware": 10.0,
             "epss": 29.7,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.0
+            "decay": -2.3
           },
-          "why_now": "CISA 악용 목록 등재",
+          "why_now": "랜섬웨어 캠페인에 사용 중",
           "is_kev": true,
-          "kev_ransomware": false,
+          "kev_ransomware": true,
           "kev_due_date": "2026-12-12",
           "kev_added_at": "2026-12-09",
           "published_at": "2026-12-09T03:23:30.16+09:00",
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 640,
-      "count_30d": 2063,
+      "count_7d": 652,
+      "count_30d": 2075,
       "kev_count": 33,
       "top": [
         {
@@ -1578,6 +1578,41 @@
           "product_family": null,
           "attack_types": [
             "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-86004",
+          "title": "ILDIS is an Indonesian Law Documentation Information System for managing legal…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:22:02.357+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss",
+            "auth"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -2161,48 +2196,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-148873",
-          "title": "OpenEMR before 8.6.0 contains a stored cross-site scripting vulnerability in…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T05:24:34.483+09:00",
-          "poc_count": 0,
-          "epss": 0.0093,
-          "epss_percentile": 0.62,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1204,
-      "count_30d": 4696,
+      "count_7d": 1241,
+      "count_30d": 4733,
       "kev_count": 279,
       "top": [
         {
@@ -2934,8 +2935,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 234,
-      "count_30d": 866,
+      "count_7d": 246,
+      "count_30d": 878,
       "kev_count": 28,
       "top": [
         {
@@ -3643,8 +3644,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1477,
-      "count_30d": 2707,
+      "count_7d": 1496,
+      "count_30d": 2726,
       "kev_count": 464,
       "top": [
         {
@@ -4379,8 +4380,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 322,
-      "count_30d": 1202,
+      "count_7d": 330,
+      "count_30d": 1210,
       "kev_count": 14,
       "top": [
         {
@@ -5074,8 +5075,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 242,
-      "count_30d": 908,
+      "count_7d": 264,
+      "count_30d": 930,
       "kev_count": 165,
       "top": [
         {
@@ -5793,8 +5794,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 185,
-      "count_30d": 652,
+      "count_7d": 190,
+      "count_30d": 657,
       "kev_count": 35,
       "top": [
         {
@@ -6014,6 +6015,41 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-149771",
+          "title": "An authentication bypass vulnerability exists in the bundled Hawtio management…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:21:46.737+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "auth",
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-136807",
           "title": "The filter string input in the Floodlight (FL) RPCs for querying recorded…",
           "score": 10,
@@ -6176,6 +6212,40 @@
           "severity": "CRITICAL",
           "primary_product": null,
           "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-129519",
+          "title": "An authenticated attacker with access to the /extracted-files endpoint and the…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:20:13.57+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.3,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
           "attack_types": [
             "request_forgery"
           ],
@@ -6422,82 +6492,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-103599",
-          "title": "A missing input validation vulnerability in Fireware OS's FTP proxy allows a…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.9,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T02:17:22.283+09:00",
-          "poc_count": 0,
-          "epss": 0.0081,
-          "epss_percentile": 0.58,
-          "cvss": 8.9,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-144078",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Forge12 Interactive GmbH…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T00:18:36.843+09:00",
-          "poc_count": 0,
-          "epss": 0.0036,
-          "epss_percentile": 0.31,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 661,
-      "count_30d": 2275,
+      "count_7d": 677,
+      "count_30d": 2291,
       "kev_count": 239,
       "top": [
         {
@@ -7256,8 +7258,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 431,
-      "count_30d": 2845,
+      "count_7d": 434,
+      "count_30d": 2848,
       "kev_count": 287,
       "top": [
         {
@@ -9446,8 +9448,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 873,
-      "count_30d": 2226,
+      "count_7d": 877,
+      "count_30d": 2230,
       "kev_count": 26,
       "top": [
         {
@@ -10942,19 +10944,19 @@
         {
           "id": "CVE-2026-142748",
           "title": ".NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다",
-          "score": 88,
+          "score": 97,
           "score_breakdown": {
             "kev": 50.0,
-            "ransomware": 0.0,
+            "ransomware": 10.0,
             "epss": 29.7,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.0
+            "decay": -2.3
           },
-          "why_now": "CISA 악용 목록 등재",
+          "why_now": "랜섬웨어 캠페인에 사용 중",
           "is_kev": true,
-          "kev_ransomware": false,
+          "kev_ransomware": true,
           "kev_due_date": "2026-12-12",
           "kev_added_at": "2026-12-09",
           "published_at": "2026-12-09T03:23:30.16+09:00",
@@ -12411,8 +12413,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 10,
-      "count_30d": 98,
+      "count_7d": 23,
+      "count_30d": 111,
       "kev_count": 141,
       "top": [
         {
@@ -12593,6 +12595,40 @@
           "patch_url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
         },
         {
+          "id": "CVE-2026-129519",
+          "title": "An authenticated attacker with access to the /extracted-files endpoint and the…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:20:13.57+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.3,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-128050",
           "title": "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is…",
           "score": 8,
@@ -12627,6 +12663,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-140180",
+          "title": "An authorization bypass vulnerability exists in Malcolm's nginx gateway due to…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:20:53.4+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.1,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-125130",
           "title": "An unauthenticated attacker could delete stored objects from a read-only…",
           "score": 8,
@@ -12651,6 +12721,176 @@
           "cvss": 9.1,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-140264",
+          "title": "A path traversal vulnerability exists in Malcolm’s docker-uid-gid-setup.sh…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:20:53.87+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-130825",
+          "title": "The Mindray TE5, TE7, and TE7 Max includes a legacy insecure update mechanism",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:20:17.953+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-133567",
+          "title": "Malcolm contains an authentication bypass vulnerability affecting multiple…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.4,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:20:31.423+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-133559",
+          "title": "When configured to use a remote NetBox instance, Malcolm fails to validate TLS…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.4,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:20:30.913+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-130827",
+          "title": "The Mindray TE5, TE7, and TE7 Max application has several management accounts…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:20:18.973+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.3,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": "ics_iot",
           "attack_types": [
@@ -12797,6 +13037,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-134901",
+          "title": "Malcolm's role-based access control (RBAC) implementation fails to enforce…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 6.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T04:20:40.503+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 6.5,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-96805",
           "title": "The affected products have an unauthenticated command injection, which may…",
           "score": 6,
@@ -12825,278 +13099,6 @@
           "product_family": "ics_iot",
           "attack_types": [
             "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-125273",
-          "title": "No replay or command-integrity protection",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -3.5
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-21T04:18:39.32+09:00",
-          "poc_count": 0,
-          "epss": 0.0045,
-          "epss_percentile": 0.40,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-104376",
-          "title": "The kernel object core framework (kernel/obj_core.c) linked every participating…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.7,
-            "decay": -1.6
-          },
-          "why_now": "CVSS 7.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-30T06:17:01.013+09:00",
-          "poc_count": 0,
-          "epss": 0.0026,
-          "epss_percentile": 0.18,
-          "cvss": 7.7,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-107470",
-          "title": "The WINC1500 Wi-Fi offload driver (drivers/wifi/winc1500/wifi_winc1500.c) keeps…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.5,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 6.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-07T01:17:53.807+09:00",
-          "poc_count": 0,
-          "epss": 0.0046,
-          "epss_percentile": 0.41,
-          "cvss": 6.5,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-86092",
-          "title": "The user-mode verifier for the I2S configure system call…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.0,
-            "decay": -0.9
-          },
-          "why_now": "CVSS 7.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-04T05:17:51.543+09:00",
-          "poc_count": 0,
-          "epss": 0.0022,
-          "epss_percentile": 0.13,
-          "cvss": 7.0,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-104375",
-          "title": "The Genesys demo page — deployed publicly at…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.1,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 7.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T05:19:08.62+09:00",
-          "poc_count": 0,
-          "epss": 0.0033,
-          "epss_percentile": 0.28,
-          "cvss": 7.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-16663",
-          "title": "MCUboot's encrypted serial-recovery path contains an attacker-controlled…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -2.5
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-25T07:18:51.263+09:00",
-          "poc_count": 0,
-          "epss": 0.0040,
-          "epss_percentile": 0.36,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-107467",
-          "title": "The Bluetooth Mesh Firmware Distribution Server handles Receivers Get in…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.3,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 6.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-07T01:17:53.153+09:00",
-          "poc_count": 0,
-          "epss": 0.0029,
-          "epss_percentile": 0.23,
-          "cvss": 6.3,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-107924",
-          "title": "The CoAP client library (subsys/net/lib/coap/coap_client.c) treated any CoAP…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 5.9,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 5.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T03:17:45.747+09:00",
-          "poc_count": 0,
-          "epss": 0.0073,
-          "epss_percentile": 0.55,
-          "cvss": 5.9,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "other"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -13799,8 +13801,8 @@
     {
       "key": "desktop",
       "label": "업무용·데스크톱 앱",
-      "count_7d": 37,
-      "count_30d": 41,
+      "count_7d": 38,
+      "count_30d": 42,
       "kev_count": 70,
       "top": [
         {
@@ -14076,6 +14078,40 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130189"
+        },
+        {
+          "id": "CVE-2026-130145",
+          "title": "Double free in Microsoft Office Word allows an unauthorized attacker to execute…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -0.3
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:24.857+09:00",
+          "poc_count": 0,
+          "epss": 0.0082,
+          "epss_percentile": 0.58,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130145"
         },
         {
           "id": "CVE-2026-130127",
@@ -14450,40 +14486,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129207"
-        },
-        {
-          "id": "CVE-2026-129205",
-          "title": "Double free in Microsoft Office Word allows an unauthorized attacker to execute…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:13.74+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129205"
         }
       ]
     }
