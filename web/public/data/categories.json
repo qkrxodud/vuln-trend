@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 319,
-      "count_30d": 1016,
+      "count_7d": 321,
+      "count_30d": 1018,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 420,
-      "count_30d": 1542,
+      "count_7d": 422,
+      "count_30d": 1544,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 657,
-      "count_30d": 2080,
+      "count_7d": 660,
+      "count_30d": 2083,
       "kev_count": 33,
       "top": [
         {
@@ -2202,8 +2202,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1278,
-      "count_30d": 4770,
+      "count_7d": 1311,
+      "count_30d": 4803,
       "kev_count": 279,
       "top": [
         {
@@ -3645,8 +3645,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1545,
-      "count_30d": 2775,
+      "count_7d": 1547,
+      "count_30d": 2777,
       "kev_count": 464,
       "top": [
         {
@@ -4381,8 +4381,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 340,
-      "count_30d": 1220,
+      "count_7d": 347,
+      "count_30d": 1227,
       "kev_count": 14,
       "top": [
         {
@@ -5077,8 +5077,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 270,
-      "count_30d": 936,
+      "count_7d": 276,
+      "count_30d": 942,
       "kev_count": 165,
       "top": [
         {
@@ -5796,8 +5796,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 194,
-      "count_30d": 660,
+      "count_7d": 200,
+      "count_30d": 666,
       "kev_count": 35,
       "top": [
         {
@@ -6500,8 +6500,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 716,
-      "count_30d": 2330,
+      "count_7d": 725,
+      "count_30d": 2339,
       "kev_count": 240,
       "top": [
         {
@@ -9450,8 +9450,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 877,
-      "count_30d": 2230,
+      "count_7d": 878,
+      "count_30d": 2231,
       "kev_count": 26,
       "top": [
         {
@@ -12415,8 +12415,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 23,
-      "count_30d": 111,
+      "count_7d": 28,
+      "count_30d": 116,
       "kev_count": 141,
       "top": [
         {
@@ -12597,6 +12597,40 @@
           "patch_url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
         },
         {
+          "id": "CVE-2026-129747",
+          "title": "The database account is an administrator account with an empty password",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T12:20:21.62+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-129519",
           "title": "An authenticated attacker with access to the /extracted-files endpoint and the…",
           "score": 9,
@@ -12625,6 +12659,40 @@
           "product_family": "ics_iot",
           "attack_types": [
             "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-123004",
+          "title": "A path traversal vulnerability exists in the profile import functionality that…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T12:20:20.56+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "path"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -12727,6 +12795,40 @@
           "product_family": "ics_iot",
           "attack_types": [
             "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-134908",
+          "title": "The database server has a management password built into the software, the same…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T12:20:21.953+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "other"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -12999,108 +13101,6 @@
           "product_family": "ics_iot",
           "attack_types": [
             "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-107469",
-          "title": "The LwM2M client in subsys/net/lib/lwm2m enforces authorization in…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.2,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 7.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-07T01:17:53.623+09:00",
-          "poc_count": 0,
-          "epss": 0.0072,
-          "epss_percentile": 0.55,
-          "cvss": 7.2,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-134901",
-          "title": "Malcolm's role-based access control (RBAC) implementation fails to enforce…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 6.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T04:20:40.503+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 6.5,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-96805",
-          "title": "The affected products have an unauthenticated command injection, which may…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -3.6
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-21T04:18:58.183+09:00",
-          "poc_count": 0,
-          "epss": 0.015,
-          "epss_percentile": 0.74,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
           ],
           "summary_what": null,
           "fix_versions": [],
