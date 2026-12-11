@@ -185,6 +185,40 @@
     "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
   },
   {
+    "id": "CVE-2026-140097",
+    "title": "네트워크에 노출된 개발 서버가 요청에서 유래한 모듈 식별자를 제대로 이스케이프하지 않아, 원격 비인증 공격자가 로컬 파일을 유출하거나 개발…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.7,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-14",
+    "kev_added_at": "2026-12-11",
+    "published_at": "2026-12-01T08:17:24.23+09:00",
+    "poc_count": 0,
+    "epss": 0.023,
+    "epss_percentile": 0.84,
+    "cvss": 9.1,
+    "cvss_version": "4.0",
+    "severity": "CRITICAL",
+    "primary_product": "Vite",
+    "product_family": null,
+    "attack_types": [
+      "other"
+    ],
+    "summary_what": "네트워크에 노출된 개발 서버가 요청에서 유래한 모듈 식별자를 제대로 이스케이프하지 않아, 원격 비인증 공격자가 로컬 파일을 유출하거나 개발 서버 프로세스에서 임의 코드를 실행할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
     "id": "CVE-2026-147577",
     "title": "부적절한 인증 취약점으로 인증되지 않은 공격자가 조작된 HTTP 또는 HTTPS 요청을 보내 허가되지 않은 코드나 명령을 실행할 수 있습니다",
     "score": 60,
@@ -3643,43 +3677,5 @@
       "8.0.2"
     ],
     "patch_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-175"
-  },
-  {
-    "id": "CVE-2026-88772",
-    "title": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway",
-    "score": 15,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 23.0,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.1,
-      "decay": -66.5
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-09-30",
-    "kev_added_at": "2026-09-27",
-    "published_at": "2026-09-28T02:16:56.39+09:00",
-    "poc_count": 0,
-    "epss": 0.77,
-    "epss_percentile": 0.996,
-    "cvss": 8.1,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Citrix NetScaler ADC·Gateway",
-    "product_family": "network",
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "13.1-64.23",
-      "13.1.37.279",
-      "14.1-73.37"
-    ],
-    "patch_url": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697096&articleTitle=Citrix_NetScaler_ADC_and_Citrix_NetScaler_Gateway_Security_Bulletin_for_CVE_2026_88771_CVE_2026_88772_CVE_2026_88773_CVE_2026_88774_CVE_2026_88775_CVE_2026_88776_CVE_2026_88777_and_CVE_2026_88778"
   }
 ]

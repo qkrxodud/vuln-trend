@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 315,
-      "count_30d": 998,
+      "count_7d": 327,
+      "count_30d": 1010,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 398,
-      "count_30d": 1486,
+      "count_7d": 416,
+      "count_30d": 1504,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 464,
-      "count_30d": 2108,
+      "count_7d": 470,
+      "count_30d": 2114,
       "kev_count": 33,
       "top": [
         {
@@ -2131,6 +2131,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-149519",
+          "title": "This vulnerability exists in the UNext Labs due to the coding-lab preview…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T05:18:09.247+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-149993",
           "title": "Postiz has a public endpoint that streams a video from a URL, used when picking…",
           "score": 8,
@@ -2163,48 +2197,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-110781",
-          "title": "ESPHome is a system to control microcontrollers remotely through Home…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T03:17:47.767+09:00",
-          "poc_count": 0,
-          "epss": 0.0064,
-          "epss_percentile": 0.52,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1106,
-      "count_30d": 4713,
+      "count_7d": 1153,
+      "count_30d": 4760,
       "kev_count": 279,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 212,
-      "count_30d": 869,
+      "count_7d": 223,
+      "count_30d": 880,
       "kev_count": 28,
       "top": [
         {
@@ -3194,6 +3194,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-146490",
+          "title": "This vulnerability exists in the Tenda A9 N300 Wireless Universal Range…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T06:20:39.79+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.5,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-150331",
+          "title": "Incus before 7.7.0 contains an information disclosure vulnerability that allows…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T05:18:30.287+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-142577",
           "title": "A format string vulnerability in Fireware OS's management CLI MUVPN export…",
           "score": 9,
@@ -3250,6 +3318,41 @@
           "epss": 0.0056,
           "epss_percentile": 0.48,
           "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "auth",
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-103924",
+          "title": "FOSSBilling is an open source billing and client-management platform",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T06:17:56.647+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "4.0",
           "severity": "HIGH",
           "primary_product": null,
@@ -3536,118 +3639,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-76812",
-          "title": "CKAN MCP Server is a tool for querying CKAN open data portals",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -1.6
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T03:19:05.223+09:00",
-          "poc_count": 0,
-          "epss": 0.0062,
-          "epss_percentile": 0.51,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "auth",
-            "info",
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-115493",
-          "title": "Spectre-PHT bypass of hardware AES and GCM",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -1.5
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T20:17:21.247+09:00",
-          "poc_count": 0,
-          "epss": 0.0072,
-          "epss_percentile": 0.55,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-59367",
-          "title": "The embedded LDAP server provided by the spring-ldap-test artifact listens on…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.4,
-            "decay": -1.7
-          },
-          "why_now": "CVSS 9.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T17:17:41.13+09:00",
-          "poc_count": 0,
-          "epss": 0.0053,
-          "epss_percentile": 0.46,
-          "cvss": 9.4,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1568,
-      "count_30d": 2725,
+      "count_7d": 1571,
+      "count_30d": 2728,
       "kev_count": 464,
       "top": [
         {
@@ -4382,8 +4381,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 301,
-      "count_30d": 1205,
+      "count_7d": 315,
+      "count_30d": 1219,
       "kev_count": 14,
       "top": [
         {
@@ -5078,8 +5077,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 250,
-      "count_30d": 918,
+      "count_7d": 258,
+      "count_30d": 926,
       "kev_count": 165,
       "top": [
         {
@@ -5797,8 +5796,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 182,
-      "count_30d": 658,
+      "count_7d": 187,
+      "count_30d": 664,
       "kev_count": 35,
       "top": [
         {
@@ -6499,9 +6498,9 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 671,
-      "count_30d": 2307,
-      "kev_count": 240,
+      "count_7d": 699,
+      "count_30d": 2335,
+      "kev_count": 241,
       "top": [
         {
           "id": "CVE-2026-105519",
@@ -6546,6 +6545,40 @@
             "10.0.26100.33922"
           ],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+        },
+        {
+          "id": "CVE-2026-140097",
+          "title": "네트워크에 노출된 개발 서버가 요청에서 유래한 모듈 식별자를 제대로 이스케이프하지 않아, 원격 비인증 공격자가 로컬 파일을 유출하거나 개발…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.7,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-14",
+          "kev_added_at": "2026-12-11",
+          "published_at": "2026-12-01T08:17:24.23+09:00",
+          "poc_count": 0,
+          "epss": 0.023,
+          "epss_percentile": 0.84,
+          "cvss": 9.1,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "Vite",
+          "product_family": null,
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": "네트워크에 노출된 개발 서버가 요청에서 유래한 모듈 식별자를 제대로 이스케이프하지 않아, 원격 비인증 공격자가 로컬 파일을 유출하거나 개발 서버 프로세스에서 임의 코드를 실행할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-61500",
@@ -7223,42 +7256,6 @@
             "9.0.2.0100"
           ],
           "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/38017"
-        },
-        {
-          "id": "CVE-2026-96654",
-          "title": "Plex Media Server before 1.43.3.10861 does not correctly neutralize URL values…",
-          "score": 19,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 5.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.5,
-            "decay": -43.4
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-23",
-          "kev_added_at": "2026-10-20",
-          "published_at": "2026-09-24T02:17:23.517+09:00",
-          "poc_count": 0,
-          "epss": 0.19,
-          "epss_percentile": 0.97,
-          "cvss": 6.5,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "Plex Media Server",
-          "product_family": "server",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "1.43.3.10861"
-          ],
-          "patch_url": "https://forums.plex.tv/t/plex-media-server/30447/711"
         }
       ]
     }
