@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 326,
-      "count_30d": 1023,
+      "count_7d": 331,
+      "count_30d": 1028,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 426,
-      "count_30d": 1548,
+      "count_7d": 428,
+      "count_30d": 1550,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 697,
-      "count_30d": 2120,
+      "count_7d": 705,
+      "count_30d": 2128,
       "kev_count": 33,
       "top": [
         {
@@ -2202,8 +2202,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1323,
-      "count_30d": 4816,
+      "count_7d": 1324,
+      "count_30d": 4817,
       "kev_count": 279,
       "top": [
         {
@@ -5077,8 +5077,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 276,
-      "count_30d": 942,
+      "count_7d": 277,
+      "count_30d": 943,
       "kev_count": 165,
       "top": [
         {
@@ -9450,8 +9450,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 936,
-      "count_30d": 2289,
+      "count_7d": 949,
+      "count_30d": 2302,
       "kev_count": 26,
       "top": [
         {
@@ -10101,6 +10101,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-144012",
+          "title": "Deserialization of Untrusted Data vulnerability in Icegram Icegram Collect…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T19:18:31.543+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "rce"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-144010",
+          "title": "Deserialization of Untrusted Data vulnerability in Streamline CartBounty – Save…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T19:18:31.363+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "rce"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-144346",
           "title": "The JetAppointment (jet-appointments-booking) plugin for WordPress is…",
           "score": 10,
@@ -10129,74 +10197,6 @@
           "product_family": "web_cms",
           "attack_types": [
             "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-142540",
-          "title": "The WP Database Backup – Unlimited Database & Files Backup by Backup for WP…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T13:17:19.783+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.66,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-127023",
-          "title": "The Coupon API WordPress plugin before 6.2.18 does not properly verify the API…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:20:27.57+09:00",
-          "poc_count": 0,
-          "epss": 0.0071,
-          "epss_percentile": 0.55,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "injection"
           ],
           "summary_what": null,
           "fix_versions": [],
