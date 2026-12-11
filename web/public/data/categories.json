@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 313,
-      "count_30d": 996,
+      "count_7d": 315,
+      "count_30d": 998,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 396,
-      "count_30d": 1484,
+      "count_7d": 398,
+      "count_30d": 1486,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 462,
-      "count_30d": 2106,
+      "count_7d": 464,
+      "count_30d": 2108,
       "kev_count": 33,
       "top": [
         {
@@ -1993,6 +1993,41 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-141258",
+          "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.9,
+            "decay": -0.3
+          },
+          "why_now": "CVSS 8.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:21:13.247+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.9,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss",
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-93837",
           "title": "Sucuri Security is vulnerable to second-order Stored Cross-Site Scripting via…",
           "score": 9,
@@ -2162,48 +2197,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-144337",
-          "title": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T03:17:29.057+09:00",
-          "poc_count": 0,
-          "epss": 0.0085,
-          "epss_percentile": 0.59,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1095,
-      "count_30d": 4702,
+      "count_7d": 1106,
+      "count_30d": 4713,
       "kev_count": 279,
       "top": [
         {
@@ -2935,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 211,
-      "count_30d": 868,
+      "count_7d": 212,
+      "count_30d": 869,
       "kev_count": 28,
       "top": [
         {
@@ -3645,8 +3646,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1542,
-      "count_30d": 2699,
+      "count_7d": 1568,
+      "count_30d": 2725,
       "kev_count": 464,
       "top": [
         {
@@ -5077,8 +5078,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 248,
-      "count_30d": 916,
+      "count_7d": 250,
+      "count_30d": 918,
       "kev_count": 165,
       "top": [
         {
@@ -5796,8 +5797,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 178,
-      "count_30d": 654,
+      "count_7d": 182,
+      "count_30d": 658,
       "kev_count": 35,
       "top": [
         {
@@ -6392,8 +6393,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-147299",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Stéphane Bouey Falang…",
+          "id": "CVE-2026-72002",
+          "title": "Homarr from 1.65.0 prior to 2.5.0 contains a cross-site request forgery…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
@@ -6409,7 +6410,41 @@
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-11T22:17:52.493+09:00",
+          "published_at": "2026-12-12T04:18:20.6+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-148129",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T03:24:11.6+09:00",
           "poc_count": 0,
           "epss": null,
           "epss_percentile": null,
@@ -6426,61 +6461,27 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-144167",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Kaliforms Kali Forms…",
+          "id": "CVE-2026-148128",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Josh Kohlbach SaveTo…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.1
+            "decay": 0.0
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-10T22:17:51.467+09:00",
+          "published_at": "2026-12-12T03:24:11.437+09:00",
           "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-144054",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in WebAppick CTX Feed…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T22:17:49.41+09:00",
-          "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -6498,8 +6499,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 656,
-      "count_30d": 2292,
+      "count_7d": 671,
+      "count_30d": 2307,
       "kev_count": 240,
       "top": [
         {
@@ -6533,8 +6534,18 @@
             "other"
           ],
           "summary_what": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "10.0.14393.9784",
+            "10.0.17763.9625",
+            "10.0.19044.7943",
+            "10.0.19045.7943",
+            "10.0.26100.10187",
+            "10.0.26200.10187",
+            "10.0.28000.3782",
+            "10.0.20348.6019",
+            "10.0.26100.33922"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
         },
         {
           "id": "CVE-2026-61500",
@@ -7256,8 +7267,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 389,
-      "count_30d": 2867,
+      "count_7d": 392,
+      "count_30d": 2870,
       "kev_count": 288,
       "top": [
         {
@@ -7291,8 +7302,18 @@
             "other"
           ],
           "summary_what": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "10.0.14393.9784",
+            "10.0.17763.9625",
+            "10.0.19044.7943",
+            "10.0.19045.7943",
+            "10.0.26100.10187",
+            "10.0.26200.10187",
+            "10.0.28000.3782",
+            "10.0.20348.6019",
+            "10.0.26100.33922"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
         },
         {
           "id": "CVE-2026-52910",
@@ -7985,8 +8006,8 @@
     {
       "key": "browser",
       "label": "브라우저",
-      "count_7d": 214,
-      "count_30d": 418,
+      "count_7d": 240,
+      "count_30d": 444,
       "kev_count": 112,
       "top": [
         {
@@ -9462,8 +9483,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 568,
-      "count_30d": 2288,
+      "count_7d": 571,
+      "count_30d": 2291,
       "kev_count": 26,
       "top": [
         {
@@ -12422,8 +12443,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 33,
-      "count_30d": 120,
+      "count_7d": 40,
+      "count_30d": 127,
       "kev_count": 141,
       "top": [
         {
@@ -12638,6 +12659,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-125938",
+          "title": "In Sungrow Logger1000A, the password recovery mechanism relies on hardcoded…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T03:22:07.573+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-125936",
+          "title": "In Sungrow Logger1000A, a privileged service account uses a predictable…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T03:22:07.21+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-91031",
           "title": "The affected product is vulnerable to command injection as root through a…",
           "score": 10,
@@ -12741,6 +12830,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-126930",
+          "title": "Dynon SkyView applies no software interlock on the autopilot servo command…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T03:22:10.79+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.3,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-126929",
+          "title": "Dynon SkyView runs a network file service that is enabled by default and…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T03:22:10.63+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-140180",
           "title": "An authorization bypass vulnerability exists in Malcolm's nginx gateway due to…",
           "score": 8,
@@ -12797,6 +12954,40 @@
           "epss": null,
           "epss_percentile": null,
           "cvss": 8.3,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-125937",
+          "title": "In Sungrow Logger1000A, an authenticated attacker may be able to upload and…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T03:22:07.39+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.2,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -12940,176 +13131,6 @@
           "product_family": "ics_iot",
           "attack_types": [
             "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-133567",
-          "title": "Malcolm contains an authentication bypass vulnerability affecting multiple…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.4,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T04:20:31.423+09:00",
-          "poc_count": 0,
-          "epss": 0.0098,
-          "epss_percentile": 0.63,
-          "cvss": 7.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-125935",
-          "title": "In Sungrow Logger1000A, an attacker with access to affected management…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.6,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T02:20:34.13+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 7.6,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-130825",
-          "title": "The Mindray TE5, TE7, and TE7 Max includes a legacy insecure update mechanism",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T04:20:17.953+09:00",
-          "poc_count": 0,
-          "epss": 0.0030,
-          "epss_percentile": 0.24,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-133559",
-          "title": "When configured to use a remote NetBox instance, Malcolm fails to validate TLS…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.4,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T04:20:30.913+09:00",
-          "poc_count": 0,
-          "epss": 0.0051,
-          "epss_percentile": 0.45,
-          "cvss": 7.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-125130",
-          "title": "An unauthenticated attacker could delete stored objects from a read-only…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -1.8
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:18:01.4+09:00",
-          "poc_count": 0,
-          "epss": 0.0034,
-          "epss_percentile": 0.28,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
           ],
           "summary_what": null,
           "fix_versions": [],
