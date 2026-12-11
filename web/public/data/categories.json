@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 315,
-      "count_30d": 1012,
+      "count_7d": 319,
+      "count_30d": 1016,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 410,
-      "count_30d": 1532,
+      "count_7d": 420,
+      "count_30d": 1542,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 653,
-      "count_30d": 2076,
+      "count_7d": 657,
+      "count_30d": 2080,
       "kev_count": 33,
       "top": [
         {
@@ -2096,6 +2096,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-149994",
+          "title": "Postiz notifications name the channel a post failed on, and the notification…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T08:17:31.53+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.5,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-144337",
           "title": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated…",
           "score": 9,
@@ -2162,48 +2196,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-129293",
-          "title": "GeoServer is an open source server that allows users to share and edit…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T07:19:06.7+09:00",
-          "poc_count": 0,
-          "epss": 0.0068,
-          "epss_percentile": 0.54,
-          "cvss": 8.4,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1261,
-      "count_30d": 4753,
+      "count_7d": 1278,
+      "count_30d": 4770,
       "kev_count": 279,
       "top": [
         {
@@ -2935,8 +2935,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 252,
-      "count_30d": 884,
+      "count_7d": 255,
+      "count_30d": 887,
       "kev_count": 28,
       "top": [
         {
@@ -3645,8 +3645,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1537,
-      "count_30d": 2767,
+      "count_7d": 1545,
+      "count_30d": 2775,
       "kev_count": 464,
       "top": [
         {
@@ -4381,8 +4381,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 334,
-      "count_30d": 1214,
+      "count_7d": 340,
+      "count_30d": 1220,
       "kev_count": 14,
       "top": [
         {
@@ -4689,6 +4689,41 @@
           "primary_product": null,
           "product_family": null,
           "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-148633",
+          "title": "In Eclipse Implementation of JAXB Fast Infoset…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-10T00:18:58.807+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory",
             "dos"
           ],
           "summary_what": null,
@@ -5036,48 +5071,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-81191",
-          "title": "Micronaut gRPC provides integration between Micronaut and gRPC",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T05:29:25.803+09:00",
-          "poc_count": 0,
-          "epss": 0.016,
-          "epss_percentile": 0.76,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 267,
-      "count_30d": 933,
+      "count_7d": 270,
+      "count_30d": 936,
       "kev_count": 165,
       "top": [
         {
@@ -5795,8 +5796,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 193,
-      "count_30d": 659,
+      "count_7d": 194,
+      "count_30d": 660,
       "kev_count": 35,
       "top": [
         {
@@ -6499,8 +6500,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 696,
-      "count_30d": 2310,
+      "count_7d": 716,
+      "count_30d": 2330,
       "kev_count": 240,
       "top": [
         {
