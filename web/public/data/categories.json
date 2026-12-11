@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 321,
-      "count_30d": 1018,
+      "count_7d": 326,
+      "count_30d": 1023,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 422,
-      "count_30d": 1544,
+      "count_7d": 426,
+      "count_30d": 1548,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 660,
-      "count_30d": 2083,
+      "count_7d": 697,
+      "count_30d": 2120,
       "kev_count": 33,
       "top": [
         {
@@ -2202,8 +2202,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1311,
-      "count_30d": 4803,
+      "count_7d": 1323,
+      "count_30d": 4816,
       "kev_count": 279,
       "top": [
         {
@@ -2935,8 +2935,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 255,
-      "count_30d": 887,
+      "count_7d": 256,
+      "count_30d": 888,
       "kev_count": 28,
       "top": [
         {
@@ -3645,8 +3645,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1547,
-      "count_30d": 2777,
+      "count_7d": 1552,
+      "count_30d": 2782,
       "kev_count": 464,
       "top": [
         {
@@ -4381,8 +4381,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 347,
-      "count_30d": 1227,
+      "count_7d": 348,
+      "count_30d": 1228,
       "kev_count": 14,
       "top": [
         {
@@ -9450,8 +9450,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 878,
-      "count_30d": 2231,
+      "count_7d": 936,
+      "count_30d": 2289,
       "kev_count": 26,
       "top": [
         {
@@ -10101,6 +10101,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-144346",
+          "title": "The JetAppointment (jet-appointments-booking) plugin for WordPress is…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T18:17:43.283+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "rce"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-142540",
           "title": "The WP Database Backup – Unlimited Database & Files Backup by Backup for WP…",
           "score": 9,
@@ -10163,40 +10197,6 @@
           "product_family": "web_cms",
           "attack_types": [
             "injection"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-131840",
-          "title": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T14:19:35.59+09:00",
-          "poc_count": 0,
-          "epss": 0.0066,
-          "epss_percentile": 0.53,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "auth"
           ],
           "summary_what": null,
           "fix_versions": [],
