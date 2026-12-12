@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 321,
-      "count_30d": 989,
+      "count_7d": 326,
+      "count_30d": 994,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 411,
-      "count_30d": 1455,
+      "count_7d": 415,
+      "count_30d": 1459,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 470,
-      "count_30d": 2073,
+      "count_7d": 475,
+      "count_30d": 2078,
       "kev_count": 33,
       "top": [
         {
@@ -2203,8 +2203,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1146,
-      "count_30d": 4607,
+      "count_7d": 1165,
+      "count_30d": 4626,
       "kev_count": 279,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 223,
-      "count_30d": 852,
+      "count_7d": 224,
+      "count_30d": 853,
       "kev_count": 28,
       "top": [
         {
@@ -3645,8 +3645,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1578,
-      "count_30d": 2640,
+      "count_7d": 1579,
+      "count_30d": 2641,
       "kev_count": 464,
       "top": [
         {
@@ -4381,8 +4381,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 312,
-      "count_30d": 1174,
+      "count_7d": 318,
+      "count_30d": 1180,
       "kev_count": 14,
       "top": [
         {
@@ -5079,8 +5079,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 272,
-      "count_30d": 897,
+      "count_7d": 276,
+      "count_30d": 901,
       "kev_count": 165,
       "top": [
         {
@@ -5800,8 +5800,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 190,
-      "count_30d": 664,
+      "count_7d": 200,
+      "count_30d": 674,
       "kev_count": 35,
       "top": [
         {
@@ -6432,6 +6432,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-148730",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in John-Michael L'Allier Create…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-13T02:19:19.03+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-148820",
           "title": "Cross-Site Request Forgery (CSRF) vulnerability in Extend Themes Kubio AI Page…",
           "score": 9,
@@ -6464,48 +6498,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-148733",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in WebAppick Discount Rules for…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T22:18:58.81+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 687,
-      "count_30d": 2238,
+      "count_7d": 697,
+      "count_30d": 2248,
       "kev_count": 241,
       "top": [
         {
@@ -9490,8 +9490,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 581,
-      "count_30d": 2292,
+      "count_7d": 582,
+      "count_30d": 2293,
       "kev_count": 26,
       "top": [
         {
