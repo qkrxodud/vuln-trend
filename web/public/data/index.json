@@ -2,7 +2,7 @@
   {
     "id": "CVE-2026-142748",
     "title": ".NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다",
-    "score": 95,
+    "score": 93,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 10.0,
@@ -10,7 +10,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -4.5
+      "decay": -6.7
     },
     "why_now": "랜섬웨어 캠페인에 사용 중",
     "is_kev": true,
@@ -35,9 +35,53 @@
     "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
   },
   {
+    "id": "CVE-2026-105519",
+    "title": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해…",
+    "score": 73,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 16.6,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 8.1,
+      "decay": -2.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-13",
+    "kev_added_at": "2026-12-10",
+    "published_at": "2026-12-11T05:17:48.76+09:00",
+    "poc_count": 0,
+    "epss": 0.55,
+    "epss_percentile": 0.992,
+    "cvss": 8.1,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Windows",
+    "product_family": "os",
+    "attack_types": [
+      "other"
+    ],
+    "summary_what": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
+    "fix_versions": [
+      "10.0.14393.9784",
+      "10.0.17763.9625",
+      "10.0.19044.7943",
+      "10.0.19045.7943",
+      "10.0.26100.10187",
+      "10.0.26200.10187",
+      "10.0.28000.3782",
+      "10.0.20348.6019",
+      "10.0.26100.33922"
+    ],
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+  },
+  {
     "id": "CVE-2026-145693",
     "title": "웹 페이지 생성 과정의 입력값 처리 오류로 발생한 교차 사이트 스크립팅 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 스푸핑을 수행할 수…",
-    "score": 62,
+    "score": 60,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -45,7 +89,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.3,
-      "decay": -4.7
+      "decay": -6.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -71,7 +115,7 @@
   {
     "id": "CVE-2026-145717",
     "title": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행…",
-    "score": 62,
+    "score": 60,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -79,7 +123,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -1.9
+      "decay": -3.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -106,7 +150,7 @@
   {
     "id": "CVE-2026-136858",
     "title": "에이전트 등록 과정의 인증 우회 취약점으로 공격자가 권한이 있는 빌드 에이전트를 탈취할 수 있습니다",
-    "score": 61,
+    "score": 60,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -114,7 +158,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.1,
-      "decay": -1.4
+      "decay": -2.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -141,61 +185,17 @@
     "patch_url": "https://www.jetbrains.com/privacy-security/issues-fixed/"
   },
   {
-    "id": "CVE-2026-105519",
-    "title": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해…",
-    "score": 61,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 2.8,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.1,
-      "decay": -0.2
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-12-13",
-    "kev_added_at": "2026-12-10",
-    "published_at": "2026-12-11T05:17:48.76+09:00",
-    "poc_count": 0,
-    "epss": 0.095,
-    "epss_percentile": 0.95,
-    "cvss": 8.1,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Windows",
-    "product_family": "os",
-    "attack_types": [
-      "other"
-    ],
-    "summary_what": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
-    "fix_versions": [
-      "10.0.14393.9784",
-      "10.0.17763.9625",
-      "10.0.19044.7943",
-      "10.0.19045.7943",
-      "10.0.26100.10187",
-      "10.0.26200.10187",
-      "10.0.28000.3782",
-      "10.0.20348.6019",
-      "10.0.26100.33922"
-    ],
-    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
-  },
-  {
     "id": "CVE-2026-140097",
     "title": "네트워크에 노출된 개발 서버가 요청에서 유래한 모듈 식별자를 제대로 이스케이프하지 않아, 원격 비인증 공격자가 로컬 파일을 유출하거나 개발…",
-    "score": 60,
+    "score": 59,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
-      "epss": 0.7,
+      "epss": 1.4,
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.1,
-      "decay": 0.0
+      "decay": -1.4
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -204,8 +204,8 @@
     "kev_added_at": "2026-12-11",
     "published_at": "2026-12-01T08:17:24.23+09:00",
     "poc_count": 0,
-    "epss": 0.023,
-    "epss_percentile": 0.84,
+    "epss": 0.046,
+    "epss_percentile": 0.92,
     "cvss": 9.1,
     "cvss_version": "4.0",
     "severity": "CRITICAL",
@@ -221,7 +221,7 @@
   {
     "id": "CVE-2026-147577",
     "title": "부적절한 인증 취약점으로 인증되지 않은 공격자가 조작된 HTTP 또는 HTTPS 요청을 보내 허가되지 않은 코드나 명령을 실행할 수 있습니다",
-    "score": 60,
+    "score": 58,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -229,7 +229,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -1.4
+      "decay": -2.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -257,7 +257,7 @@
   {
     "id": "CVE-2026-61500",
     "title": "비암호학적 난수 생성기 출력 노출로 세션 서명 키를 복구할 수 있어, 원격 공격자가 관리자 세션을 위조하고 서버 코드 설정 기능을 통해 원격…",
-    "score": 59,
+    "score": 58,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -265,7 +265,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -17.1
+      "decay": -18.5
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -293,7 +293,7 @@
   {
     "id": "CVE-2026-80325",
     "title": "인증된 사용자가 정책 객체 검증을 악용해 IDM 서버에서 임의 스크립트를 실행하고 애플리케이션을 무단으로 제어할 수 있는 취약점입니다",
-    "score": 59,
+    "score": 58,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -301,7 +301,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.9,
-      "decay": -10.4
+      "decay": -11.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -327,7 +327,7 @@
   {
     "id": "CVE-2026-131530",
     "title": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는…",
-    "score": 58,
+    "score": 57,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -335,7 +335,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 6.5,
-      "decay": -1.6
+      "decay": -2.9
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -362,7 +362,7 @@
   {
     "id": "CVE-2026-0342",
     "title": "SAML 인증의 부적절한 검증 취약점으로 인증되지 않은 공격자가 서비스 거부를 일으키거나 방화벽에서 내부 서비스로 무단 요청을 보낼 수…",
-    "score": 57,
+    "score": 55,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -370,7 +370,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.5,
-      "decay": -1.3
+      "decay": -2.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -398,7 +398,7 @@
   {
     "id": "CVE-2026-120705",
     "title": "인증되지 않은 공격자가 WFS 2.0 저장 질의의 ID 매개변수에 XML을 삽입해 파싱 과정에서 악용할 수 있습니다",
-    "score": 56,
+    "score": 55,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -406,7 +406,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.6,
-      "decay": -14.9
+      "decay": -16.2
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -436,7 +436,7 @@
   {
     "id": "CVE-2026-144435",
     "title": "특정 설정이 기본값이 아닌 True일 때, 높은 수준의 관리자 권한을 가진 인증된 공격자가 로컬 네트워크의 HTTP 서비스에 요청을 보낼 수…",
-    "score": 56,
+    "score": 54,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -444,7 +444,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 6.5,
-      "decay": -1.7
+      "decay": -3.0
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -470,9 +470,51 @@
     "patch_url": "https://my.f5.com/manage/s/article/K000163962"
   },
   {
+    "id": "CVE-2026-52910",
+    "title": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다",
+    "score": 54,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.2,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 7.8,
+      "decay": -3.9
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-12",
+    "kev_added_at": "2026-12-09",
+    "published_at": "2026-06-20T00:16:35.487+09:00",
+    "poc_count": 0,
+    "epss": 0.0067,
+    "epss_percentile": 0.53,
+    "cvss": 7.8,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Linux Kernel",
+    "product_family": "os",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다.",
+    "fix_versions": [
+      "5.10.259",
+      "5.15.210",
+      "6.1.176",
+      "6.6.143",
+      "6.12.94",
+      "6.18.36",
+      "7.0.13"
+    ],
+    "patch_url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
+  },
+  {
     "id": "CVE-2026-136716",
     "title": "예외 상황을 부적절하게 확인하는 취약점으로 공격자가 강제 브라우징을 할 수 있습니다",
-    "score": 55,
+    "score": 54,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -480,7 +522,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -21.1
+      "decay": -22.4
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -508,51 +550,9 @@
     "patch_url": "https://www.drupal.org/sa-core-2026-019"
   },
   {
-    "id": "CVE-2026-52910",
-    "title": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다",
-    "score": 55,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.1,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 7.8,
-      "decay": -2.6
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-12-12",
-    "kev_added_at": "2026-12-09",
-    "published_at": "2026-06-20T00:16:35.487+09:00",
-    "poc_count": 0,
-    "epss": 0.0036,
-    "epss_percentile": 0.31,
-    "cvss": 7.8,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Linux Kernel",
-    "product_family": "os",
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다.",
-    "fix_versions": [
-      "5.10.259",
-      "5.15.210",
-      "6.1.176",
-      "6.6.143",
-      "6.12.94",
-      "6.18.36",
-      "7.0.13"
-    ],
-    "patch_url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
-  },
-  {
     "id": "CVE-2026-129243",
     "title": "서비스 보안 규칙이 접두사가 붙은 서비스 이름을 확인하지 않아, 익명 사용자가 WFS 저장 쿼리를 생성하거나 삭제할 수 있습니다",
-    "score": 55,
+    "score": 54,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -560,7 +560,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.6,
-      "decay": -14.7
+      "decay": -15.9
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -590,7 +590,7 @@
   {
     "id": "CVE-2026-133968",
     "title": "monailabel (aka MONAI Label) through 0.8.5 allows directory traversal, with…",
-    "score": 55,
+    "score": 54,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -598,7 +598,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -28.3
+      "decay": -29.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -626,7 +626,7 @@
   {
     "id": "CVE-2026-139934",
     "title": "Azure API Management의 권한 부여 오류로 인증되지 않은 공격자가 네트워크를 통해 권한을 상승시킬 수 있습니다",
-    "score": 53,
+    "score": 52,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -634,7 +634,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -9.3
+      "decay": -10.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -660,7 +660,7 @@
   {
     "id": "CVE-2026-23871",
     "title": "외부 광고 응답 URL 검증이 불완전해, 공격자가 조작한 메시지를 표시할 때 피해자 기기의 IP 정보가 노출될 수 있습니다",
-    "score": 52,
+    "score": 50,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -668,7 +668,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 3.5,
-      "decay": -2.4
+      "decay": -3.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -694,7 +694,7 @@
   {
     "id": "CVE-2026-80326",
     "title": "관리 객체 복사 과정에서 필드 수준 접근 제어가 제대로 보존되지 않아 권한이 낮은 사용자가 이를 우회하고 권한을 높이거나 애플리케이션을…",
-    "score": 51,
+    "score": 50,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -702,7 +702,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.8,
-      "decay": -8.9
+      "decay": -10.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -728,7 +728,7 @@
   {
     "id": "CVE-2026-87887",
     "title": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다",
-    "score": 50,
+    "score": 49,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -736,7 +736,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.5,
-      "decay": -9.2
+      "decay": -10.4
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -765,7 +765,7 @@
   {
     "id": "CVE-2026-40217",
     "title": "원문에 따르면 LiteLLM의 특정 URI에서 바이트코드 재작성으로 원격 공격자가 임의 코드를 실행할 수 있습니다",
-    "score": 49,
+    "score": 48,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -773,7 +773,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.8,
-      "decay": -34.6
+      "decay": -35.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -802,7 +802,7 @@
   {
     "id": "CVE-2026-133469",
     "title": "인증 토큰 쿠키 파싱 취약점으로, 공격자는 다른 사용자의 인증을 우회하고 재사용 가능한 로그인 토큰 ID를 탈취할 수 있습니다",
-    "score": 48,
+    "score": 47,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -810,7 +810,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -21.6
+      "decay": -22.7
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -839,7 +839,7 @@
   {
     "id": "CVE-2026-90436",
     "title": "인증되지 않은 원격 공격자가 SOAP 결함 역직렬화를 악용해 클래스 초기화 또는 인스턴스 생성을 유발하고, 조건에 따라 원격 코드 실행을 할…",
-    "score": 47,
+    "score": 46,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -847,7 +847,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -33.1
+      "decay": -34.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -873,7 +873,7 @@
   {
     "id": "CVE-2023-25915",
     "title": "입력값 검증 미흡으로 인증된 원격 공격자가 대상 시스템에서 임의의 명령을 실행할 수 있습니다",
-    "score": 47,
+    "score": 45,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -881,7 +881,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.8,
-      "decay": -20.8
+      "decay": -21.9
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -907,7 +907,7 @@
   {
     "id": "CVE-2026-129448",
     "title": "Apache Roller의 XML-RPC 처리에서 인증 전 신뢰할 수 없는 데이터가 역직렬화되어 비인증 원격 공격자가 임의 코드를 실행할 수…",
-    "score": 46,
+    "score": 45,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -915,7 +915,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -29.0
+      "decay": -30.0
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -943,7 +943,7 @@
   {
     "id": "CVE-2026-132165",
     "title": "Drupal core의 중요 기능에 인증이 누락되고 접근 제어 보안 수준이 잘못 설정되어, 공격자가 해당 기능을 악용할 수 있습니다",
-    "score": 46,
+    "score": 45,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -951,7 +951,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -18.9
+      "decay": -20.0
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -981,7 +981,7 @@
   {
     "id": "CVE-2023-25914",
     "title": "접근 제한이 부적절해 인증된 공격자가 XML 인터페이스를 통해 서버의 시스템 파일을 읽을 수 있으며, 이 정보로 시스템을 완전히 침해할 수…",
-    "score": 45,
+    "score": 44,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -989,7 +989,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.8,
-      "decay": -20.2
+      "decay": -21.2
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1015,7 +1015,7 @@
   {
     "id": "CVE-2026-133323",
     "title": "Mitel MiCollab의 AWV 구성 요소에서 매개변수 검증이 부족해 비인증 공격자가 블라인드 명령 주입을 수행하고 시스템 권한으로 임의…",
-    "score": 44,
+    "score": 43,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1023,7 +1023,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -19.6
+      "decay": -20.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1050,7 +1050,7 @@
   {
     "id": "CVE-2026-125160",
     "title": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를…",
-    "score": 43,
+    "score": 42,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1058,7 +1058,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 5.3,
-      "decay": -12.5
+      "decay": -13.5
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1090,7 +1090,7 @@
   {
     "id": "CVE-2026-103406",
     "title": "특수 요소의 부적절한 중립화 취약점으로 인해 원격 공격자가 조작된 Salt 미니언 ID를 통해 루트 권한으로 임의 명령을 실행할 수 있습니다",
-    "score": 42,
+    "score": 41,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1098,7 +1098,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -18.6
+      "decay": -19.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1129,7 +1129,7 @@
   {
     "id": "CVE-2026-133303",
     "title": "매개변수 검증 미흡으로 인증되지 않은 공격자가 사전 배치한 악성 콘텐츠를 이용해 XML 인젝션을 수행하고 시스템 권한으로 임의 명령을 실행할…",
-    "score": 42,
+    "score": 41,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1137,7 +1137,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -18.6
+      "decay": -19.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1163,7 +1163,7 @@
   {
     "id": "CVE-2024-10441",
     "title": "시스템 플러그인 데몬의 출력 인코딩·이스케이프 처리 취약점으로 원격 공격자가 임의 코드를 실행할 수 있습니다",
-    "score": 42,
+    "score": 41,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 10.0,
@@ -1171,7 +1171,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -29.2
+      "decay": -30.1
     },
     "why_now": "랜섬웨어 캠페인에 사용 중",
     "is_kev": true,
@@ -1197,7 +1197,7 @@
   {
     "id": "CVE-2026-131914",
     "title": "신뢰할 수 없는 데이터 역직렬화 취약점으로 원격 비인증 공격자가 객체 주입을 통해 코드를 실행할 수 있습니다",
-    "score": 41,
+    "score": 40,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1205,7 +1205,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -19.8
+      "decay": -20.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1231,7 +1231,7 @@
   {
     "id": "CVE-2026-90817",
     "title": "인증되지 않은 공격자가 공개 설문 경로와 가져오기 처리 과정의 취약점을 악용해 REDCap 서버에서 임의 코드를 원격 실행할 수 있습니다",
-    "score": 41,
+    "score": 40,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1239,7 +1239,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -28.9
+      "decay": -29.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1271,7 +1271,7 @@
   {
     "id": "CVE-2025-41450",
     "title": "부적절한 인증 취약점으로 공격자가 할 수 있는 일은 원문 참고입니다",
-    "score": 41,
+    "score": 40,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1279,7 +1279,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.5,
-      "decay": -18.2
+      "decay": -19.2
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1307,7 +1307,7 @@
   {
     "id": "CVE-2026-123158",
     "title": "musl libc를 PAM 없이 사용하는 Linux의 OpenSSH에서 비밀번호 인증 우회 취약점으로, 일부 계정 구성에서 256자 이상…",
-    "score": 41,
+    "score": 40,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1315,7 +1315,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.1,
-      "decay": -44.4
+      "decay": -45.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1343,7 +1343,7 @@
   {
     "id": "CVE-2026-116606",
     "title": "인증 우회 취약점으로 인증되지 않은 원격 공격자가 구성 가져오기 기능을 호출해 조작된 호환 백업을 복원하고 장비의 전역 구성을 무단 변경할 수…",
-    "score": 41,
+    "score": 40,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1351,7 +1351,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -42.4
+      "decay": -43.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1379,7 +1379,7 @@
   {
     "id": "CVE-2026-132224",
     "title": "계정 가입 흐름 처리 오류로 특정 자산의 Project JavaScript 필드에 공격자가 제어하는 코드가 삽입될 수 있습니다",
-    "score": 40,
+    "score": 39,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1387,7 +1387,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.7,
-      "decay": -19.2
+      "decay": -20.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1413,9 +1413,46 @@
     "patch_url": "https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf"
   },
   {
+    "id": "CVE-2026-123890",
+    "title": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있습니다",
+    "score": 38,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 4.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": -25.5
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-11-23",
+    "kev_added_at": "2026-11-20",
+    "published_at": "2026-11-20T00:17:25.407+09:00",
+    "poc_count": 0,
+    "epss": 0.14,
+    "epss_percentile": 0.96,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "VMware vCenter Server",
+    "product_family": "cloud",
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있습니다.",
+    "fix_versions": [
+      "9.0.2.0200",
+      "9.1.1.0200"
+    ],
+    "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495"
+  },
+  {
     "id": "CVE-2026-134624",
     "title": "인증된 API 사용자가 내부 임의 호스트와 포트로 연결을 유도해 접근 가능 여부를 확인하고 내부 서비스에 조작된 데이터를 보낼 수 있는…",
-    "score": 39,
+    "score": 38,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1423,7 +1460,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.7,
-      "decay": -20.2
+      "decay": -21.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1451,7 +1488,7 @@
   {
     "id": "CVE-2026-133311",
     "title": "MiCollab의 AWV 구성 요소에서 인증이 부적절해 인증되지 않은 공격자가 민감한 정보를 얻을 수 있습니다",
-    "score": 39,
+    "score": 38,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1459,7 +1496,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 5.9,
-      "decay": -17.4
+      "decay": -18.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1493,7 +1530,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 5.3,
-      "decay": -17.2
+      "decay": -18.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1527,7 +1564,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 5.3,
-      "decay": -17.2
+      "decay": -18.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1551,46 +1588,9 @@
     "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
   },
   {
-    "id": "CVE-2026-123890",
-    "title": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있습니다",
-    "score": 38,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 1.5,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -23.6
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-23",
-    "kev_added_at": "2026-11-20",
-    "published_at": "2026-11-20T00:17:25.407+09:00",
-    "poc_count": 0,
-    "epss": 0.049,
-    "epss_percentile": 0.92,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "VMware vCenter Server",
-    "product_family": "cloud",
-    "attack_types": [
-      "auth"
-    ],
-    "summary_what": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있습니다.",
-    "fix_versions": [
-      "9.0.2.0200",
-      "9.1.1.0200"
-    ],
-    "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495"
-  },
-  {
     "id": "CVE-2026-111560",
     "title": "일부 Barracuda 어플라이언스에서 시간대 설정값의 셸 메타문자 처리가 미흡해, 인증된 관리자가 OS 명령을 주입하고 해당 값이 처리될 때…",
-    "score": 38,
+    "score": 37,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1598,7 +1598,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.2,
-      "decay": -39.5
+      "decay": -40.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1627,7 +1627,7 @@
   {
     "id": "CVE-2026-76466",
     "title": "지속 쿠키 사용과 클라이언트 인증서 검증 미흡으로 발생하는 취약점으로, 쿠키를 가진 원격 공격자가 운영체제에서 루트 권한으로 임의 명령을…",
-    "score": 37,
+    "score": 36,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1635,7 +1635,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -23.3
+      "decay": -24.2
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1663,7 +1663,7 @@
   {
     "id": "CVE-2026-115731",
     "title": "보고서 처리 코드의 신뢰할 수 없는 데이터 역직렬화 취약점으로, 공격자는 조작된 보고서를 제출해 Puppet Server에서 서비스 사용자…",
-    "score": 37,
+    "score": 36,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1671,7 +1671,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.9,
-      "decay": -27.1
+      "decay": -27.9
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1701,7 +1701,7 @@
   {
     "id": "CVE-2025-42884",
     "title": "인증되지 않은 공격자가 JNDI 조회에 사용할 환경 속성이나 URL을 주입해 의도하지 않은 JNDI 제공자에 접근하고 서버 정보를 노출하거나…",
-    "score": 35,
+    "score": 34,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1709,7 +1709,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 6.5,
-      "decay": -21.8
+      "decay": -22.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1735,7 +1735,7 @@
   {
     "id": "CVE-2026-116779",
     "title": "SIP MESSAGE 처리의 취약점으로 인증된 피어가 FreeSWITCH API 명령을 실행해 설정·인증정보를 노출하거나 통화를 제어하고…",
-    "score": 35,
+    "score": 34,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1743,7 +1743,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -38.1
+      "decay": -38.9
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1772,7 +1772,7 @@
   {
     "id": "CVE-2026-124194",
     "title": "Microsoft Office Outlook UI가 안전하지 않은 작업을 경고하지 않아, 인증되지 않은 공격자가 네트워크를 통해 스푸핑 공격을…",
-    "score": 32,
+    "score": 31,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1780,7 +1780,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 6.5,
-      "decay": -32.1
+      "decay": -32.9
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1806,7 +1806,7 @@
   {
     "id": "CVE-2026-114713",
     "title": "IRCv3 ‘label’ 메시지 태그가 응답에 반영될 때 이스케이프되지 않아, 서버가 두 대 이상 연결된 네트워크의 사용자가 서버 권한으로…",
-    "score": 32,
+    "score": 31,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1814,7 +1814,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.7,
-      "decay": -28.9
+      "decay": -29.7
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1842,7 +1842,7 @@
   {
     "id": "CVE-2026-111497",
     "title": "Brotli 디코더의 버퍼 오버플로 취약점으로 원격 비인증 공격자가 메모리를 손상·노출하거나 서비스 거부 및 임의 코드 실행을 유발할 수…",
-    "score": 32,
+    "score": 31,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1850,7 +1850,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -58.0
+      "decay": -58.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1889,7 +1889,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -34.4
+      "decay": -35.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1917,7 +1917,7 @@
   {
     "id": "CVE-2026-109618",
     "title": "OOM 처리 중 초기화되지 않은 요청 메모리를 정리 과정에서 읽거나 분기해 원격 코드 실행으로 이어질 수 있습니다",
-    "score": 31,
+    "score": 30,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1925,7 +1925,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -58.8
+      "decay": -59.5
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -1956,7 +1956,7 @@
   {
     "id": "CVE-2026-123039",
     "title": "인증 없이 접근 가능한 로컬 소켓을 통해 인증된 로컬 사용자가 명령을 루트 권한으로 실행할 수 있는 취약점입니다",
-    "score": 31,
+    "score": 30,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -1964,7 +1964,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.8,
-      "decay": -28.0
+      "decay": -28.7
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2000,7 +2000,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.1,
-      "decay": -57.7
+      "decay": -58.4
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2039,7 +2039,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 10.0,
-      "decay": -51.7
+      "decay": -52.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2077,7 +2077,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.8,
-      "decay": -30.6
+      "decay": -31.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2113,7 +2113,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.1,
-      "decay": -42.5
+      "decay": -43.2
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2165,7 +2165,7 @@
   {
     "id": "CVE-2026-48356",
     "title": "위험한 파일 형식의 무제한 업로드 취약점으로, 사용자가 악성 URL이나 손상된 웹페이지와 상호작용하면 공격자가 임의 코드를 실행하고 피해자의…",
-    "score": 29,
+    "score": 28,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2173,7 +2173,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.3,
-      "decay": -53.1
+      "decay": -53.7
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2199,7 +2199,7 @@
   {
     "id": "CVE-2026-123218",
     "title": "권한이 있는 사용자가 특정 메시지를 조작해 사용자 권한 검사를 우회하고 전체 관리자 권한을 얻을 수 있습니다",
-    "score": 29,
+    "score": 28,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2207,7 +2207,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -31.4
+      "decay": -32.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2243,7 +2243,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.5,
-      "decay": -29.8
+      "decay": -30.4
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2279,7 +2279,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.5,
-      "decay": -32.7
+      "decay": -33.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2308,7 +2308,7 @@
   {
     "id": "CVE-2026-111793",
     "title": "Openwave Webtop Media Transcoder가 관리자가 정한 파일 형식 제한을 적용하지 않아, 인증된 사용자가 Webmail…",
-    "score": 27,
+    "score": 26,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2316,7 +2316,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 4.3,
-      "decay": -28.0
+      "decay": -28.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2344,7 +2344,7 @@
   {
     "id": "CVE-2026-110447",
     "title": "CODE 서버가 실행 중이지 않을 때 proxy.php의 OS 명령 주입 취약점으로 원격 코드 실행이 가능하며, 실제 악용 사례가 보고되었습니다",
-    "score": 27,
+    "score": 26,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2352,7 +2352,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -56.1
+      "decay": -56.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2381,7 +2381,7 @@
   {
     "id": "CVE-2026-118527",
     "title": "예측 가능한 파일명 사용으로 인증된 원격 공격자가 디스크의 알려진 위치에 공격자 제어 콘텐츠를 업로드할 수 있습니다",
-    "score": 24,
+    "score": 23,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2389,7 +2389,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 4.3,
-      "decay": -32.7
+      "decay": -33.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2417,7 +2417,7 @@
   {
     "id": "CVE-2024-27834",
     "title": "임의의 읽기·쓰기 권한을 가진 공격자가 포인터 인증을 우회할 수 있습니다",
-    "score": 24,
+    "score": 23,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2425,7 +2425,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 5.5,
-      "decay": -32.1
+      "decay": -32.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2461,7 +2461,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.8,
-      "decay": -40.8
+      "decay": -41.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2494,7 +2494,7 @@
   {
     "id": "CVE-2026-76418",
     "title": "Cisco Secure Firewall의 SSL 원격 접속 VPN에서 인증되지 않은 원격 공격자가 조작된 요청을 보내 장비를 예기치 않게…",
-    "score": 23,
+    "score": 22,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2502,7 +2502,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.6,
-      "decay": -38.6
+      "decay": -39.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2540,7 +2540,7 @@
   {
     "id": "CVE-2026-105134",
     "title": "Replication Receiver의 취약점으로 원격 공격자가 OS 명령을 실행할 수 있습니다",
-    "score": 23,
+    "score": 22,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2548,7 +2548,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 10.0,
-      "decay": -63.7
+      "decay": -64.2
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2578,7 +2578,7 @@
   {
     "id": "CVE-2026-104935",
     "title": "인증 우회 취약점으로 원격 비인증 공격자가 임의 명령을 실행할 수 있습니다",
-    "score": 23,
+    "score": 22,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2586,7 +2586,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.6,
-      "decay": -64.0
+      "decay": -64.6
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2623,7 +2623,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.5,
-      "decay": -61.4
+      "decay": -61.9
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2653,7 +2653,7 @@
   {
     "id": "CVE-2026-115560",
     "title": "Session serializer mismatch can lead to remote code execution",
-    "score": 22,
+    "score": 21,
     "score_breakdown": {
       "kev": 0.0,
       "ransomware": 0.0,
@@ -2661,7 +2661,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.2,
-      "decay": -13.9
+      "decay": -14.4
     },
     "why_now": "30일 내 악용 확률 상위 1%",
     "is_kev": false,
@@ -2687,7 +2687,7 @@
   {
     "id": "CVE-2026-111357",
     "title": "dsinvoked 브로커가 DSCache 설정 데이터를 신뢰하는 방식의 취약점으로 공격자가 루트 권한을 획득할 수 있습니다",
-    "score": 22,
+    "score": 21,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2695,7 +2695,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.0,
-      "decay": -35.6
+      "decay": -36.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2723,7 +2723,7 @@
   {
     "id": "CVE-2026-105133",
     "title": "API의 인증 처리 취약점으로 원격 공격자가 인증을 우회할 수 있으며, 공개된 공격 방법이 있습니다",
-    "score": 22,
+    "score": 21,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2731,7 +2731,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.3,
-      "decay": -61.0
+      "decay": -61.5
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2768,7 +2768,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -56.6
+      "decay": -57.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2794,7 +2794,7 @@
   {
     "id": "CVE-2015-3306",
     "title": "ProFTPD의 mod_copy 모듈 취약점으로 원격 공격자가 임의 파일을 읽거나 쓸 수 있습니다",
-    "score": 21,
+    "score": 20,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2802,7 +2802,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 10.0,
-      "decay": -69.2
+      "decay": -69.7
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2836,7 +2836,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.9,
-      "decay": -42.4
+      "decay": -42.9
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2874,7 +2874,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.2,
-      "decay": -46.4
+      "decay": -46.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2910,7 +2910,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.5,
-      "decay": -67.5
+      "decay": -67.9
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2939,7 +2939,7 @@
   {
     "id": "CVE-2016-3081",
     "title": "동적 메서드 호출이 활성화된 Apache Struts에서 연쇄 표현식 관련 취약점으로 원격 공격자가 임의 코드를 실행할 수 있습니다",
-    "score": 20,
+    "score": 19,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2947,7 +2947,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.1,
-      "decay": -67.3
+      "decay": -67.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -2978,7 +2978,7 @@
   {
     "id": "CVE-2021-3199",
     "title": "Directory traversal with remote code execution can occur in /upload in…",
-    "score": 20,
+    "score": 19,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -2986,7 +2986,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -66.7
+      "decay": -67.2
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3022,7 +3022,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 2.7,
-      "decay": -33.8
+      "decay": -34.2
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3050,7 +3050,7 @@
   {
     "id": "CVE-2026-96654",
     "title": "Plex Media Server before 1.43.3.10861 does not correctly neutralize URL values…",
-    "score": 19,
+    "score": 18,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -3058,7 +3058,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 6.5,
-      "decay": -43.4
+      "decay": -43.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3094,7 +3094,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 4.3,
-      "decay": -42.3
+      "decay": -42.7
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3122,7 +3122,7 @@
   {
     "id": "CVE-2026-96655",
     "title": "Plex Media Server before 1.43.3.10861 allows an authenticated user to request…",
-    "score": 18,
+    "score": 17,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -3130,7 +3130,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 4.3,
-      "decay": -41.3
+      "decay": -41.7
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3158,7 +3158,7 @@
   {
     "id": "CVE-2026-106931",
     "title": "OS 명령 삽입 취약점으로 공격자가 영향을 받는 시스템에서 root 또는 SYSTEM 권한으로 임의의 OS 명령을 실행할 수 있습니다",
-    "score": 18,
+    "score": 17,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -3166,7 +3166,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.8,
-      "decay": -40.9
+      "decay": -41.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3205,7 +3205,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 6.7,
-      "decay": -39.7
+      "decay": -40.1
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3233,7 +3233,7 @@
   {
     "id": "CVE-2026-125812",
     "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')…",
-    "score": 17,
+    "score": 16,
     "score_breakdown": {
       "kev": 0.0,
       "ransomware": 0.0,
@@ -3241,7 +3241,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -7.2
+      "decay": -7.6
     },
     "why_now": "30일 내 악용 확률 상위 1%",
     "is_kev": false,
@@ -3267,7 +3267,7 @@
   {
     "id": "CVE-2026-76519",
     "title": "A vulnerability in the Advanced Malware Protection (AMP) feature of Cisco…",
-    "score": 17,
+    "score": 16,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -3275,7 +3275,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -45.3
+      "decay": -45.7
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3312,7 +3312,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.8,
-      "decay": -46.4
+      "decay": -46.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3358,7 +3358,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 8.1,
-      "decay": -11.2
+      "decay": -11.6
     },
     "why_now": "30일 내 악용 확률 상위 1%",
     "is_kev": false,
@@ -3384,7 +3384,7 @@
   {
     "id": "CVE-2025-61624",
     "title": "An Improper Limitation of a Pathname to a Restricted Directory ('Path…",
-    "score": 16,
+    "score": 15,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -3392,7 +3392,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 6.5,
-      "decay": -41.3
+      "decay": -41.7
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3429,7 +3429,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 7.2,
-      "decay": -42.5
+      "decay": -42.8
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3467,7 +3467,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -69.2
+      "decay": -69.5
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3505,7 +3505,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.2,
-      "decay": -9.6
+      "decay": -9.9
     },
     "why_now": "30일 내 악용 확률 상위 1%",
     "is_kev": false,
@@ -3539,7 +3539,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -63.1
+      "decay": -63.4
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3579,7 +3579,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.2,
-      "decay": -0.7
+      "decay": -1.1
     },
     "why_now": "30일 내 악용 확률 상위 2%",
     "is_kev": false,
@@ -3617,7 +3617,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -59.9
+      "decay": -60.3
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
@@ -3643,7 +3643,7 @@
   {
     "id": "CVE-2026-104286",
     "title": "An improper limitation of a pathname to a restricted directory ('path…",
-    "score": 15,
+    "score": 14,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
@@ -3651,7 +3651,7 @@
       "news": 0.0,
       "poc": 0.0,
       "cvss": 9.8,
-      "decay": -59.6
+      "decay": -60.0
     },
     "why_now": "CISA 악용 목록 등재",
     "is_kev": true,
