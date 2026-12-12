@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 326,
-      "count_30d": 994,
+      "count_7d": 332,
+      "count_30d": 1000,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 415,
-      "count_30d": 1459,
+      "count_7d": 421,
+      "count_30d": 1465,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 475,
-      "count_30d": 2078,
+      "count_7d": 478,
+      "count_30d": 2081,
       "kev_count": 33,
       "top": [
         {
@@ -2203,8 +2203,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1165,
-      "count_30d": 4626,
+      "count_7d": 1173,
+      "count_30d": 4638,
       "kev_count": 279,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 224,
-      "count_30d": 853,
+      "count_7d": 225,
+      "count_30d": 854,
       "kev_count": 28,
       "top": [
         {
@@ -3053,6 +3053,40 @@
             "4.8.0"
           ],
           "patch_url": "https://strapi.io/blog/security-disclosure-of-vulnerabilities-cve"
+        },
+        {
+          "id": "CVE-2026-130877",
+          "title": "A flaw was found in external-secrets-operator",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-13T04:19:44.563+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-85099",
@@ -3599,41 +3633,6 @@
           "primary_product": null,
           "product_family": null,
           "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-120707",
-          "title": "GeoServer is an open source server that allows users to share and edit…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T06:18:16.66+09:00",
-          "poc_count": 0,
-          "epss": 0.0033,
-          "epss_percentile": 0.27,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "auth",
             "info"
           ],
           "summary_what": null,
@@ -4381,8 +4380,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 318,
-      "count_30d": 1180,
+      "count_7d": 323,
+      "count_30d": 1185,
       "kev_count": 14,
       "top": [
         {
@@ -4870,6 +4869,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-140329",
+          "title": "Allocation of resources without limits vulnerability in elixir-mint mint allows…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-13T04:19:45.357+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.2,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-147264",
           "title": "MISP contains a denial of service vulnerability caused by a memory safety bug…",
           "score": 8,
@@ -5025,40 +5058,6 @@
           "kev_due_date": null,
           "kev_added_at": null,
           "published_at": "2026-12-12T07:18:23.093+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.67,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-150127",
-          "title": "Missing limit on tracked data fragments in the frame reassembler in AWS…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T07:18:20.823+09:00",
           "poc_count": 0,
           "epss": 0.011,
           "epss_percentile": 0.67,
@@ -5800,8 +5799,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 200,
-      "count_30d": 674,
+      "count_7d": 202,
+      "count_30d": 676,
       "kev_count": 35,
       "top": [
         {
@@ -6504,8 +6503,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 697,
-      "count_30d": 2248,
+      "count_7d": 700,
+      "count_30d": 2251,
       "kev_count": 241,
       "top": [
         {
