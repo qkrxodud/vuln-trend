@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 332,
-      "count_30d": 1000,
+      "count_7d": 341,
+      "count_30d": 1009,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 421,
-      "count_30d": 1465,
+      "count_7d": 435,
+      "count_30d": 1479,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 478,
-      "count_30d": 2081,
+      "count_7d": 488,
+      "count_30d": 2091,
       "kev_count": 33,
       "top": [
         {
@@ -2203,8 +2203,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1173,
-      "count_30d": 4638,
+      "count_7d": 1183,
+      "count_30d": 4648,
       "kev_count": 279,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 225,
-      "count_30d": 854,
+      "count_7d": 228,
+      "count_30d": 857,
       "kev_count": 28,
       "top": [
         {
@@ -3644,8 +3644,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1579,
-      "count_30d": 2641,
+      "count_7d": 1601,
+      "count_30d": 2663,
       "kev_count": 464,
       "top": [
         {
@@ -4342,28 +4342,28 @@
           "patch_url": "https://github.com/chainguard-forks/ingress-nginx/pull/69"
         },
         {
-          "id": "CVE-2026-130807",
-          "title": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server…",
+          "id": "CVE-2026-150458",
+          "title": "A security flaw has been discovered in BlackVue K970X Plus 1.003",
           "score": 10,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.5,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.3
+            "cvss": 10.0,
+            "decay": 0.0
           },
-          "why_now": "CVSS 9.8, 최근 공개",
+          "why_now": "CVSS 10.0, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-10T22:17:44.637+09:00",
+          "published_at": "2026-12-13T11:18:03.613+09:00",
           "poc_count": 0,
-          "epss": 0.015,
-          "epss_percentile": 0.75,
-          "cvss": 9.8,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 10.0,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -4380,8 +4380,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 323,
-      "count_30d": 1185,
+      "count_7d": 329,
+      "count_30d": 1191,
       "kev_count": 14,
       "top": [
         {
@@ -5078,8 +5078,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 276,
-      "count_30d": 901,
+      "count_7d": 278,
+      "count_30d": 903,
       "kev_count": 165,
       "top": [
         {
@@ -6503,8 +6503,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 700,
-      "count_30d": 2251,
+      "count_7d": 706,
+      "count_30d": 2257,
       "kev_count": 241,
       "top": [
         {
@@ -9489,8 +9489,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 582,
-      "count_30d": 2293,
+      "count_7d": 584,
+      "count_30d": 2295,
       "kev_count": 26,
       "top": [
         {
