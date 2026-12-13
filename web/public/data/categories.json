@@ -3,14 +3,14 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 343,
-      "count_30d": 1011,
+      "count_7d": 345,
+      "count_30d": 1013,
       "kev_count": 334,
       "top": [
         {
           "id": "CVE-2026-142748",
           "title": ".NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다",
-          "score": 93,
+          "score": 91,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 10.0,
@@ -18,7 +18,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -6.7
+            "decay": -8.8
           },
           "why_now": "랜섬웨어 캠페인에 사용 중",
           "is_kev": true,
@@ -45,7 +45,7 @@
         {
           "id": "CVE-2026-145717",
           "title": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행…",
-          "score": 60,
+          "score": 59,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -53,7 +53,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -3.3
+            "decay": -4.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -80,7 +80,7 @@
         {
           "id": "CVE-2026-131530",
           "title": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는…",
-          "score": 57,
+          "score": 55,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -88,7 +88,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -2.9
+            "decay": -4.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -115,7 +115,7 @@
         {
           "id": "CVE-2026-40217",
           "title": "원문에 따르면 LiteLLM의 특정 URI에서 바이트코드 재작성으로 원격 공격자가 임의 코드를 실행할 수 있습니다",
-          "score": 48,
+          "score": 47,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -123,7 +123,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -35.8
+            "decay": -36.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -152,7 +152,7 @@
         {
           "id": "CVE-2026-90436",
           "title": "인증되지 않은 원격 공격자가 SOAP 결함 역직렬화를 악용해 클래스 초기화 또는 인스턴스 생성을 유발하고, 조건에 따라 원격 코드 실행을 할…",
-          "score": 46,
+          "score": 45,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -160,7 +160,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -34.1
+            "decay": -35.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -186,7 +186,7 @@
         {
           "id": "CVE-2026-129448",
           "title": "Apache Roller의 XML-RPC 처리에서 인증 전 신뢰할 수 없는 데이터가 역직렬화되어 비인증 원격 공격자가 임의 코드를 실행할 수…",
-          "score": 45,
+          "score": 44,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -194,7 +194,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -30.0
+            "decay": -31.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -222,7 +222,7 @@
         {
           "id": "CVE-2026-133323",
           "title": "Mitel MiCollab의 AWV 구성 요소에서 매개변수 검증이 부족해 비인증 공격자가 블라인드 명령 주입을 수행하고 시스템 권한으로 임의…",
-          "score": 43,
+          "score": 42,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -230,7 +230,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -20.6
+            "decay": -21.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -257,7 +257,7 @@
         {
           "id": "CVE-2026-103406",
           "title": "특수 요소의 부적절한 중립화 취약점으로 인해 원격 공격자가 조작된 Salt 미니언 ID를 통해 루트 권한으로 임의 명령을 실행할 수 있습니다",
-          "score": 41,
+          "score": 40,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -265,7 +265,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -19.6
+            "decay": -20.5
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -296,7 +296,7 @@
         {
           "id": "CVE-2026-131914",
           "title": "신뢰할 수 없는 데이터 역직렬화 취약점으로 원격 비인증 공격자가 객체 주입을 통해 코드를 실행할 수 있습니다",
-          "score": 40,
+          "score": 39,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -304,7 +304,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -20.8
+            "decay": -21.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -330,7 +330,7 @@
         {
           "id": "CVE-2026-90817",
           "title": "인증되지 않은 공격자가 공개 설문 경로와 가져오기 처리 과정의 취약점을 악용해 REDCap 서버에서 임의 코드를 원격 실행할 수 있습니다",
-          "score": 40,
+          "score": 39,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -338,7 +338,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -29.8
+            "decay": -30.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -370,7 +370,7 @@
         {
           "id": "CVE-2026-111560",
           "title": "일부 Barracuda 어플라이언스에서 시간대 설정값의 셸 메타문자 처리가 미흡해, 인증된 관리자가 OS 명령을 주입하고 해당 값이 처리될 때…",
-          "score": 37,
+          "score": 36,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -378,7 +378,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.2,
-            "decay": -40.3
+            "decay": -41.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -407,7 +407,7 @@
         {
           "id": "CVE-2026-115731",
           "title": "보고서 처리 코드의 신뢰할 수 없는 데이터 역직렬화 취약점으로, 공격자는 조작된 보고서를 제출해 Puppet Server에서 서비스 사용자…",
-          "score": 36,
+          "score": 35,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -415,7 +415,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": -27.9
+            "decay": -28.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -445,7 +445,7 @@
         {
           "id": "CVE-2026-116779",
           "title": "SIP MESSAGE 처리의 취약점으로 인증된 피어가 FreeSWITCH API 명령을 실행해 설정·인증정보를 노출하거나 통화를 제어하고…",
-          "score": 34,
+          "score": 33,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -453,7 +453,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -38.9
+            "decay": -39.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -490,7 +490,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -56.8
+            "decay": -57.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -527,7 +527,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -64.2
+            "decay": -64.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -565,7 +565,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.2,
-            "decay": -14.4
+            "decay": -14.9
           },
           "why_now": "30일 내 악용 확률 상위 1%",
           "is_kev": false,
@@ -599,7 +599,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -67.8
+            "decay": -68.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -609,7 +609,7 @@
           "published_at": "2016-04-26T23:59:02.207+09:00",
           "poc_count": 0,
           "epss": 0.97,
-          "epss_percentile": 0.999,
+          "epss_percentile": 1.000,
           "cvss": 8.1,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -638,7 +638,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.8,
-            "decay": -41.3
+            "decay": -41.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -677,7 +677,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -46.8
+            "decay": -47.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -723,7 +723,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.2,
-            "decay": -42.8
+            "decay": -43.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -755,14 +755,14 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 441,
-      "count_30d": 1485,
+      "count_7d": 443,
+      "count_30d": 1487,
       "kev_count": 316,
       "top": [
         {
           "id": "CVE-2026-142748",
           "title": ".NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다",
-          "score": 93,
+          "score": 91,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 10.0,
@@ -770,7 +770,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -6.7
+            "decay": -8.8
           },
           "why_now": "랜섬웨어 캠페인에 사용 중",
           "is_kev": true,
@@ -797,7 +797,7 @@
         {
           "id": "CVE-2026-145717",
           "title": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행…",
-          "score": 60,
+          "score": 59,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -805,7 +805,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -3.3
+            "decay": -4.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -832,7 +832,7 @@
         {
           "id": "CVE-2026-131530",
           "title": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는…",
-          "score": 57,
+          "score": 55,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -840,7 +840,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -2.9
+            "decay": -4.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -867,7 +867,7 @@
         {
           "id": "CVE-2026-120705",
           "title": "인증되지 않은 공격자가 WFS 2.0 저장 질의의 ID 매개변수에 XML을 삽입해 파싱 과정에서 악용할 수 있습니다",
-          "score": 55,
+          "score": 53,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -875,7 +875,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -16.2
+            "decay": -17.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -905,7 +905,7 @@
         {
           "id": "CVE-2026-40217",
           "title": "원문에 따르면 LiteLLM의 특정 URI에서 바이트코드 재작성으로 원격 공격자가 임의 코드를 실행할 수 있습니다",
-          "score": 48,
+          "score": 47,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -913,7 +913,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -35.8
+            "decay": -36.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -942,7 +942,7 @@
         {
           "id": "CVE-2026-133323",
           "title": "Mitel MiCollab의 AWV 구성 요소에서 매개변수 검증이 부족해 비인증 공격자가 블라인드 명령 주입을 수행하고 시스템 권한으로 임의…",
-          "score": 43,
+          "score": 42,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -950,7 +950,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -20.6
+            "decay": -21.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -977,7 +977,7 @@
         {
           "id": "CVE-2026-103406",
           "title": "특수 요소의 부적절한 중립화 취약점으로 인해 원격 공격자가 조작된 Salt 미니언 ID를 통해 루트 권한으로 임의 명령을 실행할 수 있습니다",
-          "score": 41,
+          "score": 40,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -985,7 +985,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -19.6
+            "decay": -20.5
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1016,7 +1016,7 @@
         {
           "id": "CVE-2026-133303",
           "title": "매개변수 검증 미흡으로 인증되지 않은 공격자가 사전 배치한 악성 콘텐츠를 이용해 XML 인젝션을 수행하고 시스템 권한으로 임의 명령을 실행할…",
-          "score": 41,
+          "score": 40,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -1024,7 +1024,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -19.6
+            "decay": -20.5
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1050,7 +1050,7 @@
         {
           "id": "CVE-2026-90817",
           "title": "인증되지 않은 공격자가 공개 설문 경로와 가져오기 처리 과정의 취약점을 악용해 REDCap 서버에서 임의 코드를 원격 실행할 수 있습니다",
-          "score": 40,
+          "score": 39,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -1058,7 +1058,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -29.8
+            "decay": -30.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1090,7 +1090,7 @@
         {
           "id": "CVE-2026-111560",
           "title": "일부 Barracuda 어플라이언스에서 시간대 설정값의 셸 메타문자 처리가 미흡해, 인증된 관리자가 OS 명령을 주입하고 해당 값이 처리될 때…",
-          "score": 37,
+          "score": 36,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -1098,7 +1098,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.2,
-            "decay": -40.3
+            "decay": -41.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1127,7 +1127,7 @@
         {
           "id": "CVE-2026-115731",
           "title": "보고서 처리 코드의 신뢰할 수 없는 데이터 역직렬화 취약점으로, 공격자는 조작된 보고서를 제출해 Puppet Server에서 서비스 사용자…",
-          "score": 36,
+          "score": 35,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -1135,7 +1135,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": -27.9
+            "decay": -28.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1165,7 +1165,7 @@
         {
           "id": "CVE-2025-42884",
           "title": "인증되지 않은 공격자가 JNDI 조회에 사용할 환경 속성이나 URL을 주입해 의도하지 않은 JNDI 제공자에 접근하고 서버 정보를 노출하거나…",
-          "score": 34,
+          "score": 33,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -1173,7 +1173,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -22.6
+            "decay": -23.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1199,7 +1199,7 @@
         {
           "id": "CVE-2026-116779",
           "title": "SIP MESSAGE 처리의 취약점으로 인증된 피어가 FreeSWITCH API 명령을 실행해 설정·인증정보를 노출하거나 통화를 제어하고…",
-          "score": 34,
+          "score": 33,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -1207,7 +1207,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -38.9
+            "decay": -39.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1236,7 +1236,7 @@
         {
           "id": "CVE-2026-20320",
           "title": "Cisco BroadWorks의 OCI XML 파서가 외부 엔티티를 기본 허용해 발생하는 취약점으로, 비인증 원격 공격자가 민감한 파일과 설정…",
-          "score": 28,
+          "score": 27,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -1244,7 +1244,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -30.4
+            "decay": -31.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1280,7 +1280,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -56.8
+            "decay": -57.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1317,7 +1317,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -64.2
+            "decay": -64.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1347,7 +1347,7 @@
         {
           "id": "CVE-2026-114625",
           "title": "인증된 사용자가 운영자 권한을 얻어 내부 전용 기능에 접근하고 VCO 호스트와 관리 데이터의 기밀성·무결성·가용성을 침해할 수 있습니다",
-          "score": 20,
+          "score": 19,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -1355,7 +1355,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": -42.9
+            "decay": -43.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1393,7 +1393,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -67.8
+            "decay": -68.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1403,7 +1403,7 @@
           "published_at": "2016-04-26T23:59:02.207+09:00",
           "poc_count": 0,
           "epss": 0.97,
-          "epss_percentile": 0.999,
+          "epss_percentile": 1.000,
           "cvss": 8.1,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -1432,7 +1432,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.8,
-            "decay": -41.3
+            "decay": -41.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1471,7 +1471,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -46.8
+            "decay": -47.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1511,14 +1511,14 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 499,
-      "count_30d": 2102,
+      "count_7d": 501,
+      "count_30d": 2104,
       "kev_count": 33,
       "top": [
         {
           "id": "CVE-2026-145693",
           "title": "웹 페이지 생성 과정의 입력값 처리 오류로 발생한 교차 사이트 스크립팅 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 스푸핑을 수행할 수…",
-          "score": 60,
+          "score": 59,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -1526,7 +1526,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.3,
-            "decay": -6.1
+            "decay": -7.5
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -1560,7 +1560,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.2,
-            "decay": -0.5
+            "decay": -0.7
           },
           "why_now": "CVSS 9.2, 최근 공개",
           "is_kev": false,
@@ -1594,7 +1594,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -1629,7 +1629,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -1663,7 +1663,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -1697,7 +1697,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.2,
-            "decay": -0.5
+            "decay": -0.7
           },
           "why_now": "CVSS 9.2, 최근 공개",
           "is_kev": false,
@@ -1731,7 +1731,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.3,
-            "decay": -0.7
+            "decay": -0.9
           },
           "why_now": "CVSS 9.3, 최근 공개",
           "is_kev": false,
@@ -1765,7 +1765,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.3,
-            "decay": -0.7
+            "decay": -0.9
           },
           "why_now": "CVSS 9.3, 최근 공개",
           "is_kev": false,
@@ -1799,7 +1799,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.0,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 9.0, 최근 공개",
           "is_kev": false,
@@ -1833,7 +1833,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": 0.0
+            "decay": -0.2
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -1859,7 +1859,7 @@
         {
           "id": "CVE-2026-149994",
           "title": "Postiz notifications name the channel a post failed on, and the notification…",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -1867,7 +1867,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.5,
-            "decay": -0.2
+            "decay": -0.4
           },
           "why_now": "CVSS 8.5, 최근 공개",
           "is_kev": false,
@@ -1893,7 +1893,7 @@
         {
           "id": "CVE-2026-148827",
           "title": "XWiki Platform is a generic wiki platform",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -1901,7 +1901,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 8.6, 최근 공개",
           "is_kev": false,
@@ -1927,7 +1927,7 @@
         {
           "id": "CVE-2026-141258",
           "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -1935,7 +1935,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.9,
-            "decay": -0.5
+            "decay": -0.7
           },
           "why_now": "CVSS 8.9, 최근 공개",
           "is_kev": false,
@@ -1970,7 +1970,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 8.6, 최근 공개",
           "is_kev": false,
@@ -1996,7 +1996,7 @@
         {
           "id": "CVE-2026-149139",
           "title": "AlchemyCMS 8.4.0 before 8.4.8 contains a stored cross-site scripting…",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -2004,7 +2004,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.4
+            "decay": -0.6
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -2038,7 +2038,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 8.6, 최근 공개",
           "is_kev": false,
@@ -2072,7 +2072,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.5
+            "decay": -0.7
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -2106,7 +2106,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -0.4
+            "decay": -0.6
           },
           "why_now": "CVSS 8.6, 최근 공개",
           "is_kev": false,
@@ -2140,7 +2140,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": -0.4
+            "decay": -0.6
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -2165,8 +2165,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-149993",
-          "title": "Postiz has a public endpoint that streams a video from a URL, used when picking…",
+          "id": "CVE-2026-110781",
+          "title": "ESPHome is a system to control microcontrollers remotely through Home…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -2174,19 +2174,19 @@
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -0.2
+            "cvss": 8.8,
+            "decay": -1.0
           },
-          "why_now": "CVSS 8.1, 최근 공개",
+          "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-11T08:17:31.36+09:00",
+          "published_at": "2026-12-08T03:17:47.767+09:00",
           "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.1,
+          "epss": 0.0064,
+          "epss_percentile": 0.52,
+          "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -2203,14 +2203,14 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1187,
-      "count_30d": 4652,
+      "count_7d": 1190,
+      "count_30d": 4655,
       "kev_count": 279,
       "top": [
         {
           "id": "CVE-2026-136858",
           "title": "에이전트 등록 과정의 인증 우회 취약점으로 공격자가 권한이 있는 빌드 에이전트를 탈취할 수 있습니다",
-          "score": 60,
+          "score": 58,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2218,7 +2218,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.1,
-            "decay": -2.8
+            "decay": -4.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2247,7 +2247,7 @@
         {
           "id": "CVE-2026-147577",
           "title": "부적절한 인증 취약점으로 인증되지 않은 공격자가 조작된 HTTP 또는 HTTPS 요청을 보내 허가되지 않은 코드나 명령을 실행할 수 있습니다",
-          "score": 58,
+          "score": 57,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2255,7 +2255,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.8
+            "decay": -4.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2283,7 +2283,7 @@
         {
           "id": "CVE-2026-80325",
           "title": "인증된 사용자가 정책 객체 검증을 악용해 IDM 서버에서 임의 스크립트를 실행하고 애플리케이션을 무단으로 제어할 수 있는 취약점입니다",
-          "score": 58,
+          "score": 57,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2291,7 +2291,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": -11.8
+            "decay": -13.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2317,7 +2317,7 @@
         {
           "id": "CVE-2026-0342",
           "title": "SAML 인증의 부적절한 검증 취약점으로 인증되지 않은 공격자가 서비스 거부를 일으키거나 방화벽에서 내부 서비스로 무단 요청을 보낼 수…",
-          "score": 55,
+          "score": 54,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2325,7 +2325,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -2.6
+            "decay": -3.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2353,7 +2353,7 @@
         {
           "id": "CVE-2026-129243",
           "title": "서비스 보안 규칙이 접두사가 붙은 서비스 이름을 확인하지 않아, 익명 사용자가 WFS 저장 쿼리를 생성하거나 삭제할 수 있습니다",
-          "score": 54,
+          "score": 53,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2361,7 +2361,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -15.9
+            "decay": -17.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2391,7 +2391,7 @@
         {
           "id": "CVE-2026-139934",
           "title": "Azure API Management의 권한 부여 오류로 인증되지 않은 공격자가 네트워크를 통해 권한을 상승시킬 수 있습니다",
-          "score": 52,
+          "score": 51,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2399,7 +2399,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -10.6
+            "decay": -11.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2425,7 +2425,7 @@
         {
           "id": "CVE-2026-87887",
           "title": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다",
-          "score": 49,
+          "score": 47,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2433,7 +2433,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -10.4
+            "decay": -11.5
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2462,7 +2462,7 @@
         {
           "id": "CVE-2026-133469",
           "title": "인증 토큰 쿠키 파싱 취약점으로, 공격자는 다른 사용자의 인증을 우회하고 재사용 가능한 로그인 토큰 ID를 탈취할 수 있습니다",
-          "score": 47,
+          "score": 46,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2470,7 +2470,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -22.7
+            "decay": -23.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2499,7 +2499,7 @@
         {
           "id": "CVE-2026-132165",
           "title": "Drupal core의 중요 기능에 인증이 누락되고 접근 제어 보안 수준이 잘못 설정되어, 공격자가 해당 기능을 악용할 수 있습니다",
-          "score": 45,
+          "score": 44,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2507,7 +2507,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -20.0
+            "decay": -21.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2537,7 +2537,7 @@
         {
           "id": "CVE-2025-41450",
           "title": "부적절한 인증 취약점으로 공격자가 할 수 있는 일은 원문 참고입니다",
-          "score": 40,
+          "score": 39,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2545,7 +2545,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -19.2
+            "decay": -20.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2573,7 +2573,7 @@
         {
           "id": "CVE-2026-116606",
           "title": "인증 우회 취약점으로 인증되지 않은 원격 공격자가 구성 가져오기 기능을 호출해 조작된 호환 백업을 복원하고 장비의 전역 구성을 무단 변경할 수…",
-          "score": 40,
+          "score": 39,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2581,7 +2581,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -43.3
+            "decay": -44.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2617,7 +2617,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -25.5
+            "decay": -26.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2646,7 +2646,7 @@
         {
           "id": "CVE-2026-133311",
           "title": "MiCollab의 AWV 구성 요소에서 인증이 부적절해 인증되지 않은 공격자가 민감한 정보를 얻을 수 있습니다",
-          "score": 38,
+          "score": 37,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2654,7 +2654,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 5.9,
-            "decay": -18.3
+            "decay": -19.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2688,7 +2688,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -24.2
+            "decay": -25.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2716,7 +2716,7 @@
         {
           "id": "CVE-2026-102895",
           "title": "로컬호스트 요청을 관리자 인증으로 잘못 처리해 원격 공격자가 인증 없이 관리자 권한을 얻고, 데이터 변경·비밀정보 노출 및 코드 실행을 할 수…",
-          "score": 31,
+          "score": 30,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2724,7 +2724,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -35.1
+            "decay": -35.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2752,7 +2752,7 @@
         {
           "id": "CVE-2026-123039",
           "title": "인증 없이 접근 가능한 로컬 소켓을 통해 인증된 로컬 사용자가 명령을 루트 권한으로 실행할 수 있는 취약점입니다",
-          "score": 30,
+          "score": 29,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2760,7 +2760,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.8,
-            "decay": -28.7
+            "decay": -29.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2788,7 +2788,7 @@
         {
           "id": "CVE-2026-123218",
           "title": "권한이 있는 사용자가 특정 메시지를 조작해 사용자 권한 검사를 우회하고 전체 관리자 권한을 얻을 수 있습니다",
-          "score": 28,
+          "score": 27,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2796,7 +2796,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -32.1
+            "decay": -32.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2832,7 +2832,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 5.5,
-            "decay": -32.6
+            "decay": -33.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2860,7 +2860,7 @@
         {
           "id": "CVE-2026-104935",
           "title": "인증 우회 취약점으로 원격 비인증 공격자가 임의 명령을 실행할 수 있습니다",
-          "score": 22,
+          "score": 21,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2868,7 +2868,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -64.6
+            "decay": -65.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2905,7 +2905,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.3,
-            "decay": -61.5
+            "decay": -62.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2936,14 +2936,14 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 229,
-      "count_30d": 858,
+      "count_7d": 230,
+      "count_30d": 859,
       "kev_count": 28,
       "top": [
         {
           "id": "CVE-2026-125160",
           "title": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를…",
-          "score": 42,
+          "score": 41,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -2951,7 +2951,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 5.3,
-            "decay": -13.5
+            "decay": -14.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -2983,7 +2983,7 @@
         {
           "id": "CVE-2026-129245",
           "title": "GeoServer is an open source server that allows users to share and edit…",
-          "score": 15,
+          "score": 14,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -2991,7 +2991,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.2,
-            "decay": -1.1
+            "decay": -1.4
           },
           "why_now": "30일 내 악용 확률 상위 2%",
           "is_kev": false,
@@ -3021,7 +3021,7 @@
         {
           "id": "CVE-2023-22894",
           "title": "Strapi through 4.5.5 allows attackers (with access to the admin panel) to…",
-          "score": 13,
+          "score": 12,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -3029,7 +3029,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 4.9,
-            "decay": -43.4
+            "decay": -43.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -3061,7 +3061,7 @@
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.0,
+            "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
@@ -3074,8 +3074,8 @@
           "kev_added_at": null,
           "published_at": "2026-12-13T04:19:44.563+09:00",
           "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
+          "epss": 0.0076,
+          "epss_percentile": 0.57,
           "cvss": 9.9,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
@@ -3099,7 +3099,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.2,
-            "decay": -0.4
+            "decay": -0.6
           },
           "why_now": "CVSS 9.2, 최근 공개",
           "is_kev": false,
@@ -3134,7 +3134,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.5,
-            "decay": 0.0
+            "decay": -0.2
           },
           "why_now": "CVSS 8.5, 최근 공개",
           "is_kev": false,
@@ -3160,7 +3160,7 @@
         {
           "id": "CVE-2026-146431",
           "title": "Dropbear SSH before 2026.95 allows rapid extraction of private keys over a…",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -3168,7 +3168,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.4
+            "decay": -0.6
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -3194,7 +3194,7 @@
         {
           "id": "CVE-2026-146490",
           "title": "This vulnerability exists in the Tenda A9 N300 Wireless Universal Range…",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -3202,7 +3202,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.5,
-            "decay": 0.0
+            "decay": -0.2
           },
           "why_now": "CVSS 8.5, 최근 공개",
           "is_kev": false,
@@ -3228,7 +3228,7 @@
         {
           "id": "CVE-2026-103924",
           "title": "FOSSBilling is an open source billing and client-management platform",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -3236,7 +3236,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": 0.0
+            "decay": -0.2
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -3271,7 +3271,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.4
+            "decay": -0.6
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -3306,7 +3306,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -0.4
+            "decay": -0.6
           },
           "why_now": "CVSS 8.6, 최근 공개",
           "is_kev": false,
@@ -3341,7 +3341,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -3375,7 +3375,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -3410,7 +3410,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -3445,7 +3445,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.2,
-            "decay": -0.2
+            "decay": -0.4
           },
           "why_now": "CVSS 8.2, 최근 공개",
           "is_kev": false,
@@ -3480,7 +3480,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 8.6, 최근 공개",
           "is_kev": false,
@@ -3514,7 +3514,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.9,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 6.9, 최근 공개",
           "is_kev": false,
@@ -3548,7 +3548,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.2,
-            "decay": -1.4
+            "decay": -1.6
           },
           "why_now": "CVSS 9.2, 최근 공개",
           "is_kev": false,
@@ -3582,7 +3582,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 8.1, 최근 공개",
           "is_kev": false,
@@ -3616,7 +3616,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.0,
-            "decay": -0.3
+            "decay": -0.4
           },
           "why_now": "CVSS 8.0, 최근 공개",
           "is_kev": false,
@@ -3644,14 +3644,14 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1606,
-      "count_30d": 2668,
+      "count_7d": 1607,
+      "count_30d": 2669,
       "kev_count": 464,
       "top": [
         {
           "id": "CVE-2026-52910",
           "title": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다",
-          "score": 54,
+          "score": 53,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -3659,7 +3659,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.8,
-            "decay": -3.9
+            "decay": -5.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -3693,7 +3693,7 @@
         {
           "id": "CVE-2026-111497",
           "title": "Brotli 디코더의 버퍼 오버플로 취약점으로 원격 비인증 공격자가 메모리를 손상·노출하거나 서비스 거부 및 임의 코드 실행을 유발할 수…",
-          "score": 31,
+          "score": 30,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -3701,7 +3701,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -58.8
+            "decay": -59.5
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -3740,7 +3740,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -59.5
+            "decay": -60.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -3771,7 +3771,7 @@
         {
           "id": "CVE-2026-109619",
           "title": "요청 메모리가 해제된 뒤에도 초기화되지 않은 전역 상태를 이용해 공격자가 원격 코드 실행을 유발할 수 있습니다",
-          "score": 30,
+          "score": 29,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -3779,7 +3779,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -58.4
+            "decay": -59.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -3810,7 +3810,7 @@
         {
           "id": "CVE-2026-97229",
           "title": "정규식 검증 미흡으로 인증되지 않은 공격자가 조작된 CI/CD 정규식을 이용해 GitLab 서버에서 임의 코드를 실행할 수 있습니다",
-          "score": 30,
+          "score": 29,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -3818,7 +3818,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -52.3
+            "decay": -53.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -3848,7 +3848,7 @@
         {
           "id": "CVE-2026-125350",
           "title": "XML의 사용 후 해제 취약점으로 원격 공격자가 조작된 HTML 페이지를 통해 샌드박스 내부에서 임의 코드를 실행할 수 있습니다",
-          "score": 30,
+          "score": 29,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -3856,7 +3856,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -31.3
+            "decay": -32.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -3882,9 +3882,43 @@
           "patch_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html"
         },
         {
+          "id": "CVE-2026-145705",
+          "title": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to…",
+          "score": 27,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 22.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": -2.8
+          },
+          "why_now": "30일 내 악용 확률 상위 1%",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:24:07.037+09:00",
+          "poc_count": 0,
+          "epss": 0.74,
+          "epss_percentile": 0.996,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-46300",
           "title": "skb 병합 과정에서 공유 프래그먼트 표시가 사라져 ESP가 페이지 캐시 데이터를 제자리에서 복호화할 수 있는 커널 취약점입니다",
-          "score": 23,
+          "score": 22,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -3892,7 +3926,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.8,
-            "decay": -41.3
+            "decay": -41.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -3925,7 +3959,7 @@
         {
           "id": "CVE-2026-114938",
           "title": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM…",
-          "score": 16,
+          "score": 15,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -3933,7 +3967,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -11.6
+            "decay": -11.9
           },
           "why_now": "30일 내 악용 확률 상위 1%",
           "is_kev": false,
@@ -3967,7 +4001,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -66.8
+            "decay": -67.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -4005,7 +4039,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -48.5
+            "decay": -48.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -4043,7 +4077,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -54.9
+            "decay": -55.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -4076,11 +4110,11 @@
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
-            "epss": 9.9,
+            "epss": 10.5,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -58.8
+            "decay": -59.5
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -4089,7 +4123,7 @@
           "kev_added_at": "2026-09-22",
           "published_at": "2026-09-23T00:17:24.313+09:00",
           "poc_count": 0,
-          "epss": 0.33,
+          "epss": 0.35,
           "epss_percentile": 0.98,
           "cvss": 9.8,
           "cvss_version": "3.1",
@@ -4106,7 +4140,7 @@
         {
           "id": "CVE-2026-135353",
           "title": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute…",
-          "score": 11,
+          "score": 10,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -4114,7 +4148,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.8
+            "decay": -1.1
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -4140,7 +4174,7 @@
         {
           "id": "CVE-2026-132575",
           "title": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to…",
-          "score": 11,
+          "score": 10,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -4148,7 +4182,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.8
+            "decay": -1.1
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -4174,7 +4208,7 @@
         {
           "id": "CVE-2026-118158",
           "title": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to…",
-          "score": 11,
+          "score": 10,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -4182,7 +4216,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.8
+            "decay": -1.1
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -4208,7 +4242,7 @@
         {
           "id": "CVE-2026-136562",
           "title": "Heap-based buffer overflow in Microsoft Office SharePoint allows an…",
-          "score": 11,
+          "score": 10,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -4216,7 +4250,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.8
+            "decay": -1.1
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -4240,30 +4274,30 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-145705",
-          "title": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to…",
-          "score": 11,
+          "id": "CVE-2026-150458",
+          "title": "A security flaw has been discovered in BlackVue K970X Plus 1.003",
+          "score": 10,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 3.9,
+            "epss": 0.3,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.8
+            "cvss": 10.0,
+            "decay": 0.0
           },
-          "why_now": "30일 내 악용 확률 상위 3%",
+          "why_now": "CVSS 10.0, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-09T03:24:07.037+09:00",
+          "published_at": "2026-12-13T11:18:03.613+09:00",
           "poc_count": 0,
-          "epss": 0.13,
-          "epss_percentile": 0.96,
-          "cvss": 7.5,
+          "epss": 0.0095,
+          "epss_percentile": 0.62,
+          "cvss": 10.0,
           "cvss_version": "3.1",
-          "severity": "HIGH",
+          "severity": "CRITICAL",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
@@ -4284,7 +4318,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.8
+            "decay": -1.0
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -4318,7 +4352,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -7.3
+            "decay": -7.5
           },
           "why_now": "30일 내 악용 확률 상위 2%",
           "is_kev": false,
@@ -4340,54 +4374,20 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://github.com/chainguard-forks/ingress-nginx/pull/69"
-        },
-        {
-          "id": "CVE-2026-150458",
-          "title": "A security flaw has been discovered in BlackVue K970X Plus 1.003",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 10.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-13T11:18:03.613+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 335,
-      "count_30d": 1197,
+      "count_7d": 336,
+      "count_30d": 1198,
       "kev_count": 14,
       "top": [
         {
           "id": "CVE-2015-5477",
           "title": "TKEY 질의 처리 중 REQUIRE 어설션 실패로 BIND 데몬이 종료되어 원격 서비스 거부가 발생할 수 있습니다",
-          "score": 20,
+          "score": 19,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -4395,7 +4395,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -67.9
+            "decay": -68.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -4432,7 +4432,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.4,
-            "decay": 0.0
+            "decay": -0.2
           },
           "why_now": "CVSS 9.4, 최근 공개",
           "is_kev": false,
@@ -4468,7 +4468,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.1
+            "decay": -0.3
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -4502,7 +4502,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -4526,9 +4526,43 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-140329",
+          "title": "Allocation of resources without limits vulnerability in elixir-mint mint allows…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-13T04:19:45.357+09:00",
+          "poc_count": 0,
+          "epss": 0.0074,
+          "epss_percentile": 0.56,
+          "cvss": 8.2,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-107184",
           "title": "Deserialization of Untrusted Data vulnerability in priestjim gen_rpc allows an…",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -4536,7 +4570,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.5
+            "decay": -0.7
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -4571,7 +4605,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.5
+            "decay": -0.7
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -4581,7 +4615,7 @@
           "published_at": "2026-12-10T00:18:08.54+09:00",
           "poc_count": 0,
           "epss": 0.0082,
-          "epss_percentile": 0.58,
+          "epss_percentile": 0.59,
           "cvss": 8.7,
           "cvss_version": "4.0",
           "severity": "HIGH",
@@ -4605,7 +4639,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.5
+            "decay": -0.7
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -4632,7 +4666,7 @@
         {
           "id": "CVE-2026-138716",
           "title": "A stack-based buffer overflow vulnerability in the POP3 protocol parser used by…",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -4640,7 +4674,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -2.0
+            "decay": -2.2
           },
           "why_now": "CVSS 10.0, 최근 공개",
           "is_kev": false,
@@ -4675,7 +4709,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -4709,7 +4743,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -4743,7 +4777,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 8.6, 최근 공개",
           "is_kev": false,
@@ -4777,7 +4811,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -4811,7 +4845,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -4845,7 +4879,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -4869,40 +4903,6 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-140329",
-          "title": "Allocation of resources without limits vulnerability in elixir-mint mint allows…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-13T04:19:45.357+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2026-147264",
           "title": "MISP contains a denial of service vulnerability caused by a memory safety bug…",
           "score": 8,
@@ -4913,7 +4913,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.7
+            "decay": -0.9
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -4948,7 +4948,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.2,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 8.2, 최근 공개",
           "is_kev": false,
@@ -4982,7 +4982,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -0.9
+            "decay": -1.1
           },
           "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
@@ -5016,7 +5016,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -0.1
+            "decay": -0.2
           },
           "why_now": "CVSS 7.5, 최근 공개",
           "is_kev": false,
@@ -5040,13 +5040,13 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-62366",
-          "title": "OpenDJ is an LDAPv3 compliant directory service",
+          "id": "CVE-2026-150671",
+          "title": "Nezha Dashboard before 2.6.0 contains a memory exhaustion vulnerability in…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.3,
+            "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
@@ -5057,10 +5057,10 @@
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-12T07:18:23.093+09:00",
+          "published_at": "2026-12-13T02:19:27.773+09:00",
           "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.67,
+          "epss": 0.0064,
+          "epss_percentile": 0.52,
           "cvss": 7.5,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -5078,14 +5078,14 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 279,
-      "count_30d": 904,
+      "count_7d": 280,
+      "count_30d": 905,
       "kev_count": 165,
       "top": [
         {
           "id": "CVE-2026-133968",
           "title": "monailabel (aka MONAI Label) through 0.8.5 allows directory traversal, with…",
-          "score": 54,
+          "score": 53,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -5093,7 +5093,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -29.6
+            "decay": -30.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5121,7 +5121,7 @@
         {
           "id": "CVE-2023-25914",
           "title": "접근 제한이 부적절해 인증된 공격자가 XML 인터페이스를 통해 서버의 시스템 파일을 읽을 수 있으며, 이 정보로 시스템을 완전히 침해할 수…",
-          "score": 44,
+          "score": 43,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -5129,7 +5129,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -21.2
+            "decay": -22.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5155,7 +5155,7 @@
         {
           "id": "CVE-2026-90817",
           "title": "인증되지 않은 공격자가 공개 설문 경로와 가져오기 처리 과정의 취약점을 악용해 REDCap 서버에서 임의 코드를 원격 실행할 수 있습니다",
-          "score": 40,
+          "score": 39,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -5163,7 +5163,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -29.8
+            "decay": -30.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5195,7 +5195,7 @@
         {
           "id": "CVE-2026-133275",
           "title": "Mitel MiCollab의 AWV 구성 요소에서 파일 형식 검증이 미흡해 인증되지 않은 공격자가 임의 파일을 업로드할 수 있습니다",
-          "score": 38,
+          "score": 37,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -5203,7 +5203,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 5.3,
-            "decay": -18.1
+            "decay": -18.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5237,7 +5237,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.3,
-            "decay": -53.7
+            "decay": -54.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5263,7 +5263,7 @@
         {
           "id": "CVE-2026-96656",
           "title": "Plex Media Server before 1.43.3.10861 allows an admin user to write arbitrary…",
-          "score": 20,
+          "score": 19,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -5271,7 +5271,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.2,
-            "decay": -46.8
+            "decay": -47.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5307,7 +5307,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -67.2
+            "decay": -67.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5343,7 +5343,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -7.6
+            "decay": -8.0
           },
           "why_now": "30일 내 악용 확률 상위 1%",
           "is_kev": false,
@@ -5377,7 +5377,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -45.7
+            "decay": -46.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5414,7 +5414,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -41.7
+            "decay": -42.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5451,7 +5451,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -60.0
+            "decay": -60.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5481,7 +5481,7 @@
         {
           "id": "CVE-2026-93616",
           "title": "A directory traversal and file upload vulnerability allows an unauthenticated…",
-          "score": 14,
+          "score": 13,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -5489,7 +5489,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -73.7
+            "decay": -74.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5525,7 +5525,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -77.8
+            "decay": -78.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5565,7 +5565,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": 0.0
+            "decay": -0.3
           },
           "why_now": "CVSS 9.9, 최근 공개",
           "is_kev": false,
@@ -5589,6 +5589,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2025-8387",
+          "title": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-12T19:19:00.047+09:00",
+          "poc_count": 0,
+          "epss": 0.0095,
+          "epss_percentile": 0.63,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-150340",
           "title": "Incus before 7.7.0 contains a path traversal and symlink-following…",
           "score": 10,
@@ -5599,7 +5633,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": 0.0
+            "decay": -0.3
           },
           "why_now": "CVSS 9.9, 최근 공개",
           "is_kev": false,
@@ -5633,7 +5667,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": 0.0
+            "decay": -0.2
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -5659,40 +5693,6 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2025-8387",
-          "title": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T19:19:00.047+09:00",
-          "poc_count": 0,
-          "epss": 0.0087,
-          "epss_percentile": 0.60,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2026-142383",
           "title": "An improper limitation of a pathname to a restricted directory ('path…",
           "score": 10,
@@ -5703,7 +5703,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.5
+            "decay": -0.7
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -5737,7 +5737,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.4
+            "decay": -0.6
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -5771,7 +5771,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -5799,14 +5799,14 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 212,
-      "count_30d": 686,
+      "count_7d": 213,
+      "count_30d": 687,
       "kev_count": 35,
       "top": [
         {
           "id": "CVE-2026-144435",
           "title": "특정 설정이 기본값이 아닌 True일 때, 높은 수준의 관리자 권한을 가진 인증된 공격자가 로컬 네트워크의 HTTP 서비스에 요청을 보낼 수…",
-          "score": 54,
+          "score": 53,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -5814,7 +5814,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -3.0
+            "decay": -4.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5842,7 +5842,7 @@
         {
           "id": "CVE-2026-23871",
           "title": "외부 광고 응답 URL 검증이 불완전해, 공격자가 조작한 메시지를 표시할 때 피해자 기기의 IP 정보가 노출될 수 있습니다",
-          "score": 50,
+          "score": 49,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -5850,7 +5850,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 3.5,
-            "decay": -3.6
+            "decay": -4.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5876,7 +5876,7 @@
         {
           "id": "CVE-2026-134624",
           "title": "인증된 API 사용자가 내부 임의 호스트와 포트로 연결을 유도해 접근 가능 여부를 확인하고 내부 서비스에 조작된 데이터를 보낼 수 있는…",
-          "score": 38,
+          "score": 37,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -5884,7 +5884,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -21.1
+            "decay": -21.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5912,7 +5912,7 @@
         {
           "id": "CVE-2026-96652",
           "title": "Plex Media Server before 1.43.3.10861 allows SSRF via '/player/timeline'",
-          "score": 18,
+          "score": 17,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -5920,7 +5920,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 4.3,
-            "decay": -42.7
+            "decay": -43.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5956,7 +5956,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 4.3,
-            "decay": -41.7
+            "decay": -42.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -5984,7 +5984,7 @@
         {
           "id": "CVE-2026-129245",
           "title": "GeoServer is an open source server that allows users to share and edit…",
-          "score": 15,
+          "score": 14,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -5992,7 +5992,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.2,
-            "decay": -1.1
+            "decay": -1.4
           },
           "why_now": "30일 내 악용 확률 상위 2%",
           "is_kev": false,
@@ -6030,7 +6030,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -6065,7 +6065,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.4,
-            "decay": 0.0
+            "decay": -0.2
           },
           "why_now": "CVSS 9.4, 최근 공개",
           "is_kev": false,
@@ -6101,7 +6101,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": -0.7
+            "decay": -0.9
           },
           "why_now": "CVSS 9.9, 최근 공개",
           "is_kev": false,
@@ -6135,7 +6135,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.8
+            "decay": -1.0
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -6169,7 +6169,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.3,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 9.3, 최근 공개",
           "is_kev": false,
@@ -6203,7 +6203,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -1.0
+            "decay": -1.2
           },
           "why_now": "CVSS 10.0, 최근 공개",
           "is_kev": false,
@@ -6237,7 +6237,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.1,
-            "decay": 0.0
+            "decay": -0.2
           },
           "why_now": "CVSS 9.1, 최근 공개",
           "is_kev": false,
@@ -6271,7 +6271,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.7
+            "decay": -0.9
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -6305,7 +6305,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": -0.8
+            "decay": -1.0
           },
           "why_now": "CVSS 9.9, 최근 공개",
           "is_kev": false,
@@ -6329,115 +6329,13 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-72002",
-          "title": "Homarr from 1.65.0 prior to 2.5.0 contains a cross-site request forgery…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T04:18:20.6+09:00",
-          "poc_count": 0,
-          "epss": 0.0032,
-          "epss_percentile": 0.26,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-148128",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Josh Kohlbach SaveTo…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T03:24:11.437+09:00",
-          "poc_count": 0,
-          "epss": 0.0036,
-          "epss_percentile": 0.31,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-148129",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T03:24:11.6+09:00",
-          "poc_count": 0,
-          "epss": 0.0034,
-          "epss_percentile": 0.28,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2026-148819",
           "title": "Cross-Site Request Forgery (CSRF) vulnerability in DePay AG Web3 Cryptocurrency…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.0,
+            "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
@@ -6450,8 +6348,8 @@
           "kev_added_at": null,
           "published_at": "2026-12-13T19:19:02.293+09:00",
           "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
+          "epss": 0.0020,
+          "epss_percentile": 0.10,
           "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -6471,7 +6369,7 @@
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.0,
+            "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
@@ -6484,8 +6382,110 @@
           "kev_added_at": null,
           "published_at": "2026-12-13T19:19:02.123+09:00",
           "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
+          "epss": 0.0020,
+          "epss_percentile": 0.10,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-148761",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in teastudio.pl WP Posts…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-13T19:19:00.52+09:00",
+          "poc_count": 0,
+          "epss": 0.0020,
+          "epss_percentile": 0.10,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-148749",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in WPDeveloper NotificationX…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-13T19:19:00.16+09:00",
+          "poc_count": 0,
+          "epss": 0.0020,
+          "epss_percentile": 0.10,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-148730",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in John-Michael L'Allier Create…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-13T02:19:19.03+09:00",
+          "poc_count": 0,
+          "epss": 0.0023,
+          "epss_percentile": 0.14,
           "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -6510,7 +6510,7 @@
         {
           "id": "CVE-2026-105519",
           "title": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해…",
-          "score": 73,
+          "score": 71,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6518,7 +6518,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -2.0
+            "decay": -3.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6554,15 +6554,15 @@
         {
           "id": "CVE-2026-140097",
           "title": "네트워크에 노출된 개발 서버가 요청에서 유래한 모듈 식별자를 제대로 이스케이프하지 않아, 원격 비인증 공격자가 로컬 파일을 유출하거나 개발…",
-          "score": 59,
+          "score": 58,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
-            "epss": 1.4,
+            "epss": 1.3,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.1,
-            "decay": -1.4
+            "decay": -2.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6571,8 +6571,8 @@
           "kev_added_at": "2026-12-11",
           "published_at": "2026-12-01T08:17:24.23+09:00",
           "poc_count": 0,
-          "epss": 0.046,
-          "epss_percentile": 0.92,
+          "epss": 0.043,
+          "epss_percentile": 0.91,
           "cvss": 9.1,
           "cvss_version": "4.0",
           "severity": "CRITICAL",
@@ -6588,7 +6588,7 @@
         {
           "id": "CVE-2026-61500",
           "title": "비암호학적 난수 생성기 출력 노출로 세션 서명 키를 복구할 수 있어, 원격 공격자가 관리자 세션을 위조하고 서버 코드 설정 기능을 통해 원격…",
-          "score": 58,
+          "score": 57,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6596,7 +6596,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -18.5
+            "decay": -19.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6624,7 +6624,7 @@
         {
           "id": "CVE-2026-136716",
           "title": "예외 상황을 부적절하게 확인하는 취약점으로 공격자가 강제 브라우징을 할 수 있습니다",
-          "score": 54,
+          "score": 53,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6632,7 +6632,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -22.4
+            "decay": -23.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6662,7 +6662,7 @@
         {
           "id": "CVE-2026-80326",
           "title": "관리 객체 복사 과정에서 필드 수준 접근 제어가 제대로 보존되지 않아 권한이 낮은 사용자가 이를 우회하고 권한을 높이거나 애플리케이션을…",
-          "score": 50,
+          "score": 48,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6670,7 +6670,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -10.1
+            "decay": -11.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6696,7 +6696,7 @@
         {
           "id": "CVE-2023-25915",
           "title": "입력값 검증 미흡으로 인증된 원격 공격자가 대상 시스템에서 임의의 명령을 실행할 수 있습니다",
-          "score": 45,
+          "score": 44,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6704,7 +6704,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -21.9
+            "decay": -22.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6730,7 +6730,7 @@
         {
           "id": "CVE-2024-10441",
           "title": "시스템 플러그인 데몬의 출력 인코딩·이스케이프 처리 취약점으로 원격 공격자가 임의 코드를 실행할 수 있습니다",
-          "score": 41,
+          "score": 40,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 10.0,
@@ -6738,7 +6738,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -30.1
+            "decay": -31.0
           },
           "why_now": "랜섬웨어 캠페인에 사용 중",
           "is_kev": true,
@@ -6764,7 +6764,7 @@
         {
           "id": "CVE-2026-123158",
           "title": "musl libc를 PAM 없이 사용하는 Linux의 OpenSSH에서 비밀번호 인증 우회 취약점으로, 일부 계정 구성에서 256자 이상…",
-          "score": 40,
+          "score": 39,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6772,7 +6772,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -45.3
+            "decay": -46.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6800,7 +6800,7 @@
         {
           "id": "CVE-2026-132224",
           "title": "계정 가입 흐름 처리 오류로 특정 자산의 Project JavaScript 필드에 공격자가 제어하는 코드가 삽입될 수 있습니다",
-          "score": 39,
+          "score": 38,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6808,7 +6808,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.7,
-            "decay": -20.1
+            "decay": -21.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6836,7 +6836,7 @@
         {
           "id": "CVE-2026-133324",
           "title": "인증 처리 오류로 인증되지 않은 공격자가 인증을 우회해 애플리케이션 내에서 무단 작업을 수행할 수 있습니다",
-          "score": 38,
+          "score": 37,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6844,7 +6844,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 5.3,
-            "decay": -18.1
+            "decay": -18.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6870,7 +6870,7 @@
         {
           "id": "CVE-2026-124194",
           "title": "Microsoft Office Outlook UI가 안전하지 않은 작업을 경고하지 않아, 인증되지 않은 공격자가 네트워크를 통해 스푸핑 공격을…",
-          "score": 31,
+          "score": 30,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6878,7 +6878,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -32.9
+            "decay": -33.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6904,7 +6904,7 @@
         {
           "id": "CVE-2026-114713",
           "title": "IRCv3 ‘label’ 메시지 태그가 응답에 반영될 때 이스케이프되지 않아, 서버가 두 대 이상 연결된 네트워크의 사용자가 서버 권한으로…",
-          "score": 31,
+          "score": 30,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6912,7 +6912,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.7,
-            "decay": -29.7
+            "decay": -30.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6940,7 +6940,7 @@
         {
           "id": "CVE-2026-119977",
           "title": "전체 패키지 코어 업그레이드 중 예측 가능한 웹 접근 가능 스테이징 경로로 인해 인증되지 않은 공격자가 업그레이드 시간에 서버에서 코드를…",
-          "score": 30,
+          "score": 29,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -6948,7 +6948,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -43.2
+            "decay": -43.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7000,7 +7000,7 @@
         {
           "id": "CVE-2026-19868",
           "title": "SonicOS SSLVPN 서비스의 인증 강제 취약점으로, 대체 인증 방식의 유효한 자격 증명을 가진 사용자가 SAML 인증 제어와 SAML…",
-          "score": 27,
+          "score": 26,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -7008,7 +7008,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -33.3
+            "decay": -34.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7045,7 +7045,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 4.3,
-            "decay": -28.6
+            "decay": -29.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7081,7 +7081,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 4.3,
-            "decay": -33.3
+            "decay": -33.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7117,7 +7117,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -39.1
+            "decay": -39.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7155,7 +7155,7 @@
         {
           "id": "CVE-2026-21589",
           "title": "인증되지 않은 원격 공격자가 파일명과 경로를 미리 알아야 웹 애플리케이션 루트의 특정 파일에 접근할 수 있는 임의 파일 접근 취약점이며…",
-          "score": 22,
+          "score": 21,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -7163,7 +7163,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -61.9
+            "decay": -62.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7201,7 +7201,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.0,
-            "decay": -36.1
+            "decay": -36.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7229,7 +7229,7 @@
         {
           "id": "CVE-2026-41709",
           "title": "VMware ESX의 로깅 미흡 취약점으로, 악의적인 관리자가 일부 작업을 로그에 남기지 않고 수행할 수 있습니다",
-          "score": 19,
+          "score": 18,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -7237,7 +7237,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 2.7,
-            "decay": -34.2
+            "decay": -34.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7276,7 +7276,7 @@
         {
           "id": "CVE-2026-105519",
           "title": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해…",
-          "score": 73,
+          "score": 71,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -7284,7 +7284,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -2.0
+            "decay": -3.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7320,7 +7320,7 @@
         {
           "id": "CVE-2026-52910",
           "title": "리눅스 커널에서 재사용 포트의 cBPF 프로그램을 RCU 유예 기간 전에 해제해, 동시 패킷 처리 중 메모리 오류가 발생할 수 있습니다",
-          "score": 54,
+          "score": 53,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -7328,7 +7328,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.8,
-            "decay": -3.9
+            "decay": -5.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7362,7 +7362,7 @@
         {
           "id": "CVE-2026-46300",
           "title": "skb 병합 과정에서 공유 프래그먼트 표시가 사라져 ESP가 페이지 캐시 데이터를 제자리에서 복호화할 수 있는 커널 취약점입니다",
-          "score": 23,
+          "score": 22,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -7370,7 +7370,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.8,
-            "decay": -41.3
+            "decay": -41.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7411,7 +7411,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -69.7
+            "decay": -70.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7445,7 +7445,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -46.8
+            "decay": -47.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7491,7 +7491,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -1.1
+            "decay": -1.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -7513,38 +7513,6 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-143754",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-07T11:18:48.61+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.71,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2026-98432",
           "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: free…",
           "score": 9,
@@ -7555,7 +7523,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -25.2
+            "decay": -25.4
           },
           "why_now": "30일 내 악용 확률 상위 1%",
           "is_kev": false,
@@ -7587,6 +7555,38 @@
           "patch_url": "https://git.kernel.org/stable/c/11a03ce3c4a62d84c10ccdfe47f8075006498568"
         },
         {
+          "id": "CVE-2026-143754",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.3
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-07T11:18:48.61+09:00",
+          "poc_count": 0,
+          "epss": 0.013,
+          "epss_percentile": 0.71,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "os",
+          "attack_types": [],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-143551",
           "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/srpt…",
           "score": 9,
@@ -7597,7 +7597,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.4,
-            "decay": -1.0
+            "decay": -1.2
           },
           "why_now": "CVSS 9.4, 최근 공개",
           "is_kev": false,
@@ -7621,7 +7621,7 @@
         {
           "id": "CVE-2025-39682",
           "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: fix…",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -7629,7 +7629,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -52.2
+            "decay": -52.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7660,7 +7660,7 @@
         {
           "id": "CVE-2026-108183",
           "title": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to…",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -7668,7 +7668,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -1.7
+            "decay": -1.9
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -7702,7 +7702,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -7746,7 +7746,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -1.8
+            "decay": -2.0
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -7778,7 +7778,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -1.8
+            "decay": -2.0
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -7810,7 +7810,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -50.7
+            "decay": -50.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -7854,7 +7854,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -1.0
+            "decay": -1.2
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -7886,7 +7886,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -1.0
+            "decay": -1.1
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -7918,7 +7918,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -1.0
+            "decay": -1.1
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -7950,7 +7950,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -1.0
+            "decay": -1.1
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -7982,7 +7982,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.4
+            "decay": -2.6
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -8015,7 +8015,7 @@
         {
           "id": "CVE-2026-125350",
           "title": "XML의 사용 후 해제 취약점으로 원격 공격자가 조작된 HTML 페이지를 통해 샌드박스 내부에서 임의 코드를 실행할 수 있습니다",
-          "score": 30,
+          "score": 29,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -8023,7 +8023,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -31.3
+            "decay": -32.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -8059,7 +8059,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 5.5,
-            "decay": -32.6
+            "decay": -33.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -8095,7 +8095,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8119,42 +8119,6 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-147982",
-          "title": "Use after free in Browser in Google Chrome prior to 159.0.8154.58 allowed a…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:23:11.413+09:00",
-          "poc_count": 0,
-          "epss": 0.0087,
-          "epss_percentile": 0.60,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "159.0.8154.58"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
-        },
-        {
           "id": "CVE-2026-141736",
           "title": "Buffer overflow in ANGLE in Google Chrome prior to 158.0.8127.107 allowed a…",
           "score": 9,
@@ -8165,7 +8129,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8175,78 +8139,6 @@
           "published_at": "2026-12-09T16:21:27.643+09:00",
           "poc_count": 0,
           "epss": 0.0088,
-          "epss_percentile": 0.60,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "158.0.8127.107"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
-        },
-        {
-          "id": "CVE-2026-141722",
-          "title": "Use after free in Preload in Google Chrome prior to 158.0.8127.107 allowed a…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:21:24.173+09:00",
-          "poc_count": 0,
-          "epss": 0.0087,
-          "epss_percentile": 0.60,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "158.0.8127.107"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
-        },
-        {
-          "id": "CVE-2026-141719",
-          "title": "Use after free in Browser in Google Chrome prior to 158.0.8127.107 allowed a…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:21:23.34+09:00",
-          "poc_count": 0,
-          "epss": 0.0087,
           "epss_percentile": 0.60,
           "cvss": 9.6,
           "cvss_version": "3.1",
@@ -8273,7 +8165,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8309,7 +8201,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8335,27 +8227,27 @@
           "patch_url": "https://issues.chromium.org/issues/573980017"
         },
         {
-          "id": "CVE-2026-148079",
-          "title": "Use after free in Notifications in Google Chrome prior to 159.0.8154.58 allowed…",
+          "id": "CVE-2026-147982",
+          "title": "Use after free in Browser in Google Chrome prior to 159.0.8154.58 allowed a…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.2,
+            "epss": 0.3,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-09T16:23:31.833+09:00",
+          "published_at": "2026-12-09T16:23:11.413+09:00",
           "poc_count": 0,
-          "epss": 0.0080,
-          "epss_percentile": 0.58,
+          "epss": 0.0087,
+          "epss_percentile": 0.60,
           "cvss": 9.6,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
@@ -8371,6 +8263,78 @@
           "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
         },
         {
+          "id": "CVE-2026-141722",
+          "title": "Use after free in Preload in Google Chrome prior to 158.0.8127.107 allowed a…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": -0.8
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:21:24.173+09:00",
+          "poc_count": 0,
+          "epss": 0.0087,
+          "epss_percentile": 0.60,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "158.0.8127.107"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+        },
+        {
+          "id": "CVE-2026-141719",
+          "title": "Use after free in Browser in Google Chrome prior to 158.0.8127.107 allowed a…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": -0.8
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:21:23.34+09:00",
+          "poc_count": 0,
+          "epss": 0.0087,
+          "epss_percentile": 0.60,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "158.0.8127.107"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+        },
+        {
           "id": "CVE-2026-148064",
           "title": "Privilege elevation in Mobile in Google Chrome on on iOS prior to 159.0.8154.58…",
           "score": 9,
@@ -8381,7 +8345,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8407,42 +8371,6 @@
           "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
         },
         {
-          "id": "CVE-2026-147890",
-          "title": "Use after free in USB in Google Chrome prior to 159.0.8154.58 allowed a remote…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:22:55.423+09:00",
-          "poc_count": 0,
-          "epss": 0.0080,
-          "epss_percentile": 0.58,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "159.0.8154.58"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
-        },
-        {
           "id": "CVE-2026-141869",
           "title": "Use after free in Ozone in Google Chrome prior to 158.0.8127.107 allowed a…",
           "score": 9,
@@ -8453,7 +8381,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8489,7 +8417,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8525,7 +8453,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8561,7 +8489,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8587,6 +8515,42 @@
           "patch_url": "https://issues.chromium.org/issues/577371959"
         },
         {
+          "id": "CVE-2026-148079",
+          "title": "Use after free in Notifications in Google Chrome prior to 159.0.8154.58 allowed…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": -0.8
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:23:31.833+09:00",
+          "poc_count": 0,
+          "epss": 0.0080,
+          "epss_percentile": 0.58,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "159.0.8154.58"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+        },
+        {
           "id": "CVE-2026-147950",
           "title": "Use after free in Extensions in Google Chrome prior to 159.0.8154.58 allowed a…",
           "score": 9,
@@ -8597,7 +8561,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8621,6 +8585,42 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-147890",
+          "title": "Use after free in USB in Google Chrome prior to 159.0.8154.58 allowed a remote…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": -0.8
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:22:55.423+09:00",
+          "poc_count": 0,
+          "epss": 0.0080,
+          "epss_percentile": 0.58,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Chrome",
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "159.0.8154.58"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+        },
+        {
           "id": "CVE-2026-141729",
           "title": "Buffer overflow in ANGLE in Google Chrome on on Android prior to 158.0.8127.107…",
           "score": 9,
@@ -8631,7 +8631,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8667,7 +8667,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8703,7 +8703,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.6,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.6, 최근 공개",
           "is_kev": false,
@@ -8740,7 +8740,7 @@
         {
           "id": "CVE-2026-145717",
           "title": "BIG-IP APM에서 VDI 프로필을 구성한 경우, 인증되지 않은 원격 공격자가 TMM에서 임의 코드를 실행할 수 있는 원격 코드 실행…",
-          "score": 60,
+          "score": 59,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -8748,7 +8748,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -3.3
+            "decay": -4.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -8775,7 +8775,7 @@
         {
           "id": "CVE-2026-131530",
           "title": "인증되지 않은 원격 공격자가 조작한 SMTP 헤더가 포함된 이메일을 보내 코드 삽입 및 운영체제에서 루트 권한으로 명령 실행을 할 수 있는…",
-          "score": 57,
+          "score": 55,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -8783,7 +8783,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -2.9
+            "decay": -4.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -8810,7 +8810,7 @@
         {
           "id": "CVE-2026-0342",
           "title": "SAML 인증의 부적절한 검증 취약점으로 인증되지 않은 공격자가 서비스 거부를 일으키거나 방화벽에서 내부 서비스로 무단 요청을 보낼 수…",
-          "score": 55,
+          "score": 54,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -8818,7 +8818,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -2.6
+            "decay": -3.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -8854,7 +8854,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 4.3,
-            "decay": -33.3
+            "decay": -33.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -8890,7 +8890,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -39.1
+            "decay": -39.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -8928,7 +8928,7 @@
         {
           "id": "CVE-2026-104935",
           "title": "인증 우회 취약점으로 원격 비인증 공격자가 임의 명령을 실행할 수 있습니다",
-          "score": 22,
+          "score": 21,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -8936,7 +8936,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.6,
-            "decay": -64.6
+            "decay": -65.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -8973,7 +8973,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.0,
-            "decay": -36.1
+            "decay": -36.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9001,7 +9001,7 @@
         {
           "id": "CVE-2026-114625",
           "title": "인증된 사용자가 운영자 권한을 얻어 내부 전용 기능에 접근하고 VCO 호스트와 관리 데이터의 기밀성·무결성·가용성을 침해할 수 있습니다",
-          "score": 20,
+          "score": 19,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -9009,7 +9009,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": -42.9
+            "decay": -43.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9039,7 +9039,7 @@
         {
           "id": "CVE-2015-5477",
           "title": "TKEY 질의 처리 중 REQUIRE 어설션 실패로 BIND 데몬이 종료되어 원격 서비스 거부가 발생할 수 있습니다",
-          "score": 20,
+          "score": 19,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -9047,7 +9047,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -67.9
+            "decay": -68.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9084,7 +9084,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -45.7
+            "decay": -46.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9121,7 +9121,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -41.7
+            "decay": -42.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9158,7 +9158,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.2,
-            "decay": -42.8
+            "decay": -43.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9196,7 +9196,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -69.5
+            "decay": -69.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9226,7 +9226,7 @@
         {
           "id": "CVE-2026-76504",
           "title": "A vulnerability in the API session-based authentication management of Cisco…",
-          "score": 15,
+          "score": 14,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -9234,7 +9234,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -63.4
+            "decay": -63.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9274,7 +9274,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -60.0
+            "decay": -60.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9312,7 +9312,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -66.8
+            "decay": -67.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9342,7 +9342,7 @@
         {
           "id": "CVE-2026-93616",
           "title": "A directory traversal and file upload vulnerability allows an unauthenticated…",
-          "score": 14,
+          "score": 13,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -9350,7 +9350,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -73.7
+            "decay": -74.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9386,7 +9386,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -48.5
+            "decay": -48.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9424,7 +9424,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -71.5
+            "decay": -71.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9458,7 +9458,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -61.6
+            "decay": -61.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9496,7 +9496,7 @@
         {
           "id": "CVE-2026-136716",
           "title": "예외 상황을 부적절하게 확인하는 취약점으로 공격자가 강제 브라우징을 할 수 있습니다",
-          "score": 54,
+          "score": 53,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -9504,7 +9504,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -22.4
+            "decay": -23.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9534,7 +9534,7 @@
         {
           "id": "CVE-2026-132165",
           "title": "Drupal core의 중요 기능에 인증이 누락되고 접근 제어 보안 수준이 잘못 설정되어, 공격자가 해당 기능을 악용할 수 있습니다",
-          "score": 45,
+          "score": 44,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -9542,7 +9542,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -20.0
+            "decay": -21.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9572,7 +9572,7 @@
         {
           "id": "CVE-2026-119977",
           "title": "전체 패키지 코어 업그레이드 중 예측 가능한 웹 접근 가능 스테이징 경로로 인해 인증되지 않은 공격자가 업그레이드 시간에 서버에서 코드를…",
-          "score": 30,
+          "score": 29,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -9580,7 +9580,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -43.2
+            "decay": -43.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9640,7 +9640,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.3,
-            "decay": -53.7
+            "decay": -54.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9674,7 +9674,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -7.6
+            "decay": -8.0
           },
           "why_now": "30일 내 악용 확률 상위 1%",
           "is_kev": false,
@@ -9708,7 +9708,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -71.9
+            "decay": -72.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9768,7 +9768,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.1,
-            "decay": -72.3
+            "decay": -72.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9796,7 +9796,7 @@
         {
           "id": "CVE-2023-22894",
           "title": "Strapi through 4.5.5 allows attackers (with access to the admin panel) to…",
-          "score": 13,
+          "score": 12,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -9804,7 +9804,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 4.9,
-            "decay": -43.4
+            "decay": -43.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9836,11 +9836,11 @@
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.4,
+            "epss": 0.6,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.1
+            "decay": -0.4
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -9849,8 +9849,8 @@
           "kev_added_at": null,
           "published_at": "2026-12-11T18:17:43.283+09:00",
           "poc_count": 0,
-          "epss": 0.014,
-          "epss_percentile": 0.74,
+          "epss": 0.019,
+          "epss_percentile": 0.80,
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
@@ -9874,7 +9874,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": 0.0
+            "decay": -0.1
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -9883,8 +9883,8 @@
           "kev_added_at": null,
           "published_at": "2026-12-12T19:19:00.047+09:00",
           "poc_count": 0,
-          "epss": 0.0087,
-          "epss_percentile": 0.60,
+          "epss": 0.0095,
+          "epss_percentile": 0.63,
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
@@ -9908,7 +9908,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -79.9
+            "decay": -80.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -9945,7 +9945,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.1
+            "decay": -0.4
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -9979,7 +9979,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.1
+            "decay": -0.4
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -10003,6 +10003,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-141082",
+          "title": "Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -0.3
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-11T22:17:49.793+09:00",
+          "poc_count": 0,
+          "epss": 0.0086,
+          "epss_percentile": 0.60,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "rce"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-144041",
           "title": "Deserialization of Untrusted Data vulnerability in QuantumCloud Conversational…",
           "score": 10,
@@ -10013,7 +10047,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.1
+            "decay": -0.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -10047,7 +10081,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.1
+            "decay": -0.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -10071,40 +10105,6 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-141082",
-          "title": "Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T22:17:49.793+09:00",
-          "poc_count": 0,
-          "epss": 0.0086,
-          "epss_percentile": 0.60,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2026-116625",
           "title": "The LocateAndFilter plugin for WordPress is vulnerable to Remote Code Execution…",
           "score": 10,
@@ -10115,7 +10115,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.4
+            "decay": -0.6
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -10149,7 +10149,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.1
+            "decay": -0.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -10183,7 +10183,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.4
+            "decay": -0.6
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -10217,7 +10217,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.6
+            "decay": -0.8
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -10252,7 +10252,7 @@
         {
           "id": "CVE-2026-145693",
           "title": "웹 페이지 생성 과정의 입력값 처리 오류로 발생한 교차 사이트 스크립팅 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 스푸핑을 수행할 수…",
-          "score": 60,
+          "score": 59,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -10260,7 +10260,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.3,
-            "decay": -6.1
+            "decay": -7.5
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10286,7 +10286,7 @@
         {
           "id": "CVE-2026-87887",
           "title": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다",
-          "score": 49,
+          "score": 47,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -10294,7 +10294,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -10.4
+            "decay": -11.5
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10323,7 +10323,7 @@
         {
           "id": "CVE-2026-123158",
           "title": "musl libc를 PAM 없이 사용하는 Linux의 OpenSSH에서 비밀번호 인증 우회 취약점으로, 일부 계정 구성에서 256자 이상…",
-          "score": 40,
+          "score": 39,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -10331,7 +10331,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -45.3
+            "decay": -46.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10359,7 +10359,7 @@
         {
           "id": "CVE-2025-42884",
           "title": "인증되지 않은 공격자가 JNDI 조회에 사용할 환경 속성이나 URL을 주입해 의도하지 않은 JNDI 제공자에 접근하고 서버 정보를 노출하거나…",
-          "score": 34,
+          "score": 33,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -10367,7 +10367,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -22.6
+            "decay": -23.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10401,7 +10401,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -56.8
+            "decay": -57.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10438,7 +10438,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -64.2
+            "decay": -64.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10476,7 +10476,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.3,
-            "decay": -61.5
+            "decay": -62.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10505,7 +10505,7 @@
         {
           "id": "CVE-2026-102764",
           "title": "메시지 발신 출처 검증이 미흡해 공격자가 조건에 따라 어플라이언스에서 파일 작업을 수행할 수 있습니다",
-          "score": 21,
+          "score": 20,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -10513,7 +10513,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -57.1
+            "decay": -57.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10539,7 +10539,7 @@
         {
           "id": "CVE-2026-96656",
           "title": "Plex Media Server before 1.43.3.10861 allows an admin user to write arbitrary…",
-          "score": 20,
+          "score": 19,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -10547,7 +10547,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.2,
-            "decay": -46.8
+            "decay": -47.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10583,7 +10583,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -67.2
+            "decay": -67.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10619,7 +10619,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -43.8
+            "decay": -44.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10647,7 +10647,7 @@
         {
           "id": "CVE-2026-96652",
           "title": "Plex Media Server before 1.43.3.10861 allows SSRF via '/player/timeline'",
-          "score": 18,
+          "score": 17,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -10655,7 +10655,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 4.3,
-            "decay": -42.7
+            "decay": -43.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10691,7 +10691,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 4.3,
-            "decay": -41.7
+            "decay": -42.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10719,7 +10719,7 @@
         {
           "id": "CVE-2026-102489",
           "title": "Zammad versions 6.3.0 to 6.5.4 are vulnerable a session hijack vulnerability…",
-          "score": 15,
+          "score": 14,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -10727,7 +10727,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -60.3
+            "decay": -60.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10753,7 +10753,7 @@
         {
           "id": "CVE-2026-5430",
           "title": "The JWT authentication mechanism accepts tokens signed with algorithms other…",
-          "score": 14,
+          "score": 13,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -10761,7 +10761,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -70.5
+            "decay": -70.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10798,7 +10798,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.8,
-            "decay": -49.6
+            "decay": -49.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10834,7 +10834,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -51.2
+            "decay": -51.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10871,7 +10871,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.8,
-            "decay": -49.8
+            "decay": -50.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10909,7 +10909,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -77.5
+            "decay": -77.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -10947,7 +10947,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -7.8
+            "decay": -8.0
           },
           "why_now": "30일 내 악용 확률 상위 2%",
           "is_kev": false,
@@ -10984,7 +10984,7 @@
         {
           "id": "CVE-2026-142748",
           "title": ".NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다",
-          "score": 93,
+          "score": 91,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 10.0,
@@ -10992,7 +10992,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -6.7
+            "decay": -8.8
           },
           "why_now": "랜섬웨어 캠페인에 사용 중",
           "is_kev": true,
@@ -11019,7 +11019,7 @@
         {
           "id": "CVE-2026-136858",
           "title": "에이전트 등록 과정의 인증 우회 취약점으로 공격자가 권한이 있는 빌드 에이전트를 탈취할 수 있습니다",
-          "score": 60,
+          "score": 58,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -11027,7 +11027,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.1,
-            "decay": -2.8
+            "decay": -4.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11056,7 +11056,7 @@
         {
           "id": "CVE-2026-40217",
           "title": "원문에 따르면 LiteLLM의 특정 URI에서 바이트코드 재작성으로 원격 공격자가 임의 코드를 실행할 수 있습니다",
-          "score": 48,
+          "score": 47,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -11064,7 +11064,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -35.8
+            "decay": -36.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11101,7 +11101,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -59.5
+            "decay": -60.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11132,7 +11132,7 @@
         {
           "id": "CVE-2026-109619",
           "title": "요청 메모리가 해제된 뒤에도 초기화되지 않은 전역 상태를 이용해 공격자가 원격 코드 실행을 유발할 수 있습니다",
-          "score": 30,
+          "score": 29,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -11140,7 +11140,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -58.4
+            "decay": -59.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11171,7 +11171,7 @@
         {
           "id": "CVE-2026-97229",
           "title": "정규식 검증 미흡으로 인증되지 않은 공격자가 조작된 CI/CD 정규식을 이용해 GitLab 서버에서 임의 코드를 실행할 수 있습니다",
-          "score": 30,
+          "score": 29,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -11179,7 +11179,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -52.3
+            "decay": -53.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11209,7 +11209,7 @@
         {
           "id": "CVE-2026-21589",
           "title": "인증되지 않은 원격 공격자가 파일명과 경로를 미리 알아야 웹 애플리케이션 루트의 특정 파일에 접근할 수 있는 임의 파일 접근 취약점이며…",
-          "score": 22,
+          "score": 21,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -11217,7 +11217,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -61.9
+            "decay": -62.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11255,7 +11255,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -67.8
+            "decay": -68.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11265,7 +11265,7 @@
           "published_at": "2016-04-26T23:59:02.207+09:00",
           "poc_count": 0,
           "epss": 0.97,
-          "epss_percentile": 0.999,
+          "epss_percentile": 1.000,
           "cvss": 8.1,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -11286,7 +11286,7 @@
         {
           "id": "CVE-2026-114938",
           "title": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM…",
-          "score": 16,
+          "score": 15,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
@@ -11294,7 +11294,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -11.6
+            "decay": -11.9
           },
           "why_now": "30일 내 악용 확률 상위 1%",
           "is_kev": false,
@@ -11328,7 +11328,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -77.8
+            "decay": -78.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11360,7 +11360,7 @@
         {
           "id": "CVE-2026-42018",
           "title": "JFrog Artifactory could return an internal anonymous-user token to an…",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -11368,7 +11368,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -62.9
+            "decay": -63.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11408,7 +11408,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -77.7
+            "decay": -77.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11449,7 +11449,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.4
+            "decay": -2.5
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -11485,7 +11485,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.4
+            "decay": -2.5
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -11509,45 +11509,9 @@
           "patch_url": "https://cwiki.apache.org/confluence/display/WW/S2-079"
         },
         {
-          "id": "CVE-2026-42016",
-          "title": "JFrog Artifactory (Self Hosted) versions before 7.133.11 are vulnerable to a…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 5.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -56.3
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-25",
-          "kev_added_at": "2026-09-11",
-          "published_at": "2026-07-28T05:16:39.613+09:00",
-          "poc_count": 0,
-          "epss": 0.17,
-          "epss_percentile": 0.97,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "JFrog Artifactory",
-          "product_family": "dev",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "7.133.11"
-          ],
-          "patch_url": "https://docs.jfrog.com/releases/docs/jfrog-security-advisories"
-        },
-        {
           "id": "CVE-2026-48710",
           "title": "Starlette is a lightweight ASGI framework/toolkit",
-          "score": 8,
+          "score": 7,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -11555,7 +11519,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -71.1
+            "decay": -71.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11581,9 +11545,45 @@
           "patch_url": "https://github.com/Kludex/starlette/commit/764dab0dcfb9033d75442d7a359645c9f94648c6"
         },
         {
+          "id": "CVE-2026-42016",
+          "title": "JFrog Artifactory (Self Hosted) versions before 7.133.11 are vulnerable to a…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 5.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -56.4
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-09-25",
+          "kev_added_at": "2026-09-11",
+          "published_at": "2026-07-28T05:16:39.613+09:00",
+          "poc_count": 0,
+          "epss": 0.17,
+          "epss_percentile": 0.97,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "JFrog Artifactory",
+          "product_family": "dev",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "7.133.11"
+          ],
+          "patch_url": "https://docs.jfrog.com/releases/docs/jfrog-security-advisories"
+        },
+        {
           "id": "CVE-2026-60004",
           "title": "Gitea before 1.27.1 allows remote code execution via the diffpatch API through…",
-          "score": 8,
+          "score": 7,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -11591,7 +11591,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -81.8
+            "decay": -82.0
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11628,7 +11628,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -67.6
+            "decay": -67.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11668,7 +11668,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -2.2
+            "decay": -2.4
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -11706,7 +11706,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.1,
-            "decay": -2.2
+            "decay": -2.4
           },
           "why_now": "CVSS 9.1, 최근 공개",
           "is_kev": false,
@@ -11752,7 +11752,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -25.5
+            "decay": -26.4
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11781,7 +11781,7 @@
         {
           "id": "CVE-2026-41709",
           "title": "VMware ESX의 로깅 미흡 취약점으로, 악의적인 관리자가 일부 작업을 로그에 남기지 않고 수행할 수 있습니다",
-          "score": 19,
+          "score": 18,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -11789,7 +11789,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 2.7,
-            "decay": -34.2
+            "decay": -34.7
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -11817,7 +11817,7 @@
         {
           "id": "CVE-2026-59310",
           "title": "VMware vCenter contains a directory traversal vulnerability in the Syslog…",
-          "score": 7,
+          "score": 6,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 10.0,
@@ -11825,7 +11825,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -89.7
+            "decay": -89.9
           },
           "why_now": "랜섬웨어 캠페인에 사용 중",
           "is_kev": true,
@@ -12250,8 +12250,8 @@
           "kev_added_at": null,
           "published_at": "2025-09-11T23:15:42.737+09:00",
           "poc_count": 0,
-          "epss": 0.0041,
-          "epss_percentile": 0.37,
+          "epss": 0.0044,
+          "epss_percentile": 0.40,
           "cvss": 7.5,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -12286,8 +12286,8 @@
           "kev_added_at": null,
           "published_at": "2025-09-11T23:15:42.593+09:00",
           "poc_count": 0,
-          "epss": 0.0052,
-          "epss_percentile": 0.45,
+          "epss": 0.0057,
+          "epss_percentile": 0.48,
           "cvss": 7.5,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -12322,8 +12322,8 @@
           "kev_added_at": null,
           "published_at": "2025-09-11T23:15:42.47+09:00",
           "poc_count": 0,
-          "epss": 0.0042,
-          "epss_percentile": 0.38,
+          "epss": 0.0045,
+          "epss_percentile": 0.41,
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
@@ -12358,8 +12358,8 @@
           "kev_added_at": null,
           "published_at": "2025-09-11T23:15:42.34+09:00",
           "poc_count": 0,
-          "epss": 0.0054,
-          "epss_percentile": 0.46,
+          "epss": 0.0058,
+          "epss_percentile": 0.49,
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
@@ -12394,8 +12394,8 @@
           "kev_added_at": null,
           "published_at": "2025-09-11T23:15:41.413+09:00",
           "poc_count": 0,
-          "epss": 0.0054,
-          "epss_percentile": 0.46,
+          "epss": 0.0058,
+          "epss_percentile": 0.49,
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
@@ -12430,8 +12430,8 @@
           "kev_added_at": null,
           "published_at": "2025-07-17T23:15:30.527+09:00",
           "poc_count": 0,
-          "epss": 0.0064,
-          "epss_percentile": 0.52,
+          "epss": 0.0068,
+          "epss_percentile": 0.54,
           "cvss": 7.5,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -12456,7 +12456,7 @@
         {
           "id": "CVE-2023-25915",
           "title": "입력값 검증 미흡으로 인증된 원격 공격자가 대상 시스템에서 임의의 명령을 실행할 수 있습니다",
-          "score": 45,
+          "score": 44,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -12464,7 +12464,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -21.9
+            "decay": -22.9
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -12490,7 +12490,7 @@
         {
           "id": "CVE-2023-25914",
           "title": "접근 제한이 부적절해 인증된 공격자가 XML 인터페이스를 통해 서버의 시스템 파일을 읽을 수 있으며, 이 정보로 시스템을 완전히 침해할 수…",
-          "score": 44,
+          "score": 43,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -12498,7 +12498,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -21.2
+            "decay": -22.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -12524,7 +12524,7 @@
         {
           "id": "CVE-2025-41450",
           "title": "부적절한 인증 취약점으로 공격자가 할 수 있는 일은 원문 참고입니다",
-          "score": 40,
+          "score": 39,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -12532,7 +12532,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -19.2
+            "decay": -20.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -12560,7 +12560,7 @@
         {
           "id": "CVE-2026-116606",
           "title": "인증 우회 취약점으로 인증되지 않은 원격 공격자가 구성 가져오기 기능을 호출해 조작된 호환 백업을 복원하고 장비의 전역 구성을 무단 변경할 수…",
-          "score": 40,
+          "score": 39,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -12568,7 +12568,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -43.3
+            "decay": -44.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -12596,7 +12596,7 @@
         {
           "id": "CVE-2026-111560",
           "title": "일부 Barracuda 어플라이언스에서 시간대 설정값의 셸 메타문자 처리가 미흡해, 인증된 관리자가 OS 명령을 주입하고 해당 값이 처리될 때…",
-          "score": 37,
+          "score": 36,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -12604,7 +12604,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.2,
-            "decay": -40.3
+            "decay": -41.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -12641,7 +12641,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.1
+            "decay": -0.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -12676,7 +12676,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": -0.1
+            "decay": -0.3
           },
           "why_now": "CVSS 9.9, 최근 공개",
           "is_kev": false,
@@ -12710,7 +12710,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.9,
-            "decay": -0.1
+            "decay": -0.3
           },
           "why_now": "CVSS 9.9, 최근 공개",
           "is_kev": false,
@@ -12744,7 +12744,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -0.2
+            "decay": -0.4
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -12778,7 +12778,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.3,
-            "decay": -0.1
+            "decay": -0.3
           },
           "why_now": "CVSS 9.3, 최근 공개",
           "is_kev": false,
@@ -12812,7 +12812,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.1,
-            "decay": -0.2
+            "decay": -0.4
           },
           "why_now": "CVSS 9.1, 최근 공개",
           "is_kev": false,
@@ -12846,7 +12846,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.3,
-            "decay": -0.3
+            "decay": -0.5
           },
           "why_now": "CVSS 9.3, 최근 공개",
           "is_kev": false,
@@ -12880,7 +12880,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": 0.0
+            "decay": -0.3
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -12904,6 +12904,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-111176",
+          "title": "The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-13T14:19:08.85+09:00",
+          "poc_count": 0,
+          "epss": 0.0083,
+          "epss_percentile": 0.59,
+          "cvss": 8.1,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-105819",
           "title": "Sunhillo Sureline devices ship with a hard-coded secret used to compute the…",
           "score": 8,
@@ -12914,7 +12948,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.3,
-            "decay": -0.1
+            "decay": -0.2
           },
           "why_now": "CVSS 8.3, 최근 공개",
           "is_kev": false,
@@ -12948,7 +12982,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.0,
-            "decay": -0.1
+            "decay": -0.2
           },
           "why_now": "CVSS 8.0, 최근 공개",
           "is_kev": false,
@@ -12983,7 +13017,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.2,
-            "decay": 0.0
+            "decay": -0.2
           },
           "why_now": "CVSS 8.2, 최근 공개",
           "is_kev": false,
@@ -13017,7 +13051,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.1,
-            "decay": -0.2
+            "decay": -0.4
           },
           "why_now": "CVSS 8.1, 최근 공개",
           "is_kev": false,
@@ -13041,40 +13075,6 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-111176",
-          "title": "The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-13T14:19:08.85+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2026-128050",
           "title": "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is…",
           "score": 8,
@@ -13085,7 +13085,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.1
+            "decay": -2.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -13119,7 +13119,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.8,
-            "decay": 0.0
+            "decay": -0.2
           },
           "why_now": "CVSS 7.8, 최근 공개",
           "is_kev": false,
@@ -13154,7 +13154,7 @@
         {
           "id": "CVE-2026-23871",
           "title": "외부 광고 응답 URL 검증이 불완전해, 공격자가 조작한 메시지를 표시할 때 피해자 기기의 IP 정보가 노출될 수 있습니다",
-          "score": 50,
+          "score": 49,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -13162,7 +13162,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 3.5,
-            "decay": -3.6
+            "decay": -4.8
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -13196,7 +13196,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -54.9
+            "decay": -55.2
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -13233,7 +13233,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.1
+            "decay": -2.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -13267,7 +13267,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.1
+            "decay": -2.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -13301,7 +13301,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.1
+            "decay": -2.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -13335,7 +13335,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.1
+            "decay": -2.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -13369,7 +13369,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.1
+            "decay": -2.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -13403,7 +13403,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.1
+            "decay": -2.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -13437,7 +13437,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.1
+            "decay": -2.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -13471,7 +13471,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 9.8,
-            "decay": -2.1
+            "decay": -2.3
           },
           "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
@@ -13505,7 +13505,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -51.1
+            "decay": -51.3
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -13539,7 +13539,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -1.9
+            "decay": -2.0
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -13573,7 +13573,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": -1.8
+            "decay": -1.9
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -13607,7 +13607,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": -1.8
+            "decay": -1.9
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -13641,7 +13641,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": -1.8
+            "decay": -1.9
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -13675,7 +13675,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": -1.8
+            "decay": -1.9
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -13709,7 +13709,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": -1.8
+            "decay": -1.9
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -13743,7 +13743,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": -1.8
+            "decay": -1.9
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -13777,7 +13777,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": -1.8
+            "decay": -1.9
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -13811,7 +13811,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.4,
-            "decay": -1.8
+            "decay": -1.9
           },
           "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
@@ -13846,7 +13846,7 @@
         {
           "id": "CVE-2026-124194",
           "title": "Microsoft Office Outlook UI가 안전하지 않은 작업을 경고하지 않아, 인증되지 않은 공격자가 네트워크를 통해 스푸핑 공격을…",
-          "score": 31,
+          "score": 30,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -13854,7 +13854,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.5,
-            "decay": -32.9
+            "decay": -33.6
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -13880,7 +13880,7 @@
         {
           "id": "CVE-2026-110936",
           "title": "A vulnerability has been identified in Siemens Software Center (All versions <…",
-          "score": 17,
+          "score": 16,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
@@ -13888,7 +13888,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 6.7,
-            "decay": -40.1
+            "decay": -40.5
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -13924,7 +13924,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.9
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -13958,7 +13958,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -13992,7 +13992,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14026,7 +14026,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14060,7 +14060,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14094,7 +14094,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14128,7 +14128,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14162,7 +14162,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14196,7 +14196,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14230,7 +14230,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14264,7 +14264,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14298,7 +14298,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14332,7 +14332,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14366,7 +14366,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14400,7 +14400,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14434,7 +14434,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14468,7 +14468,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
@@ -14502,7 +14502,7 @@
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.7
+            "decay": -0.8
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
