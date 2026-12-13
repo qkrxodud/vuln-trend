@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 435,
-      "count_30d": 1479,
+      "count_7d": 436,
+      "count_30d": 1480,
       "kev_count": 316,
       "top": [
         {
@@ -2203,8 +2203,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1183,
-      "count_30d": 4648,
+      "count_7d": 1184,
+      "count_30d": 4649,
       "kev_count": 279,
       "top": [
         {
@@ -3644,8 +3644,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1601,
-      "count_30d": 2663,
+      "count_7d": 1605,
+      "count_30d": 2667,
       "kev_count": 464,
       "top": [
         {
@@ -4380,8 +4380,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 329,
-      "count_30d": 1191,
+      "count_7d": 330,
+      "count_30d": 1192,
       "kev_count": 14,
       "top": [
         {
@@ -12449,8 +12449,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 40,
-      "count_30d": 116,
+      "count_7d": 45,
+      "count_30d": 121,
       "kev_count": 141,
       "top": [
         {
@@ -13041,6 +13041,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-111176",
+          "title": "The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-13T14:19:08.85+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.1,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-128050",
           "title": "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is…",
           "score": 8,
@@ -13103,40 +13137,6 @@
           "product_family": "ics_iot",
           "attack_types": [
             "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-134908",
-          "title": "The database server has a management password built into the software, the same…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T12:20:21.953+09:00",
-          "poc_count": 0,
-          "epss": 0.012,
-          "epss_percentile": 0.69,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "other"
           ],
           "summary_what": null,
           "fix_versions": [],
