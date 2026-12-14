@@ -2202,8 +2202,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1096,
-      "count_30d": 4676,
+      "count_7d": 1102,
+      "count_30d": 4682,
       "kev_count": 279,
       "top": [
         {
@@ -3643,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1443,
-      "count_30d": 2718,
+      "count_7d": 1445,
+      "count_30d": 2720,
       "kev_count": 464,
       "top": [
         {
@@ -4379,8 +4379,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 331,
-      "count_30d": 1214,
+      "count_7d": 332,
+      "count_30d": 1215,
       "kev_count": 14,
       "top": [
         {
@@ -5798,8 +5798,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 190,
-      "count_30d": 696,
+      "count_7d": 191,
+      "count_30d": 697,
       "kev_count": 35,
       "top": [
         {
@@ -6012,6 +6012,40 @@
             "injection",
             "auth",
             "info",
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-13403",
+          "title": "An unauthenticated user executes arbitrary commands on the Trellix HX Console…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 10.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 10.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T05:18:34.073+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 10.0,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
             "request_forgery"
           ],
           "summary_what": null,
@@ -6462,48 +6496,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-148797",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in TrackShip TrackShip for…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-13T19:19:01.41+09:00",
-          "poc_count": 0,
-          "epss": 0.0020,
-          "epss_percentile": 0.10,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 681,
-      "count_30d": 2319,
+      "count_7d": 687,
+      "count_30d": 2325,
       "kev_count": 241,
       "top": [
         {
@@ -7274,8 +7274,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 99,
-      "count_30d": 2925,
+      "count_7d": 133,
+      "count_30d": 2959,
       "kev_count": 288,
       "top": [
         {
@@ -8043,8 +8043,8 @@
     {
       "key": "browser",
       "label": "브라우저",
-      "count_7d": 325,
-      "count_30d": 536,
+      "count_7d": 327,
+      "count_30d": 538,
       "kev_count": 112,
       "top": [
         {
@@ -10282,8 +10282,8 @@
     {
       "key": "server",
       "label": "서버·DB·미들웨어",
-      "count_7d": 2,
-      "count_30d": 5,
+      "count_7d": 17,
+      "count_30d": 20,
       "kev_count": 168,
       "top": [
         {
@@ -10898,116 +10898,113 @@
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65660"
         },
         {
-          "id": "CVE-2026-87886",
-          "title": "Local privilege escalation due to insecure file permissions",
+          "id": "CVE-2026-126528",
+          "title": "Improper control of generation of code ('code injection') in Microsoft Office…",
           "score": 8,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -50.1
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-19",
-          "kev_added_at": "2026-09-16",
-          "published_at": "2026-09-18T08:18:53.763+09:00",
-          "poc_count": 0,
-          "epss": 0.0030,
-          "epss_percentile": 0.23,
-          "cvss": 7.8,
-          "cvss_version": "3.0",
-          "severity": "HIGH",
-          "primary_product": "Acronis Backup",
-          "product_family": "server",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "1.2.3",
-            "1.8.11",
-            "1.9.3"
-          ],
-          "patch_url": "https://security-advisory.acronis.com/advisories/SEC-10986"
-        },
-        {
-          "id": "CVE-2026-81578",
-          "title": "An improper access control vulnerability exists in the web management interface…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 25.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -77.8
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-14",
-          "kev_added_at": "2026-08-31",
-          "published_at": "2026-08-29T01:18:29.6+09:00",
-          "poc_count": 0,
-          "epss": 0.85,
-          "epss_percentile": 0.998,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "PaperCut NG·MF",
-          "product_family": "server",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "24.1.9",
-            "25.0.12",
-            "26.0.4"
-          ],
-          "patch_url": "https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/"
-        },
-        {
-          "id": "CVE-2026-119618",
-          "title": "Concurrent Execution using Shared Resource with Improper Synchronization…",
-          "score": 7,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 7.5,
+            "epss": 0.6,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -8.2
+            "cvss": 8.8,
+            "decay": -1.1
           },
-          "why_now": "30일 내 악용 확률 상위 2%",
+          "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-12T00:17:15.9+09:00",
+          "published_at": "2026-12-09T03:20:45.42+09:00",
           "poc_count": 0,
-          "epss": 0.25,
-          "epss_percentile": 0.98,
-          "cvss": 8.1,
+          "epss": 0.020,
+          "epss_percentile": 0.81,
+          "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": "Apache HTTP Server",
+          "primary_product": "Microsoft SharePoint Server",
           "product_family": "server",
           "attack_types": [
-            "other"
+            "rce",
+            "injection"
           ],
           "summary_what": null,
           "fix_versions": [
-            "2.4.71"
+            "16.0.20326.20440"
           ],
-          "patch_url": "https://httpd.apache.org/security/vulnerabilities_24.html"
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126528"
+        },
+        {
+          "id": "CVE-2026-129204",
+          "title": "Deserialization of untrusted data in Microsoft Office SharePoint allows an…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.6,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.1
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:13.573+09:00",
+          "poc_count": 0,
+          "epss": 0.019,
+          "epss_percentile": 0.80,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft SharePoint Server",
+          "product_family": "server",
+          "attack_types": [
+            "rce"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "16.0.20326.20440"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129204"
+        },
+        {
+          "id": "CVE-2026-129203",
+          "title": "Deserialization of untrusted data in Microsoft Office SharePoint allows an…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.6,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.1
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:13.407+09:00",
+          "poc_count": 0,
+          "epss": 0.019,
+          "epss_percentile": 0.80,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft SharePoint Server",
+          "product_family": "server",
+          "attack_types": [
+            "rce"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "16.0.20326.20440"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129203"
         }
       ]
     },
