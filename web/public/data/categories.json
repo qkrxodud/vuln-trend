@@ -3,7 +3,7 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 349,
+      "count_7d": 316,
       "count_30d": 1017,
       "kev_count": 334,
       "top": [
@@ -755,7 +755,7 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 459,
+      "count_7d": 402,
       "count_30d": 1497,
       "kev_count": 316,
       "top": [
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 522,
-      "count_30d": 2090,
+      "count_7d": 439,
+      "count_30d": 2069,
       "kev_count": 33,
       "top": [
         {
@@ -2202,8 +2202,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1220,
-      "count_30d": 4642,
+      "count_7d": 1061,
+      "count_30d": 4641,
       "kev_count": 279,
       "top": [
         {
@@ -2935,8 +2935,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 232,
-      "count_30d": 854,
+      "count_7d": 202,
+      "count_30d": 858,
       "kev_count": 28,
       "top": [
         {
@@ -3643,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1549,
-      "count_30d": 2655,
+      "count_7d": 1394,
+      "count_30d": 2663,
       "kev_count": 464,
       "top": [
         {
@@ -4379,8 +4379,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 345,
-      "count_30d": 1194,
+      "count_7d": 327,
+      "count_30d": 1210,
       "kev_count": 14,
       "top": [
         {
@@ -4451,6 +4451,40 @@
             "dos",
             "path",
             "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-135412",
+          "title": "Inefficient algorithmic complexity in the certificate verification error path…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-14T23:17:11+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -5037,48 +5071,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-143855",
-          "title": "Inefficient Algorithmic Complexity vulnerability in dashbitco nimble_csv allows…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T23:18:21.407+09:00",
-          "poc_count": 0,
-          "epss": 0.0053,
-          "epss_percentile": 0.46,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 281,
-      "count_30d": 903,
+      "count_7d": 234,
+      "count_30d": 898,
       "kev_count": 165,
       "top": [
         {
@@ -5798,8 +5798,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 216,
-      "count_30d": 688,
+      "count_7d": 187,
+      "count_30d": 693,
       "kev_count": 35,
       "top": [
         {
@@ -6502,8 +6502,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 720,
-      "count_30d": 2251,
+      "count_7d": 634,
+      "count_30d": 2267,
       "kev_count": 241,
       "top": [
         {
@@ -6553,15 +6553,15 @@
         {
           "id": "CVE-2026-140097",
           "title": "네트워크에 노출된 개발 서버가 요청에서 유래한 모듈 식별자를 제대로 이스케이프하지 않아, 원격 비인증 공격자가 로컬 파일을 유출하거나 개발…",
-          "score": 56,
+          "score": 57,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
             "epss": 1.3,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -4.0
+            "cvss": 9.8,
+            "decay": -4.1
           },
           "why_now": "CISA 악용 목록 등재",
           "is_kev": true,
@@ -6572,17 +6572,23 @@
           "poc_count": 0,
           "epss": 0.043,
           "epss_percentile": 0.91,
-          "cvss": 9.1,
-          "cvss_version": "4.0",
+          "cvss": 9.8,
+          "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": "Vite",
-          "product_family": null,
+          "product_family": "dev",
           "attack_types": [
             "other"
           ],
           "summary_what": "네트워크에 노출된 개발 서버가 요청에서 유래한 모듈 식별자를 제대로 이스케이프하지 않아, 원격 비인증 공격자가 로컬 파일을 유출하거나 개발 서버 프로세스에서 임의 코드를 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "6.4.6",
+            "7.3.8",
+            "8.1.7",
+            "8.2.5",
+            "8.3.7"
+          ],
+          "patch_url": "https://github.com/vitejs/vite/commit/4b4291018a34d1591a6a18ab5c406d5b6a7a4ea1"
         },
         {
           "id": "CVE-2026-61500",
@@ -7268,8 +7274,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 51,
-      "count_30d": 2878,
+      "count_7d": 86,
+      "count_30d": 2912,
       "kev_count": 288,
       "top": [
         {
@@ -7735,6 +7741,93 @@
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128283"
         },
         {
+          "id": "CVE-2026-122505",
+          "title": "Double free in Windows EAP-TTLS allows an unauthorized attacker to execute code…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:19:03.503+09:00",
+          "poc_count": 0,
+          "epss": 0.0084,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "10.0.14393.9782",
+            "10.0.17763.9623",
+            "10.0.19044.7940",
+            "10.0.19045.7940",
+            "10.0.26100.10185",
+            "10.0.26200.10185",
+            "10.0.28000.3779",
+            "10.0.20348.6016",
+            "10.0.26100.33917"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505"
+        },
+        {
+          "id": "CVE-2026-122481",
+          "title": "Heap-based buffer overflow in Microsoft Trace Data Helper allows an…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:19:01.897+09:00",
+          "poc_count": 0,
+          "epss": 0.0084,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "10.0.17763.9623",
+            "10.0.19044.7940",
+            "10.0.19045.7940",
+            "10.0.26100.10185",
+            "10.0.26200.10185",
+            "10.0.28000.3779",
+            "10.0.20348.6016",
+            "10.0.26100.33917"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122481"
+        },
+        {
           "id": "CVE-2026-143152",
           "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do…",
           "score": 8,
@@ -7843,6 +7936,45 @@
           "patch_url": "https://git.kernel.org/stable/c/153ea96c806aea395daba907a4f88480b6ad5093"
         },
         {
+          "id": "CVE-2026-122539",
+          "title": "Heap-based buffer overflow in Console Window Host allows an authorized attacker…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:19:08.613+09:00",
+          "poc_count": 0,
+          "epss": 0.0034,
+          "epss_percentile": 0.29,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "10.0.26100.10185",
+            "10.0.26200.10185",
+            "10.0.28000.3779",
+            "10.0.26100.33917"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122539"
+        },
+        {
           "id": "CVE-2026-145918",
           "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: pin…",
           "score": 8,
@@ -7905,110 +8037,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-143506",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-07T11:18:19.01+09:00",
-          "poc_count": 0,
-          "epss": 0.0049,
-          "epss_percentile": 0.43,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-143572",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: PPC…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-07T11:18:28.013+09:00",
-          "poc_count": 0,
-          "epss": 0.0033,
-          "epss_percentile": 0.27,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-99858",
-          "title": "In the Linux kernel, the following vulnerability has been resolved…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -2.7
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-30T23:20:19.493+09:00",
-          "poc_count": 0,
-          "epss": 0.017,
-          "epss_percentile": 0.78,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "browser",
       "label": "브라우저",
-      "count_7d": 251,
-      "count_30d": 455,
+      "count_7d": 258,
+      "count_30d": 469,
       "kev_count": 112,
       "top": [
         {
@@ -8108,14 +8144,16 @@
           "cvss": 9.6,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": null,
+          "primary_product": "Chrome",
           "product_family": "browser",
           "attack_types": [
             "memory"
           ],
           "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "159.0.8154.58"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
         },
         {
           "id": "CVE-2026-147982",
@@ -9488,8 +9526,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 607,
-      "count_30d": 2265,
+      "count_7d": 529,
+      "count_30d": 2227,
       "kev_count": 26,
       "top": [
         {
@@ -10244,7 +10282,7 @@
     {
       "key": "server",
       "label": "서버·DB·미들웨어",
-      "count_7d": 1,
+      "count_7d": 0,
       "count_30d": 3,
       "kev_count": 168,
       "top": [
@@ -10977,8 +11015,8 @@
       "key": "dev",
       "label": "개발 라이브러리·도구",
       "count_7d": 1,
-      "count_30d": 193,
-      "kev_count": 74,
+      "count_30d": 194,
+      "kev_count": 75,
       "top": [
         {
           "id": "CVE-2026-142748",
@@ -11014,6 +11052,46 @@
           "summary_what": " .NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        },
+        {
+          "id": "CVE-2026-140097",
+          "title": "네트워크에 노출된 개발 서버가 요청에서 유래한 모듈 식별자를 제대로 이스케이프하지 않아, 원격 비인증 공격자가 로컬 파일을 유출하거나 개발…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 1.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -4.1
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-14",
+          "kev_added_at": "2026-12-11",
+          "published_at": "2026-12-01T08:17:24.23+09:00",
+          "poc_count": 0,
+          "epss": 0.043,
+          "epss_percentile": 0.91,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Vite",
+          "product_family": "dev",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": "네트워크에 노출된 개발 서버가 요청에서 유래한 모듈 식별자를 제대로 이스케이프하지 않아, 원격 비인증 공격자가 로컬 파일을 유출하거나 개발 서버 프로세스에서 임의 코드를 실행할 수 있습니다.",
+          "fix_versions": [
+            "6.4.6",
+            "7.3.8",
+            "8.1.7",
+            "8.2.5",
+            "8.3.7"
+          ],
+          "patch_url": "https://github.com/vitejs/vite/commit/4b4291018a34d1591a6a18ab5c406d5b6a7a4ea1"
         },
         {
           "id": "CVE-2026-136858",
@@ -11693,43 +11771,6 @@
             "7.5.0"
           ],
           "patch_url": "https://cwiki.apache.org/confluence/display/WW/S2-081"
-        },
-        {
-          "id": "CVE-2026-133642",
-          "title": "Interpretation conflict vulnerability in Apache Struts",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -2.5
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-30T21:18:02.617+09:00",
-          "poc_count": 0,
-          "epss": 0.010,
-          "epss_percentile": 0.64,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Apache Struts",
-          "product_family": "dev",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "6.13.0",
-            "7.5.0"
-          ],
-          "patch_url": "https://cwiki.apache.org/confluence/display/WW/S2-086"
         }
       ]
     },
@@ -12448,7 +12489,7 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 40,
+      "count_7d": 36,
       "count_30d": 121,
       "kev_count": 141,
       "top": [
