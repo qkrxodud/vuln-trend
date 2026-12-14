@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 497,
-      "count_30d": 2065,
+      "count_7d": 500,
+      "count_30d": 2068,
       "kev_count": 33,
       "top": [
         {
@@ -2203,8 +2203,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1176,
-      "count_30d": 4598,
+      "count_7d": 1178,
+      "count_30d": 4600,
       "kev_count": 279,
       "top": [
         {
@@ -4380,8 +4380,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 336,
-      "count_30d": 1185,
+      "count_7d": 337,
+      "count_30d": 1186,
       "kev_count": 14,
       "top": [
         {
@@ -5078,8 +5078,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 272,
-      "count_30d": 894,
+      "count_7d": 274,
+      "count_30d": 896,
       "kev_count": 165,
       "top": [
         {
@@ -5623,6 +5623,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-150804",
+          "title": "A security flaw has been discovered in open-gsd gsd-core up to 1.24.0",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-14T16:19:00.32+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-150340",
           "title": "Incus before 7.7.0 contains a path traversal and symlink-following…",
           "score": 10,
@@ -5753,40 +5787,6 @@
           "severity": "CRITICAL",
           "primary_product": null,
           "product_family": "web_cms",
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-135497",
-          "title": "Xiaomi Mi Router 3 (R3), Mi Router Pro (R3P), Mi Router HD (R3D), and Mi Router…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T00:17:35.927+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.71,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
           "attack_types": [
             "path"
           ],
@@ -6503,8 +6503,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 692,
-      "count_30d": 2223,
+      "count_7d": 696,
+      "count_30d": 2227,
       "kev_count": 241,
       "top": [
         {
