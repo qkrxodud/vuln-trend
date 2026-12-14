@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 340,
-      "count_30d": 1008,
+      "count_7d": 346,
+      "count_30d": 1014,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 441,
-      "count_30d": 1479,
+      "count_7d": 451,
+      "count_30d": 1489,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 500,
-      "count_30d": 2068,
+      "count_7d": 512,
+      "count_30d": 2080,
       "kev_count": 33,
       "top": [
         {
@@ -1857,6 +1857,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-141187",
+          "title": "A stored Cross-Site Scripting (XSS) vulnerability in the legacy messaging…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-14T20:19:06.43+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.5,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-149519",
           "title": "This vulnerability exists in the UNext Labs due to the coding-lab preview…",
           "score": 9,
@@ -2162,49 +2196,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-122256",
-          "title": "PicPeak is an open-source, self-hosted photo and video gallery platform for…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T06:41:20.903+09:00",
-          "poc_count": 0,
-          "epss": 0.0088,
-          "epss_percentile": 0.60,
-          "cvss": 8.4,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss",
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1178,
-      "count_30d": 4600,
+      "count_7d": 1185,
+      "count_30d": 4607,
       "kev_count": 279,
       "top": [
         {
@@ -2936,8 +2935,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 225,
-      "count_30d": 847,
+      "count_7d": 228,
+      "count_30d": 850,
       "kev_count": 28,
       "top": [
         {
@@ -3644,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1532,
-      "count_30d": 2638,
+      "count_7d": 1544,
+      "count_30d": 2650,
       "kev_count": 464,
       "top": [
         {
@@ -4380,8 +4379,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 337,
-      "count_30d": 1186,
+      "count_7d": 338,
+      "count_30d": 1187,
       "kev_count": 14,
       "top": [
         {
@@ -5078,8 +5077,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 274,
-      "count_30d": 896,
+      "count_7d": 275,
+      "count_30d": 897,
       "kev_count": 165,
       "top": [
         {
@@ -6503,8 +6502,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 696,
-      "count_30d": 2227,
+      "count_7d": 703,
+      "count_30d": 2234,
       "kev_count": 241,
       "top": [
         {
@@ -8008,8 +8007,8 @@
     {
       "key": "browser",
       "label": "브라우저",
-      "count_7d": 240,
-      "count_30d": 444,
+      "count_7d": 251,
+      "count_30d": 455,
       "kev_count": 112,
       "top": [
         {
@@ -9489,8 +9488,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 595,
-      "count_30d": 2253,
+      "count_7d": 606,
+      "count_30d": 2264,
       "kev_count": 26,
       "top": [
         {
