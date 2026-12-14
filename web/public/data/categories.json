@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 331,
-      "count_30d": 999,
+      "count_7d": 340,
+      "count_30d": 1008,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 421,
-      "count_30d": 1459,
+      "count_7d": 441,
+      "count_30d": 1479,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 491,
-      "count_30d": 2059,
+      "count_7d": 497,
+      "count_30d": 2065,
       "kev_count": 33,
       "top": [
         {
@@ -2203,8 +2203,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1152,
-      "count_30d": 4574,
+      "count_7d": 1176,
+      "count_30d": 4598,
       "kev_count": 279,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 223,
-      "count_30d": 845,
+      "count_7d": 225,
+      "count_30d": 847,
       "kev_count": 28,
       "top": [
         {
@@ -3644,8 +3644,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1528,
-      "count_30d": 2634,
+      "count_7d": 1532,
+      "count_30d": 2638,
       "kev_count": 464,
       "top": [
         {
@@ -4342,46 +4342,46 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-123007",
-          "title": "This issue affects NGINX Plus or NGINX Open Source configurations that use…",
+          "id": "CVE-2026-150795",
+          "title": "A vulnerability was found in TOTOLINK A950RG…",
           "score": 10,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 9.3,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -7.5
+            "cvss": 10.0,
+            "decay": 0.0
           },
-          "why_now": "30일 내 악용 확률 상위 2%",
+          "why_now": "CVSS 10.0, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-11-19T01:18:04.047+09:00",
+          "published_at": "2026-12-14T14:19:35.413+09:00",
           "poc_count": 0,
-          "epss": 0.31,
-          "epss_percentile": 0.98,
-          "cvss": 8.1,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 10.0,
           "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Dos",
+          "severity": "CRITICAL",
+          "primary_product": null,
           "product_family": null,
           "attack_types": [
             "memory"
           ],
           "summary_what": null,
           "fix_versions": [],
-          "patch_url": "https://github.com/chainguard-forks/ingress-nginx/pull/69"
+          "patch_url": null
         }
       ]
     },
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 323,
-      "count_30d": 1172,
+      "count_7d": 336,
+      "count_30d": 1185,
       "kev_count": 14,
       "top": [
         {
@@ -5078,8 +5078,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 269,
-      "count_30d": 891,
+      "count_7d": 272,
+      "count_30d": 894,
       "kev_count": 165,
       "top": [
         {
@@ -5799,8 +5799,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 207,
-      "count_30d": 679,
+      "count_7d": 213,
+      "count_30d": 685,
       "kev_count": 35,
       "top": [
         {
@@ -6503,8 +6503,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 680,
-      "count_30d": 2211,
+      "count_7d": 692,
+      "count_30d": 2223,
       "kev_count": 241,
       "top": [
         {
