@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 316,
-      "count_30d": 1017,
+      "count_7d": 324,
+      "count_30d": 1025,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 402,
-      "count_30d": 1497,
+      "count_7d": 416,
+      "count_30d": 1511,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 439,
-      "count_30d": 2069,
+      "count_7d": 445,
+      "count_30d": 2075,
       "kev_count": 33,
       "top": [
         {
@@ -2202,8 +2202,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1061,
-      "count_30d": 4641,
+      "count_7d": 1096,
+      "count_30d": 4676,
       "kev_count": 279,
       "top": [
         {
@@ -2935,8 +2935,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 202,
-      "count_30d": 858,
+      "count_7d": 209,
+      "count_30d": 865,
       "kev_count": 28,
       "top": [
         {
@@ -3214,6 +3214,40 @@
           "epss_percentile": 0.70,
           "cvss": 8.7,
           "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-149184",
+          "title": "The CodeQL CLI repo holds binaries for the CodeQL command line interface (CLI)",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T04:18:08.557+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.2,
+          "cvss_version": "4.0",
           "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
@@ -3603,48 +3637,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-137800",
-          "title": "An unauthenticated remote attacker in a man-in-the-middle position is able to…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T20:17:52.12+09:00",
-          "poc_count": 0,
-          "epss": 0.0043,
-          "epss_percentile": 0.39,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1394,
-      "count_30d": 2663,
+      "count_7d": 1443,
+      "count_30d": 2718,
       "kev_count": 464,
       "top": [
         {
@@ -4379,8 +4379,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 327,
-      "count_30d": 1210,
+      "count_7d": 331,
+      "count_30d": 1214,
       "kev_count": 14,
       "top": [
         {
@@ -5077,8 +5077,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 234,
-      "count_30d": 898,
+      "count_7d": 241,
+      "count_30d": 905,
       "kev_count": 165,
       "top": [
         {
@@ -5798,8 +5798,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 187,
-      "count_30d": 693,
+      "count_7d": 190,
+      "count_30d": 696,
       "kev_count": 35,
       "top": [
         {
@@ -6502,8 +6502,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 634,
-      "count_30d": 2267,
+      "count_7d": 681,
+      "count_30d": 2319,
       "kev_count": 241,
       "top": [
         {
@@ -7274,8 +7274,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 86,
-      "count_30d": 2912,
+      "count_7d": 99,
+      "count_30d": 2925,
       "kev_count": 288,
       "top": [
         {
@@ -8043,8 +8043,8 @@
     {
       "key": "browser",
       "label": "브라우저",
-      "count_7d": 258,
-      "count_30d": 469,
+      "count_7d": 325,
+      "count_30d": 536,
       "kev_count": 112,
       "top": [
         {
@@ -9526,8 +9526,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 529,
-      "count_30d": 2227,
+      "count_7d": 530,
+      "count_30d": 2228,
       "kev_count": 26,
       "top": [
         {
@@ -10282,8 +10282,8 @@
     {
       "key": "server",
       "label": "서버·DB·미들웨어",
-      "count_7d": 0,
-      "count_30d": 3,
+      "count_7d": 2,
+      "count_30d": 5,
       "kev_count": 168,
       "top": [
         {
@@ -11014,8 +11014,8 @@
     {
       "key": "dev",
       "label": "개발 라이브러리·도구",
-      "count_7d": 1,
-      "count_30d": 194,
+      "count_7d": 14,
+      "count_30d": 209,
       "kev_count": 75,
       "top": [
         {
