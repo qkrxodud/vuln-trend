@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 294,
-      "count_30d": 1072,
+      "count_7d": 295,
+      "count_30d": 1073,
       "kev_count": 335,
       "top": [
         {
@@ -752,8 +752,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 361,
-      "count_30d": 1569,
+      "count_7d": 364,
+      "count_30d": 1574,
       "kev_count": 316,
       "top": [
         {
@@ -1508,8 +1508,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 466,
-      "count_30d": 2175,
+      "count_7d": 467,
+      "count_30d": 2177,
       "kev_count": 33,
       "top": [
         {
@@ -2199,8 +2199,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 975,
-      "count_30d": 4866,
+      "count_7d": 990,
+      "count_30d": 4890,
       "kev_count": 281,
       "top": [
         {
@@ -2927,8 +2927,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 160,
-      "count_30d": 900,
+      "count_7d": 162,
+      "count_30d": 902,
       "kev_count": 28,
       "top": [
         {
@@ -3493,6 +3493,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-144517",
+          "title": "AWS::S3 versions before 3.00 for Perl send requests and presigned URLs over…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": -1.2
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:23:41.887+09:00",
+          "poc_count": 0,
+          "epss": 0.0010,
+          "epss_percentile": 0.01,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-138609",
           "title": "Missing authorization in the RemoteTLEUserService.searchUsers method in…",
           "score": 8,
@@ -3595,49 +3629,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-120702",
-          "title": "GeoServer is an open source server that allows users to share and edit…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T06:18:15.92+09:00",
-          "poc_count": 0,
-          "epss": 0.0056,
-          "epss_percentile": 0.48,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "auth",
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 298,
-      "count_30d": 2824,
+      "count_7d": 309,
+      "count_30d": 2837,
       "kev_count": 464,
       "top": [
         {
@@ -4372,8 +4371,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 257,
-      "count_30d": 1255,
+      "count_7d": 270,
+      "count_30d": 1269,
       "kev_count": 14,
       "top": [
         {
@@ -5070,8 +5069,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 199,
-      "count_30d": 923,
+      "count_7d": 200,
+      "count_30d": 924,
       "kev_count": 165,
       "top": [
         {
@@ -5790,7 +5789,7 @@
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
       "count_7d": 160,
-      "count_30d": 718,
+      "count_30d": 719,
       "kev_count": 35,
       "top": [
         {
@@ -6495,8 +6494,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 409,
-      "count_30d": 2394,
+      "count_7d": 422,
+      "count_30d": 2416,
       "kev_count": 241,
       "top": [
         {
@@ -7268,7 +7267,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 8,
-      "count_30d": 2979,
+      "count_30d": 2987,
       "kev_count": 288,
       "top": [
         {
@@ -7690,6 +7689,50 @@
           "patch_url": "https://www.ibm.com/support/pages/node/7298070"
         },
         {
+          "id": "CVE-2026-122899",
+          "title": "Untrusted pointer dereference in Microsoft Windows Search Component allows an…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.2
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:19:51.027+09:00",
+          "poc_count": 0,
+          "epss": 0.0084,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "10.0.14393.9782",
+            "10.0.17763.9623",
+            "10.0.19044.7940",
+            "10.0.19045.7940",
+            "10.0.26100.10185",
+            "10.0.26200.10185",
+            "10.0.28000.3779",
+            "10.0.20348.6016",
+            "10.0.26100.33917"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122899"
+        },
+        {
           "id": "CVE-2026-128283",
           "title": "Integer overflow or wraparound in Microsoft Graphics Component allows an…",
           "score": 8,
@@ -8014,45 +8057,6 @@
             "10.0.26100.33917"
           ],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122709"
-        },
-        {
-          "id": "CVE-2026-122539",
-          "title": "Heap-based buffer overflow in Console Window Host allows an authorized attacker…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:19:08.613+09:00",
-          "poc_count": 0,
-          "epss": 0.0033,
-          "epss_percentile": 0.28,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Windows",
-          "product_family": "os",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "10.0.26100.10185",
-            "10.0.26200.10185",
-            "10.0.28000.3779",
-            "10.0.26100.33917"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122539"
         }
       ]
     },
@@ -8060,7 +8064,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 0,
-      "count_30d": 601,
+      "count_30d": 619,
       "kev_count": 112,
       "top": [
         {
@@ -9544,8 +9548,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 552,
-      "count_30d": 2349,
+      "count_7d": 554,
+      "count_30d": 2351,
       "kev_count": 26,
       "top": [
         {
