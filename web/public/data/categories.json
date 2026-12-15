@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 362,
-      "count_30d": 1063,
+      "count_7d": 287,
+      "count_30d": 1065,
       "kev_count": 334,
       "top": [
         {
@@ -755,7 +755,7 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 467,
+      "count_7d": 354,
       "count_30d": 1562,
       "kev_count": 316,
       "top": [
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 509,
-      "count_30d": 2139,
+      "count_7d": 412,
+      "count_30d": 2121,
       "kev_count": 33,
       "top": [
         {
@@ -2202,8 +2202,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1281,
-      "count_30d": 4861,
+      "count_7d": 937,
+      "count_30d": 4820,
       "kev_count": 279,
       "top": [
         {
@@ -2935,8 +2935,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 235,
-      "count_30d": 891,
+      "count_7d": 154,
+      "count_30d": 893,
       "kev_count": 28,
       "top": [
         {
@@ -3644,8 +3644,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1522,
-      "count_30d": 2797,
+      "count_7d": 278,
+      "count_30d": 2798,
       "kev_count": 464,
       "top": [
         {
@@ -4308,6 +4308,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-152159",
+          "title": "A flaw has been found in Netis NC63 up to 3.0.0.3327",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 10.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 10.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T00:18:17.263+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 10.0,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-151937",
           "title": "A security flaw has been discovered in DrayTek Vigor2962, Vigor2962P…",
           "score": 10,
@@ -4340,48 +4374,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-135353",
-          "title": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 1.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -1.5
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:22:35.77+09:00",
-          "poc_count": 0,
-          "epss": 0.056,
-          "epss_percentile": 0.93,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 359,
-      "count_30d": 1242,
+      "count_7d": 241,
+      "count_30d": 1239,
       "kev_count": 14,
       "top": [
         {
@@ -4691,6 +4691,41 @@
           "primary_product": null,
           "product_family": null,
           "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-147147",
+          "title": "In Eclipse Serializer versions 1.0.0 through 4.3.0, deserializing data with…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T23:18:06.737+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory",
             "dos"
           ],
           "summary_what": null,
@@ -5039,48 +5074,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-125568",
-          "title": "Uncontrolled recursion in Microsoft Defender for Identity allows an…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:20:35.743+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.71,
-          "cvss": 8.6,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 261,
-      "count_30d": 925,
+      "count_7d": 195,
+      "count_30d": 918,
       "kev_count": 165,
       "top": [
         {
@@ -5798,8 +5799,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 211,
-      "count_30d": 717,
+      "count_7d": 157,
+      "count_30d": 714,
       "kev_count": 35,
       "top": [
         {
@@ -6081,6 +6082,40 @@
           "product_family": null,
           "attack_types": [
             "injection",
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-5421",
+          "title": "A SSRF vulnerability was identified in Nokia NPC SBI Service",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T00:18:19.63+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
             "request_forgery"
           ],
           "summary_what": null,
@@ -6464,48 +6499,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-107473",
-          "title": "Server-Side Request Forgery Vulnerability in JP1/Integrated Management 3…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 9.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T15:17:40.64+09:00",
-          "poc_count": 0,
-          "epss": 0.0050,
-          "epss_percentile": 0.44,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 748,
-      "count_30d": 2386,
+      "count_7d": 380,
+      "count_30d": 2359,
       "kev_count": 241,
       "top": [
         {
@@ -7276,8 +7277,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 145,
-      "count_30d": 2971,
+      "count_7d": 8,
+      "count_30d": 2973,
       "kev_count": 288,
       "top": [
         {
@@ -7982,6 +7983,49 @@
           "patch_url": "https://git.kernel.org/stable/c/153ea96c806aea395daba907a4f88480b6ad5093"
         },
         {
+          "id": "CVE-2026-122709",
+          "title": "Use after free in Windows Media allows an authorized attacker to elevate…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.2
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:19:26.09+09:00",
+          "poc_count": 0,
+          "epss": 0.0037,
+          "epss_percentile": 0.33,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "10.0.17763.9623",
+            "10.0.19044.7940",
+            "10.0.19045.7940",
+            "10.0.26100.10185",
+            "10.0.26200.10185",
+            "10.0.28000.3779",
+            "10.0.20348.6016",
+            "10.0.26100.33917"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122709"
+        },
+        {
           "id": "CVE-2026-122539",
           "title": "Heap-based buffer overflow in Console Window Host allows an authorized attacker…",
           "score": 8,
@@ -8019,45 +8063,13 @@
             "10.0.26100.33917"
           ],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122539"
-        },
-        {
-          "id": "CVE-2026-145918",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: pin…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-07T11:18:57.363+09:00",
-          "poc_count": 0,
-          "epss": 0.0093,
-          "epss_percentile": 0.62,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "browser",
       "label": "브라우저",
-      "count_7d": 367,
+      "count_7d": 0,
       "count_30d": 578,
       "kev_count": 112,
       "top": [
@@ -9542,8 +9554,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 607,
-      "count_30d": 2305,
+      "count_7d": 489,
+      "count_30d": 2286,
       "kev_count": 26,
       "top": [
         {
@@ -10298,8 +10310,8 @@
     {
       "key": "server",
       "label": "서버·DB·미들웨어",
-      "count_7d": 33,
-      "count_30d": 36,
+      "count_7d": 0,
+      "count_30d": 41,
       "kev_count": 168,
       "top": [
         {
@@ -11027,7 +11039,7 @@
     {
       "key": "dev",
       "label": "개발 라이브러리·도구",
-      "count_7d": 14,
+      "count_7d": 13,
       "count_30d": 209,
       "kev_count": 75,
       "top": [
@@ -12506,7 +12518,7 @@
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
       "count_7d": 49,
-      "count_30d": 134,
+      "count_30d": 135,
       "kev_count": 141,
       "top": [
         {
@@ -13130,6 +13142,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-112932",
+          "title": "The led_write_channels() system call verifier z_vrfy_led_write_channels() in…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T00:17:55.92+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-112927",
           "title": "The NET_CMSG_NXTHDR() macro in include/zephyr/net/net_ip.h advances to the next…",
           "score": 8,
@@ -13162,48 +13208,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-125937",
-          "title": "In Sungrow Logger1000A, an authenticated attacker may be able to upload and…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T03:22:07.39+09:00",
-          "poc_count": 0,
-          "epss": 0.0029,
-          "epss_percentile": 0.22,
-          "cvss": 8.2,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "mobile",
       "label": "모바일",
-      "count_7d": 1,
-      "count_30d": 95,
+      "count_7d": 0,
+      "count_30d": 94,
       "kev_count": 99,
       "top": [
         {
@@ -13894,7 +13906,7 @@
     {
       "key": "desktop",
       "label": "업무용·데스크톱 앱",
-      "count_7d": 49,
+      "count_7d": 0,
       "count_30d": 53,
       "kev_count": 70,
       "top": [
