@@ -146,8 +146,11 @@
       "auth"
     ],
     "summary_what": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있으며, 심각도는 CVSSv3 최고 9.8입니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "9.0.2.0300",
+      "9.1.2.0"
+    ],
+    "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
   },
   {
     "id": "CVE-2026-142119",
@@ -174,15 +177,17 @@
     "cvss": 9.8,
     "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "Workspace",
+    "primary_product": "Onlyoffice",
     "product_family": null,
     "attack_types": [
       "rce",
       "auth"
     ],
     "summary_what": "Mono에서 실행되는 ONLYOFFICE Workspace의 취약한 인증 페이지가 ViewState 데이터 무결성을 검증하지 않아, 인증되지 않은 원격 공격자가 ONLYOFFICE 서비스 계정 권한으로 임의 명령을 실행할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "12.9.0"
+    ],
+    "patch_url": "https://barricadecyber.com/onlyoffice-community-server-viewstate-rce/"
   },
   {
     "id": "CVE-2026-145693",

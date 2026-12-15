@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 295,
-      "count_30d": 1073,
+      "count_7d": 297,
+      "count_30d": 1077,
       "kev_count": 335,
       "top": [
         {
@@ -67,15 +67,17 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "Workspace",
+          "primary_product": "Onlyoffice",
           "product_family": null,
           "attack_types": [
             "rce",
             "auth"
           ],
           "summary_what": "Mono에서 실행되는 ONLYOFFICE Workspace의 취약한 인증 페이지가 ViewState 데이터 무결성을 검증하지 않아, 인증되지 않은 원격 공격자가 ONLYOFFICE 서비스 계정 권한으로 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "12.9.0"
+          ],
+          "patch_url": "https://barricadecyber.com/onlyoffice-community-server-viewstate-rce/"
         },
         {
           "id": "CVE-2026-145717",
@@ -752,8 +754,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 364,
-      "count_30d": 1574,
+      "count_7d": 369,
+      "count_30d": 1581,
       "kev_count": 316,
       "top": [
         {
@@ -1508,8 +1510,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 467,
-      "count_30d": 2177,
+      "count_7d": 472,
+      "count_30d": 2183,
       "kev_count": 33,
       "top": [
         {
@@ -1990,6 +1992,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-144496",
+          "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.4,
+            "decay": -1.2
+          },
+          "why_now": "CVSS 9.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T16:22:02.737+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.4,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-149519",
           "title": "This vulnerability exists in the UNext Labs due to the coding-lab preview…",
           "score": 8,
@@ -2159,48 +2195,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-149139",
-          "title": "AlchemyCMS 8.4.0 before 8.4.8 contains a stored cross-site scripting…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T08:17:19.517+09:00",
-          "poc_count": 0,
-          "epss": 0.0058,
-          "epss_percentile": 0.49,
-          "cvss": 8.7,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 990,
-      "count_30d": 4890,
+      "count_7d": 1014,
+      "count_30d": 4920,
       "kev_count": 281,
       "top": [
         {
@@ -2271,8 +2273,11 @@
             "auth"
           ],
           "summary_what": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있으며, 심각도는 CVSSv3 최고 9.8입니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "9.0.2.0300",
+            "9.1.2.0"
+          ],
+          "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
         },
         {
           "id": "CVE-2026-142119",
@@ -2299,15 +2304,17 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "Workspace",
+          "primary_product": "Onlyoffice",
           "product_family": null,
           "attack_types": [
             "rce",
             "auth"
           ],
           "summary_what": "Mono에서 실행되는 ONLYOFFICE Workspace의 취약한 인증 페이지가 ViewState 데이터 무결성을 검증하지 않아, 인증되지 않은 원격 공격자가 ONLYOFFICE 서비스 계정 권한으로 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "12.9.0"
+          ],
+          "patch_url": "https://barricadecyber.com/onlyoffice-community-server-viewstate-rce/"
         },
         {
           "id": "CVE-2026-147577",
@@ -2927,8 +2934,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 162,
-      "count_30d": 902,
+      "count_7d": 163,
+      "count_30d": 907,
       "kev_count": 28,
       "top": [
         {
@@ -3635,8 +3642,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 309,
-      "count_30d": 2837,
+      "count_7d": 336,
+      "count_30d": 2893,
       "kev_count": 464,
       "top": [
         {
@@ -4371,8 +4378,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 270,
-      "count_30d": 1269,
+      "count_7d": 275,
+      "count_30d": 1276,
       "kev_count": 14,
       "top": [
         {
@@ -5069,8 +5076,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 200,
-      "count_30d": 924,
+      "count_7d": 206,
+      "count_30d": 933,
       "kev_count": 165,
       "top": [
         {
@@ -5788,8 +5795,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 160,
-      "count_30d": 719,
+      "count_7d": 164,
+      "count_30d": 724,
       "kev_count": 35,
       "top": [
         {
@@ -6071,6 +6078,40 @@
           "product_family": null,
           "attack_types": [
             "injection",
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-143980",
+          "title": "MistServer before 3.13.1 contains a server-side request forgery vulnerability…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T05:20:40.933+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
             "request_forgery"
           ],
           "summary_what": null,
@@ -6454,48 +6495,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-132874",
-          "title": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T08:18:20.9+09:00",
-          "poc_count": 0,
-          "epss": 0.010,
-          "epss_percentile": 0.65,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 422,
-      "count_30d": 2416,
+      "count_7d": 433,
+      "count_30d": 2431,
       "kev_count": 241,
       "top": [
         {
@@ -7267,7 +7274,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 8,
-      "count_30d": 2987,
+      "count_30d": 3033,
       "kev_count": 288,
       "top": [
         {
@@ -7972,6 +7979,50 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-145709",
+          "title": "Heap-based buffer overflow in Windows Fax and Scan Service allows an…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.2
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:24:07.913+09:00",
+          "poc_count": 0,
+          "epss": 0.0041,
+          "epss_percentile": 0.37,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "10.0.14393.9782",
+            "10.0.17763.9623",
+            "10.0.19044.7940",
+            "10.0.19045.7940",
+            "10.0.26100.10185",
+            "10.0.26200.10185",
+            "10.0.28000.3779",
+            "10.0.20348.6016",
+            "10.0.26100.33917"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709"
+        },
+        {
           "id": "CVE-2026-53266",
           "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter…",
           "score": 8,
@@ -8014,49 +8065,6 @@
             "7.0.13"
           ],
           "patch_url": "https://git.kernel.org/stable/c/153ea96c806aea395daba907a4f88480b6ad5093"
-        },
-        {
-          "id": "CVE-2026-122709",
-          "title": "Use after free in Windows Media allows an authorized attacker to elevate…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:19:26.09+09:00",
-          "poc_count": 0,
-          "epss": 0.0037,
-          "epss_percentile": 0.33,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Windows",
-          "product_family": "os",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "10.0.17763.9623",
-            "10.0.19044.7940",
-            "10.0.19045.7940",
-            "10.0.26100.10185",
-            "10.0.26200.10185",
-            "10.0.28000.3779",
-            "10.0.20348.6016",
-            "10.0.26100.33917"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122709"
         }
       ]
     },
@@ -8064,7 +8072,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 0,
-      "count_30d": 619,
+      "count_30d": 633,
       "kev_count": 112,
       "top": [
         {
@@ -9548,8 +9556,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 554,
-      "count_30d": 2351,
+      "count_7d": 557,
+      "count_30d": 2354,
       "kev_count": 26,
       "top": [
         {
@@ -11834,8 +11842,11 @@
             "auth"
           ],
           "summary_what": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있으며, 심각도는 CVSSv3 최고 9.8입니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "9.0.2.0300",
+            "9.1.2.0"
+          ],
+          "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
         },
         {
           "id": "CVE-2026-123890",
@@ -12511,8 +12522,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 49,
-      "count_30d": 135,
+      "count_7d": 50,
+      "count_30d": 136,
       "kev_count": 141,
       "top": [
         {
