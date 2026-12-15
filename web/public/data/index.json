@@ -116,6 +116,75 @@
     "patch_url": "https://www.jetbrains.com/privacy-security/issues-fixed/"
   },
   {
+    "id": "CVE-2026-123903",
+    "title": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있으며, 심각도는 CVSSv3 최고 9.8입니다",
+    "score": 66,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 6.2,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-18",
+    "kev_added_at": "2026-12-15",
+    "published_at": "2026-11-26T20:17:00.283+09:00",
+    "poc_count": 0,
+    "epss": 0.21,
+    "epss_percentile": 0.97,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "VMware vCenter Server",
+    "product_family": "cloud",
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있으며, 심각도는 CVSSv3 최고 9.8입니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2026-142119",
+    "title": "Mono에서 실행되는 ONLYOFFICE Workspace의 취약한 인증 페이지가 ViewState 데이터 무결성을 검증하지 않아, 인증되지…",
+    "score": 62,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 1.8,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-18",
+    "kev_added_at": "2026-12-15",
+    "published_at": "2026-12-07T18:18:45.063+09:00",
+    "poc_count": 0,
+    "epss": 0.059,
+    "epss_percentile": 0.93,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Workspace",
+    "product_family": null,
+    "attack_types": [
+      "rce",
+      "auth"
+    ],
+    "summary_what": "Mono에서 실행되는 ONLYOFFICE Workspace의 취약한 인증 페이지가 ViewState 데이터 무결성을 검증하지 않아, 인증되지 않은 원격 공격자가 ONLYOFFICE 서비스 계정 권한으로 임의 명령을 실행할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
     "id": "CVE-2026-145693",
     "title": "웹 페이지 생성 과정의 입력값 처리 오류로 발생한 교차 사이트 스크립팅 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 스푸핑을 수행할 수…",
     "score": 56,
@@ -3607,77 +3676,5 @@
     "summary_what": null,
     "fix_versions": [],
     "patch_url": null
-  },
-  {
-    "id": "CVE-2026-129245",
-    "title": "GeoServer is an open source server that allows users to share and edit…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 0.0,
-      "ransomware": 0.0,
-      "epss": 6.5,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.2,
-      "decay": -2.1
-    },
-    "why_now": "30일 내 악용 확률 상위 2%",
-    "is_kev": false,
-    "kev_ransomware": false,
-    "kev_due_date": null,
-    "kev_added_at": null,
-    "published_at": "2026-12-09T06:20:15.57+09:00",
-    "poc_count": 0,
-    "epss": 0.22,
-    "epss_percentile": 0.97,
-    "cvss": 9.2,
-    "cvss_version": "4.0",
-    "severity": "CRITICAL",
-    "primary_product": null,
-    "product_family": null,
-    "attack_types": [
-      "rce",
-      "injection",
-      "auth",
-      "info",
-      "request_forgery"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
-  },
-  {
-    "id": "CVE-2026-102489",
-    "title": "Zammad versions 6.3.0 to 6.5.4 are vulnerable a session hijack vulnerability…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 15.0,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -61.2
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-05",
-    "kev_added_at": "2026-10-02",
-    "published_at": "2026-10-01T02:16:40.55+09:00",
-    "poc_count": 0,
-    "epss": 0.50,
-    "epss_percentile": 0.98,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "Zammad",
-    "product_family": "server",
-    "attack_types": [
-      "auth"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": "https://community.zammad.org/t/take-care-local-privilege-escalation-cve-2026-102490-is-reported-as-being-actively-exploited/21297/2"
   }
 ]

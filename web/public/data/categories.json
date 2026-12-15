@@ -3,9 +3,9 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 287,
-      "count_30d": 1065,
-      "kev_count": 334,
+      "count_7d": 294,
+      "count_30d": 1072,
+      "kev_count": 335,
       "top": [
         {
           "id": "CVE-2026-142748",
@@ -41,6 +41,41 @@
           "summary_what": " .NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        },
+        {
+          "id": "CVE-2026-142119",
+          "title": "Mono에서 실행되는 ONLYOFFICE Workspace의 취약한 인증 페이지가 ViewState 데이터 무결성을 검증하지 않아, 인증되지…",
+          "score": 62,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 1.8,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-18",
+          "kev_added_at": "2026-12-15",
+          "published_at": "2026-12-07T18:18:45.063+09:00",
+          "poc_count": 0,
+          "epss": 0.059,
+          "epss_percentile": 0.93,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Workspace",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "auth"
+          ],
+          "summary_what": "Mono에서 실행되는 ONLYOFFICE Workspace의 취약한 인증 페이지가 ViewState 데이터 무결성을 검증하지 않아, 인증되지 않은 원격 공격자가 ONLYOFFICE 서비스 계정 권한으로 임의 명령을 실행할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-145717",
@@ -711,52 +746,14 @@
             "10.0.26100.33650"
           ],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96951"
-        },
-        {
-          "id": "CVE-2026-0322",
-          "title": "A remote code execution (RCE) vulnerability in the management interface of Palo…",
-          "score": 14,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.2,
-            "decay": -43.8
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-17",
-          "kev_added_at": "2026-10-14",
-          "published_at": "2026-10-15T03:17:07.743+09:00",
-          "poc_count": 0,
-          "epss": 0.024,
-          "epss_percentile": 0.84,
-          "cvss": 7.2,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Palo Alto PAN-OS",
-          "product_family": "network",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "10.2.0",
-            "12.2.4"
-          ],
-          "patch_url": "https://security.paloaltonetworks.com/CVE-2026-0322"
         }
       ]
     },
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 354,
-      "count_30d": 1562,
+      "count_7d": 361,
+      "count_30d": 1569,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1508,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 412,
-      "count_30d": 2121,
+      "count_7d": 466,
+      "count_30d": 2175,
       "kev_count": 33,
       "top": [
         {
@@ -2202,9 +2199,9 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 937,
-      "count_30d": 4820,
-      "kev_count": 279,
+      "count_7d": 975,
+      "count_30d": 4866,
+      "kev_count": 281,
       "top": [
         {
           "id": "CVE-2026-136858",
@@ -2242,6 +2239,75 @@
             "2026.2.3"
           ],
           "patch_url": "https://www.jetbrains.com/privacy-security/issues-fixed/"
+        },
+        {
+          "id": "CVE-2026-123903",
+          "title": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있으며, 심각도는 CVSSv3 최고 9.8입니다",
+          "score": 66,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 6.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-18",
+          "kev_added_at": "2026-12-15",
+          "published_at": "2026-11-26T20:17:00.283+09:00",
+          "poc_count": 0,
+          "epss": 0.21,
+          "epss_percentile": 0.97,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "VMware vCenter Server",
+          "product_family": "cloud",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있으며, 심각도는 CVSSv3 최고 9.8입니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-142119",
+          "title": "Mono에서 실행되는 ONLYOFFICE Workspace의 취약한 인증 페이지가 ViewState 데이터 무결성을 검증하지 않아, 인증되지…",
+          "score": 62,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 1.8,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-18",
+          "kev_added_at": "2026-12-15",
+          "published_at": "2026-12-07T18:18:45.063+09:00",
+          "poc_count": 0,
+          "epss": 0.059,
+          "epss_percentile": 0.93,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Workspace",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "auth"
+          ],
+          "summary_what": "Mono에서 실행되는 ONLYOFFICE Workspace의 취약한 인증 페이지가 ViewState 데이터 무결성을 검증하지 않아, 인증되지 않은 원격 공격자가 ONLYOFFICE 서비스 계정 권한으로 임의 명령을 실행할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-147577",
@@ -2855,88 +2921,14 @@
             "17.5"
           ],
           "patch_url": "https://support.apple.com/en-us/120896"
-        },
-        {
-          "id": "CVE-2026-104935",
-          "title": "인증 우회 취약점으로 원격 비인증 공격자가 임의 명령을 실행할 수 있습니다",
-          "score": 21,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 27.9,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -66.0
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-16",
-          "kev_added_at": "2026-10-13",
-          "published_at": "2026-10-14T01:17:11.64+09:00",
-          "poc_count": 0,
-          "epss": 0.93,
-          "epss_percentile": 0.999,
-          "cvss": 8.6,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Ivanti Connect Secure",
-          "product_family": "network",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "인증 우회 취약점으로 원격 비인증 공격자가 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [
-            "25.1.1.2",
-            "25.1.3.0"
-          ],
-          "patch_url": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935"
-        },
-        {
-          "id": "CVE-2026-105133",
-          "title": "API의 인증 처리 취약점으로 원격 공격자가 인증을 우회할 수 있으며, 공개된 공격 방법이 있습니다",
-          "score": 20,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 25.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.3,
-            "decay": -62.9
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-17",
-          "kev_added_at": "2026-10-14",
-          "published_at": "2026-10-04T16:16:33.087+09:00",
-          "poc_count": 0,
-          "epss": 0.84,
-          "epss_percentile": 0.998,
-          "cvss": 7.3,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "AhsayCBS",
-          "product_family": "server",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "API의 인증 처리 취약점으로 원격 공격자가 인증을 우회할 수 있으며, 공개된 공격 방법이 있습니다.",
-          "fix_versions": [
-            "9.15.2.70",
-            "10.3.4.45"
-          ],
-          "patch_url": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update"
         }
       ]
     },
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 154,
-      "count_30d": 893,
+      "count_7d": 160,
+      "count_30d": 900,
       "kev_count": 28,
       "top": [
         {
@@ -3644,8 +3636,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 278,
-      "count_30d": 2798,
+      "count_7d": 298,
+      "count_30d": 2824,
       "kev_count": 464,
       "top": [
         {
@@ -4380,8 +4372,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 241,
-      "count_30d": 1239,
+      "count_7d": 257,
+      "count_30d": 1255,
       "kev_count": 14,
       "top": [
         {
@@ -4698,6 +4690,108 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-19850",
+          "title": "Loop with Unreachable Exit Condition ('Infinite Loop') vulnerability in RTI…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T01:19:09.747+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-18475",
+          "title": "Uncontrolled Resource Consumption, Allocation of Resources Without Limits or…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T01:19:09.223+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-128848",
+          "title": "Uncontrolled Resource Consumption vulnerability in RTI Connext Professional…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T01:18:05.373+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-147147",
           "title": "In Eclipse Serializer versions 1.0.0 through 4.3.0, deserializing data with…",
           "score": 9,
@@ -4790,6 +4884,40 @@
           "epss_percentile": 0.63,
           "cvss": 8.7,
           "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-133434",
+          "title": "A flaw was found in Keycloak",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T01:18:08.92+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.1,
+          "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
@@ -4936,152 +5064,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-148633",
-          "title": "In Eclipse Implementation of JAXB Fast Infoset…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T00:18:58.807+09:00",
-          "poc_count": 0,
-          "epss": 0.0077,
-          "epss_percentile": 0.57,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory",
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-138716",
-          "title": "A stack-based buffer overflow vulnerability in the POP3 protocol parser used by…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -2.6
-          },
-          "why_now": "CVSS 10.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-03T02:17:27.237+09:00",
-          "poc_count": 0,
-          "epss": 0.015,
-          "epss_percentile": 0.76,
-          "cvss": 10.0,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory",
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-130204",
-          "title": "Null pointer dereference in Microsoft Office Excel allows an unauthorized…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:41.39+09:00",
-          "poc_count": 0,
-          "epss": 0.0084,
-          "epss_percentile": 0.59,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-130183",
-          "title": "Null pointer dereference in Microsoft Office Excel allows an unauthorized…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:25.897+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 195,
-      "count_30d": 918,
+      "count_7d": 199,
+      "count_30d": 923,
       "kev_count": 165,
       "top": [
         {
@@ -5799,8 +5789,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 157,
-      "count_30d": 714,
+      "count_7d": 160,
+      "count_30d": 718,
       "kev_count": 35,
       "top": [
         {
@@ -6505,8 +6495,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 380,
-      "count_30d": 2359,
+      "count_7d": 409,
+      "count_30d": 2394,
       "kev_count": 241,
       "top": [
         {
@@ -7278,7 +7268,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 8,
-      "count_30d": 2973,
+      "count_30d": 2979,
       "kev_count": 288,
       "top": [
         {
@@ -8070,7 +8060,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 0,
-      "count_30d": 578,
+      "count_30d": 601,
       "kev_count": 112,
       "top": [
         {
@@ -9554,8 +9544,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 489,
-      "count_30d": 2286,
+      "count_7d": 552,
+      "count_30d": 2349,
       "kev_count": 26,
       "top": [
         {
@@ -10311,7 +10301,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 41,
+      "count_30d": 49,
       "kev_count": 168,
       "top": [
         {
@@ -11806,9 +11796,43 @@
       "key": "cloud",
       "label": "클라우드·가상화",
       "count_7d": 0,
-      "count_30d": 1,
-      "kev_count": 19,
+      "count_30d": 2,
+      "kev_count": 20,
       "top": [
+        {
+          "id": "CVE-2026-123903",
+          "title": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있으며, 심각도는 CVSSv3 최고 9.8입니다",
+          "score": 66,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 6.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-18",
+          "kev_added_at": "2026-12-15",
+          "published_at": "2026-11-26T20:17:00.283+09:00",
+          "poc_count": 0,
+          "epss": 0.21,
+          "epss_percentile": 0.97,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "VMware vCenter Server",
+          "product_family": "cloud",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있으며, 심각도는 CVSSv3 최고 9.8입니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
         {
           "id": "CVE-2026-123890",
           "title": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있습니다",
@@ -12477,40 +12501,6 @@
             "4.17.0"
           ],
           "patch_url": "https://xenbits.xenproject.org/xsa/advisory-472.html"
-        },
-        {
-          "id": "CVE-2025-1713",
-          "title": "When setting up interrupt remapping for legacy PCI(-X) devices,\nincluding…",
-          "score": 0,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -7.8
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2025-07-17T23:15:30.527+09:00",
-          "poc_count": 0,
-          "epss": 0.0093,
-          "epss_percentile": 0.62,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Xen",
-          "product_family": "cloud",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://xenbits.xenproject.org/xsa/advisory-467.html"
         }
       ]
     },
@@ -13907,7 +13897,7 @@
       "key": "desktop",
       "label": "업무용·데스크톱 앱",
       "count_7d": 0,
-      "count_30d": 53,
+      "count_30d": 55,
       "kev_count": 70,
       "top": [
         {
