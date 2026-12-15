@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 324,
-      "count_30d": 1025,
+      "count_7d": 334,
+      "count_30d": 1035,
       "kev_count": 334,
       "top": [
         {
@@ -755,8 +755,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 416,
-      "count_30d": 1511,
+      "count_7d": 425,
+      "count_30d": 1520,
       "kev_count": 316,
       "top": [
         {
@@ -1511,8 +1511,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 445,
-      "count_30d": 2075,
+      "count_7d": 449,
+      "count_30d": 2079,
       "kev_count": 33,
       "top": [
         {
@@ -2202,8 +2202,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1102,
-      "count_30d": 4682,
+      "count_7d": 1158,
+      "count_30d": 4738,
       "kev_count": 279,
       "top": [
         {
@@ -2935,8 +2935,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 209,
-      "count_30d": 865,
+      "count_7d": 220,
+      "count_30d": 876,
       "kev_count": 28,
       "top": [
         {
@@ -3076,6 +3076,40 @@
           "epss": 0.0076,
           "epss_percentile": 0.57,
           "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-151906",
+          "title": "BaaRai ARTEX before 0.7.2 fails to bind stored HTTP custom-tool secret headers…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:19:24.253+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -3603,48 +3637,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-115991",
-          "title": "Exposure of sensitive information in the content lock-check endpoints (PUT…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.2,
-            "decay": -1.8
-          },
-          "why_now": "CVSS 9.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-05T05:19:13.98+09:00",
-          "poc_count": 0,
-          "epss": 0.0061,
-          "epss_percentile": 0.50,
-          "cvss": 9.2,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 1445,
-      "count_30d": 2720,
+      "count_7d": 1511,
+      "count_30d": 2786,
       "kev_count": 464,
       "top": [
         {
@@ -4379,8 +4379,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 332,
-      "count_30d": 1215,
+      "count_7d": 344,
+      "count_30d": 1227,
       "kev_count": 14,
       "top": [
         {
@@ -4451,6 +4451,40 @@
             "dos",
             "path",
             "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-151760",
+          "title": "Kemal is a web framework for Crystal",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T08:18:04.2+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -5037,48 +5071,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-150796",
-          "title": "A vulnerability was determined in nfdump up to 1.7.10",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-14T16:18:59.367+09:00",
-          "poc_count": 0,
-          "epss": 0.0081,
-          "epss_percentile": 0.58,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 241,
-      "count_30d": 905,
+      "count_7d": 246,
+      "count_30d": 910,
       "kev_count": 165,
       "top": [
         {
@@ -5622,6 +5622,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-151915",
+          "title": "BaaRai ARTEX before 0.7.1 contains a TOCTOU symlink-following vulnerability in…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:19:25.87+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-132473",
+          "title": "A path handling issue was addressed with improved validation",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:33.18+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-150339",
           "title": "Incus incusd before 7.7.0 lets users confined to restricted projects reach the…",
           "score": 10,
@@ -5722,84 +5790,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-86037",
-          "title": "Receipt Wrangler is an application for managing receipts",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T07:18:24.79+09:00",
-          "poc_count": 0,
-          "epss": 0.010,
-          "epss_percentile": 0.65,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection",
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-142383",
-          "title": "An improper limitation of a pathname to a restricted directory ('path…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.9
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T07:17:45.913+09:00",
-          "poc_count": 0,
-          "epss": 0.023,
-          "epss_percentile": 0.83,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 191,
-      "count_30d": 697,
+      "count_7d": 202,
+      "count_30d": 708,
       "kev_count": 35,
       "top": [
         {
@@ -6502,8 +6500,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 687,
-      "count_30d": 2325,
+      "count_7d": 731,
+      "count_30d": 2369,
       "kev_count": 241,
       "top": [
         {
@@ -7274,8 +7272,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 133,
-      "count_30d": 2959,
+      "count_7d": 138,
+      "count_30d": 2964,
       "kev_count": 288,
       "top": [
         {
@@ -7860,6 +7858,50 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-145312",
+          "title": "Double free in Windows Fax Compose Form allows an unauthorized attacker to…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:23:57.79+09:00",
+          "poc_count": 0,
+          "epss": 0.0056,
+          "epss_percentile": 0.48,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "10.0.14393.9782",
+            "10.0.17763.9623",
+            "10.0.19044.7940",
+            "10.0.19045.7940",
+            "10.0.26100.10185",
+            "10.0.26200.10185",
+            "10.0.28000.3779",
+            "10.0.20348.6016",
+            "10.0.26100.33917"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145312"
+        },
+        {
           "id": "CVE-2026-143156",
           "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nxprtrdma…",
           "score": 8,
@@ -8005,46 +8047,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-143786",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-07T11:18:52.29+09:00",
-          "poc_count": 0,
-          "epss": 0.0061,
-          "epss_percentile": 0.50,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "browser",
       "label": "브라우저",
-      "count_7d": 327,
-      "count_30d": 538,
+      "count_7d": 367,
+      "count_30d": 578,
       "kev_count": 112,
       "top": [
         {
@@ -10282,8 +10292,8 @@
     {
       "key": "server",
       "label": "서버·DB·미들웨어",
-      "count_7d": 17,
-      "count_30d": 20,
+      "count_7d": 21,
+      "count_30d": 24,
       "kev_count": 168,
       "top": [
         {
@@ -12486,8 +12496,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 36,
-      "count_30d": 121,
+      "count_7d": 45,
+      "count_30d": 130,
       "kev_count": 141,
       "top": [
         {
@@ -13112,6 +13122,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-112927",
+          "title": "The NET_CMSG_NXTHDR() macro in include/zephyr/net/net_ip.h advances to the next…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T08:17:47.397+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-128050",
           "title": "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is…",
           "score": 8,
@@ -13140,40 +13184,6 @@
           "product_family": "ics_iot",
           "attack_types": [
             "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-126927",
-          "title": "Dynon SkyView includes a privileged local command service that executes…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 7.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T03:22:10.3+09:00",
-          "poc_count": 0,
-          "epss": 0.0024,
-          "epss_percentile": 0.16,
-          "cvss": 7.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
           ],
           "summary_what": null,
           "fix_versions": [],
