@@ -1,5 +1,121 @@
 [
   {
+    "id": "CVE-2025-29927",
+    "title": "미들웨어에서 권한 검사를 수행하는 Next.js 애플리케이션에서 권한 검사를 우회할 수 있습니다",
+    "score": 89,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 29.8,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2025-03-22T00:15:42.66+09:00",
+    "poc_count": 0,
+    "epss": 0.99,
+    "epss_percentile": 1.000,
+    "cvss": 9.1,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Next.js",
+    "product_family": "dev",
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "미들웨어에서 권한 검사를 수행하는 Next.js 애플리케이션에서 권한 검사를 우회할 수 있습니다.",
+    "fix_versions": [
+      "12.3.5",
+      "13.5.9",
+      "14.2.25",
+      "15.2.3"
+    ],
+    "patch_url": "https://github.com/vercel/next.js/commit/52a078da3884efe6501613c7834a3d02a91676d2"
+  },
+  {
+    "id": "CVE-2022-0342",
+    "title": "CGI 프로그램의 인증 우회 취약점으로 공격자가 웹 인증을 우회해 장치의 관리자 권한을 얻을 수 있습니다",
+    "score": 88,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 28.5,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2022-03-28T22:15:07.747+09:00",
+    "poc_count": 0,
+    "epss": 0.95,
+    "epss_percentile": 0.999,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "USG40 Firmware",
+    "product_family": "ics_iot",
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "CGI 프로그램의 인증 우회 취약점으로 공격자가 웹 인증을 우회해 장치의 관리자 권한을 얻을 수 있습니다.",
+    "fix_versions": [
+      "4.71"
+    ],
+    "patch_url": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml"
+  },
+  {
+    "id": "CVE-2025-4123",
+    "title": "클라이언트 경로 탐색과 오픈 리다이렉트가 결합된 XSS 취약점으로, 공격자는 사용자를 악성 플러그인 사이트로 유도해 임의 JavaScript를…",
+    "score": 85,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 29.2,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 6.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-30",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2025-05-22T17:15:52.72+09:00",
+    "poc_count": 0,
+    "epss": 0.97,
+    "epss_percentile": 0.999,
+    "cvss": 6.1,
+    "cvss_version": "3.1",
+    "severity": "MEDIUM",
+    "primary_product": "Grafana",
+    "product_family": null,
+    "attack_types": [
+      "xss"
+    ],
+    "summary_what": "클라이언트 경로 탐색과 오픈 리다이렉트가 결합된 XSS 취약점으로, 공격자는 사용자를 악성 플러그인 사이트로 유도해 임의 JavaScript를 실행할 수 있으며 Image Renderer 플러그인이 설치된 경우 전체 읽기 SSRF도 가능할 수 있습니다.",
+    "fix_versions": [
+      "10.4.18",
+      "11.2.9",
+      "11.3.6",
+      "11.4.4",
+      "11.5.4",
+      "11.6.1"
+    ],
+    "patch_url": "https://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/"
+  },
+  {
     "id": "CVE-2026-142748",
     "title": ".NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다",
     "score": 85,
@@ -230,6 +346,571 @@
     "patch_url": "https://barricadecyber.com/onlyoffice-community-server-viewstate-rce/"
   },
   {
+    "id": "CVE-2026-142383",
+    "title": "경로 탐색 취약점으로 원격 비인증 공격자가 인증을 우회하고 관리자 권한으로 요청을 실행할 수 있습니다",
+    "score": 61,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.7,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2026-12-10T07:17:45.913+09:00",
+    "poc_count": 0,
+    "epss": 0.025,
+    "epss_percentile": 0.85,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "FortiWeb",
+    "product_family": null,
+    "attack_types": [
+      "path"
+    ],
+    "summary_what": "경로 탐색 취약점으로 원격 비인증 공격자가 인증을 우회하고 관리자 권한으로 요청을 실행할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2024-38474",
+    "title": "mod_rewrite의 대체 인코딩 취약점으로 공격자가 설정상 허용된 디렉터리의 스크립트를 실행하거나 CGI 전용 스크립트 내용을 노출할 수…",
+    "score": 61,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.7,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2024-07-02T04:15:04.76+09:00",
+    "poc_count": 0,
+    "epss": 0.025,
+    "epss_percentile": 0.85,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Apache HTTP Server",
+    "product_family": "server",
+    "attack_types": [
+      "other"
+    ],
+    "summary_what": "mod_rewrite의 대체 인코딩 취약점으로 공격자가 설정상 허용된 디렉터리의 스크립트를 실행하거나 CGI 전용 스크립트 내용을 노출할 수 있습니다.",
+    "fix_versions": [
+      "2.4.60"
+    ],
+    "patch_url": "https://httpd.apache.org/security/vulnerabilities_24.html"
+  },
+  {
+    "id": "CVE-2025-46337",
+    "title": "PostgreSQL에서 사용자 제공 데이터로 pg_insert_id()를 호출할 때 쿼리 매개변수의 이스케이프가 부적절하면 공격자가 임의의…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.2,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 10.0,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2025-05-02T03:15:57.51+09:00",
+    "poc_count": 0,
+    "epss": 0.0077,
+    "epss_percentile": 0.57,
+    "cvss": 10.0,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "ADOdb",
+    "product_family": null,
+    "attack_types": [
+      "injection"
+    ],
+    "summary_what": "PostgreSQL에서 사용자 제공 데이터로 pg_insert_id()를 호출할 때 쿼리 매개변수의 이스케이프가 부적절하면 공격자가 임의의 SQL 문을 실행할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2026-120017",
+    "title": "특정 구성에서 인증 어설션 검증이 불충분해 인증되지 않은 공격자가 인증을 우회하고 임의 사용자, 권한 있는 계정까지 가장해 시스템을 장악할 수…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 10.0,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2026-11-10T10:17:16.803+09:00",
+    "poc_count": 0,
+    "epss": 0.0044,
+    "epss_percentile": 0.39,
+    "cvss": 10.0,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "NetWeaver AS ABAP and ABAP Platform",
+    "product_family": null,
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "특정 구성에서 인증 어설션 검증이 불충분해 인증되지 않은 공격자가 인증을 우회하고 임의 사용자, 권한 있는 계정까지 가장해 시스템을 장악할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2026-131524",
+    "title": "VPN 웹 서버의 내부 버퍼 처리 오류로 인증되지 않은 원격 공격자가 서비스 거부를 일으키거나 루트 권한으로 임의 코드를 실행해 장치를 완전히…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 10.0,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2026-12-17T02:17:53.093+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 10.0,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) ",
+    "product_family": null,
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": "VPN 웹 서버의 내부 버퍼 처리 오류로 인증되지 않은 원격 공격자가 서비스 거부를 일으키거나 루트 권한으로 임의 코드를 실행해 장치를 완전히 장악할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2024-3157",
+    "title": "Google Chrome의 Compositing에서 범위를 벗어난 메모리 접근 취약점으로, GPU 프로세스를 장악한 원격 공격자가 특정 UI…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.3,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.6,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-30",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2024-04-11T04:15:49.623+09:00",
+    "poc_count": 0,
+    "epss": 0.0086,
+    "epss_percentile": 0.60,
+    "cvss": 9.6,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Chrome",
+    "product_family": "browser",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": "Google Chrome의 Compositing에서 범위를 벗어난 메모리 접근 취약점으로, GPU 프로세스를 장악한 원격 공격자가 특정 UI 동작을 통해 샌드박스를 탈출할 수 있습니다.",
+    "fix_versions": [
+      "123.0.6312.122"
+    ],
+    "patch_url": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html"
+  },
+  {
+    "id": "CVE-2026-58073",
+    "title": "인증되지 않은 공격자가 관리 대상 에이전트를 사칭해 해당 에이전트의 자격 증명을 얻을 수 있는 취약점입니다",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2026-08-05T02:16:56.93+09:00",
+    "poc_count": 0,
+    "epss": 0.0032,
+    "epss_percentile": 0.26,
+    "cvss": 9.5,
+    "cvss_version": "4.0",
+    "severity": "CRITICAL",
+    "primary_product": "Service Provider Console",
+    "product_family": null,
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "인증되지 않은 공격자가 관리 대상 에이전트를 사칭해 해당 에이전트의 자격 증명을 얻을 수 있는 취약점입니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2026-41225",
+    "title": "iControl REST 취약점으로, Manager 이상 권한을 가진 인증된 공격자가 설정 객체를 만들어 임의 명령을 실행할 수 있습니다",
+    "score": 59,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2026-05-14T01:16:44.777+09:00",
+    "poc_count": 0,
+    "epss": 0.0037,
+    "epss_percentile": 0.32,
+    "cvss": 9.1,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "F5 BIG-IP",
+    "product_family": "network",
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "iControl REST 취약점으로, Manager 이상 권한을 가진 인증된 공격자가 설정 객체를 만들어 임의 명령을 실행할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": "https://my.f5.com/manage/s/article/K000160916"
+  },
+  {
+    "id": "CVE-2026-86934",
+    "title": "확장 권한 헤더가 포함된 요청으로 XML 웹 게시 인터페이스에 접근해 비활성화된 설정을 우회할 수 있는 권한 우회 취약점입니다",
+    "score": 59,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2026-09-24T03:17:09.847+09:00",
+    "poc_count": 0,
+    "epss": 0.0032,
+    "epss_percentile": 0.26,
+    "cvss": 9.1,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Filemaker Server",
+    "product_family": null,
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "확장 권한 헤더가 포함된 요청으로 XML 웹 게시 인터페이스에 접근해 비활성화된 설정을 우회할 수 있는 권한 우회 취약점입니다.",
+    "fix_versions": [
+      "26.0.3"
+    ],
+    "patch_url": "https://support.claris.com/s/answerview?anum=000049217&language=en_US"
+  },
+  {
+    "id": "CVE-2026-58072",
+    "title": "Veeam Service Provider Console의 취약점으로 관리 서버에 임의 파일을 쓸 수 있으며, 원격 코드 실행으로 이어질 수…",
+    "score": 59,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.0,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2026-08-05T02:16:56.633+09:00",
+    "poc_count": 0,
+    "epss": 0.0047,
+    "epss_percentile": 0.42,
+    "cvss": 9.0,
+    "cvss_version": "4.0",
+    "severity": "CRITICAL",
+    "primary_product": "Service Provider Console",
+    "product_family": null,
+    "attack_types": [
+      "path"
+    ],
+    "summary_what": "Veeam Service Provider Console의 취약점으로 관리 서버에 임의 파일을 쓸 수 있으며, 원격 코드 실행으로 이어질 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2024-37152",
+    "title": "인증 없이 민감한 설정에 접근할 수 있는 취약점으로, 비밀번호 패턴을 노출할 수 있습니다",
+    "score": 58,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.7,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 7.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2024-06-07T01:15:13.19+09:00",
+    "poc_count": 0,
+    "epss": 0.023,
+    "epss_percentile": 0.84,
+    "cvss": 7.5,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Argo Cd",
+    "product_family": null,
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "인증 없이 민감한 설정에 접근할 수 있는 취약점으로, 비밀번호 패턴을 노출할 수 있습니다.",
+    "fix_versions": [
+      "2.9.17",
+      "2.10.12",
+      "2.11.3"
+    ],
+    "patch_url": "https://github.com/argoproj/argo-cd/commit/256d90178b11b04bc8174d08d7b663a2a7b1771b"
+  },
+  {
+    "id": "CVE-2022-26771",
+    "title": "A memory corruption issue was addressed with improved state management",
+    "score": 58,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.3,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 7.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2022-05-27T05:15:09.93+09:00",
+    "poc_count": 0,
+    "epss": 0.011,
+    "epss_percentile": 0.67,
+    "cvss": 7.8,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "iOS·iPadOS",
+    "product_family": "mobile",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "15.5"
+    ],
+    "patch_url": "https://support.apple.com/en-us/HT213253"
+  },
+  {
+    "id": "CVE-2022-32793",
+    "title": "Multiple out-of-bounds write issues were addressed with improved bounds checking",
+    "score": 58,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.4,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 7.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2022-08-25T05:15:08.627+09:00",
+    "poc_count": 0,
+    "epss": 0.012,
+    "epss_percentile": 0.69,
+    "cvss": 7.5,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "iOS·iPadOS",
+    "product_family": "mobile",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "15.6"
+    ],
+    "patch_url": "https://support.apple.com/en-us/HT213340"
+  },
+  {
+    "id": "CVE-2025-4388",
+    "title": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal…",
+    "score": 57,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 1.2,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 6.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2025-05-07T03:15:39+09:00",
+    "poc_count": 0,
+    "epss": 0.039,
+    "epss_percentile": 0.90,
+    "cvss": 6.1,
+    "cvss_version": "3.1",
+    "severity": "MEDIUM",
+    "primary_product": "Digital Experience Platform",
+    "product_family": null,
+    "attack_types": [
+      "xss"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "2024.Q1.13",
+      "2024.q4.6"
+    ],
+    "patch_url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388"
+  },
+  {
+    "id": "CVE-2025-54249",
+    "title": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a…",
+    "score": 57,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.7,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 6.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-30",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2025-09-10T02:15:58.663+09:00",
+    "poc_count": 0,
+    "epss": 0.022,
+    "epss_percentile": 0.83,
+    "cvss": 6.5,
+    "cvss_version": "3.1",
+    "severity": "MEDIUM",
+    "primary_product": "Experience Manager",
+    "product_family": null,
+    "attack_types": [
+      "request_forgery"
+    ],
+    "summary_what": null,
+    "fix_versions": [],
+    "patch_url": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html"
+  },
+  {
+    "id": "CVE-2023-45648",
+    "title": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1…",
+    "score": 57,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 1.8,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 5.3,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2023-10-11T04:15:09.69+09:00",
+    "poc_count": 0,
+    "epss": 0.059,
+    "epss_percentile": 0.93,
+    "cvss": 5.3,
+    "cvss_version": "3.1",
+    "severity": "MEDIUM",
+    "primary_product": "Apache Tomcat",
+    "product_family": "server",
+    "attack_types": [
+      "other"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "8.5.94",
+      "9.0.81",
+      "10.1.14"
+    ],
+    "patch_url": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp"
+  },
+  {
     "id": "CVE-2026-145693",
     "title": "웹 페이지 생성 과정의 입력값 처리 오류로 발생한 교차 사이트 스크립팅 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 스푸핑을 수행할 수…",
     "score": 57,
@@ -262,6 +943,76 @@
     "summary_what": "웹 페이지 생성 과정의 입력값 처리 오류로 발생한 교차 사이트 스크립팅 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 스푸핑을 수행할 수 있습니다.",
     "fix_versions": [],
     "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+  },
+  {
+    "id": "CVE-2024-25608",
+    "title": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older…",
+    "score": 56,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.3,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 6.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-30",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2024-02-20T19:15:08.53+09:00",
+    "poc_count": 0,
+    "epss": 0.0097,
+    "epss_percentile": 0.63,
+    "cvss": 6.1,
+    "cvss_version": "3.1",
+    "severity": "MEDIUM",
+    "primary_product": "Digital Experience Platform",
+    "product_family": null,
+    "attack_types": [
+      "other"
+    ],
+    "summary_what": null,
+    "fix_versions": [
+      "7.2"
+    ],
+    "patch_url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608"
+  },
+  {
+    "id": "CVE-2025-4576",
+    "title": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal…",
+    "score": 56,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.2,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 6.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2025-08-09T01:15:27.463+09:00",
+    "poc_count": 0,
+    "epss": 0.0065,
+    "epss_percentile": 0.52,
+    "cvss": 6.1,
+    "cvss_version": "3.1",
+    "severity": "MEDIUM",
+    "primary_product": "Digital Experience Platform",
+    "product_family": null,
+    "attack_types": [
+      "xss"
+    ],
+    "summary_what": null,
+    "fix_versions": [],
+    "patch_url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576"
   },
   {
     "id": "CVE-2026-145717",
@@ -2904,786 +3655,5 @@
     "summary_what": "메시지 발신 출처 검증이 미흡해 공격자가 조건에 따라 어플라이언스에서 파일 작업을 수행할 수 있습니다.",
     "fix_versions": [],
     "patch_url": "https://www.beyondtrust.com/blog/entry/bt26-05"
-  },
-  {
-    "id": "CVE-2015-3306",
-    "title": "ProFTPD의 mod_copy 모듈 취약점으로 원격 공격자가 임의 파일을 읽거나 쓸 수 있습니다",
-    "score": 18,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 29.8,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 10.0,
-      "decay": -71.6
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-11",
-    "kev_added_at": "2026-10-08",
-    "published_at": "2015-05-19T00:59:10.743+09:00",
-    "poc_count": 0,
-    "epss": 0.99,
-    "epss_percentile": 1.000,
-    "cvss": 10.0,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "Fedora",
-    "product_family": "os",
-    "attack_types": [
-      "auth"
-    ],
-    "summary_what": "ProFTPD의 mod_copy 모듈 취약점으로 원격 공격자가 임의 파일을 읽거나 쓸 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
-  },
-  {
-    "id": "CVE-2026-114625",
-    "title": "인증된 사용자가 운영자 권한을 얻어 내부 전용 기능에 접근하고 VCO 호스트와 관리 데이터의 기밀성·무결성·가용성을 침해할 수 있습니다",
-    "score": 18,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 2.7,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.9,
-      "decay": -44.6
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-26",
-    "kev_added_at": "2026-10-23",
-    "published_at": "2026-10-23T06:17:16.87+09:00",
-    "poc_count": 0,
-    "epss": 0.090,
-    "epss_percentile": 0.95,
-    "cvss": 9.9,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "VeloCloud Orchestrator",
-    "product_family": "network",
-    "attack_types": [
-      "injection"
-    ],
-    "summary_what": "인증된 사용자가 운영자 권한을 얻어 내부 전용 기능에 접근하고 VCO 호스트와 관리 데이터의 기밀성·무결성·가용성을 침해할 수 있습니다.",
-    "fix_versions": [
-      "5.2.3.18",
-      "6.1.3.10",
-      "6.4.2.12"
-    ],
-    "patch_url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24838-security-advisory-0199"
-  },
-  {
-    "id": "CVE-2026-96656",
-    "title": "Plex Media Server before 1.43.3.10861 allows an admin user to write arbitrary…",
-    "score": 18,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 9.1,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 7.2,
-      "decay": -48.6
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-23",
-    "kev_added_at": "2026-10-20",
-    "published_at": "2026-09-24T02:17:23.84+09:00",
-    "poc_count": 0,
-    "epss": 0.30,
-    "epss_percentile": 0.98,
-    "cvss": 7.2,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Plex Media Server",
-    "product_family": "server",
-    "attack_types": [
-      "path"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "1.43.3.10861"
-    ],
-    "patch_url": "https://forums.plex.tv/t/plex-media-server/30447/711"
-  },
-  {
-    "id": "CVE-2015-5477",
-    "title": "TKEY 질의 처리 중 REQUIRE 어설션 실패로 BIND 데몬이 종료되어 원격 서비스 거부가 발생할 수 있습니다",
-    "score": 18,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 29.9,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 7.5,
-      "decay": -69.6
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-11",
-    "kev_added_at": "2026-10-08",
-    "published_at": "2015-07-29T23:59:05.397+09:00",
-    "poc_count": 0,
-    "epss": 1.00,
-    "epss_percentile": 1.000,
-    "cvss": 7.5,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Juniper Junos OS",
-    "product_family": "network",
-    "attack_types": [
-      "dos"
-    ],
-    "summary_what": "TKEY 질의 처리 중 REQUIRE 어설션 실패로 BIND 데몬이 종료되어 원격 서비스 거부가 발생할 수 있습니다.",
-    "fix_versions": [
-      "12.1",
-      "13.2"
-    ],
-    "patch_url": "http://kb.juniper.net/InfoCenter/index?page=content&id=JSA10718"
-  },
-  {
-    "id": "CVE-2016-3081",
-    "title": "동적 메서드 호출이 활성화된 Apache Struts에서 연쇄 표현식 관련 취약점으로 원격 공격자가 임의 코드를 실행할 수 있습니다",
-    "score": 18,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 29.1,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.1,
-      "decay": -69.5
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-11",
-    "kev_added_at": "2026-10-08",
-    "published_at": "2016-04-26T23:59:02.207+09:00",
-    "poc_count": 0,
-    "epss": 0.97,
-    "epss_percentile": 0.999,
-    "cvss": 8.1,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Apache Struts",
-    "product_family": "dev",
-    "attack_types": [
-      "rce",
-      "injection"
-    ],
-    "summary_what": "동적 메서드 호출이 활성화된 Apache Struts에서 연쇄 표현식 관련 취약점으로 원격 공격자가 임의 코드를 실행할 수 있습니다.",
-    "fix_versions": [
-      "2.3.20.3",
-      "2.3.24.3",
-      "2.3.28.1"
-    ],
-    "patch_url": "http://www.oracle.com/technetwork/security-advisory/cpujul2016-2881720.html"
-  },
-  {
-    "id": "CVE-2021-3199",
-    "title": "Directory traversal with remote code execution can occur in /upload in…",
-    "score": 18,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 26.6,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -68.9
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-11",
-    "kev_added_at": "2026-10-08",
-    "published_at": "2021-01-27T03:16:28.507+09:00",
-    "poc_count": 0,
-    "epss": 0.89,
-    "epss_percentile": 0.998,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "ONLYOFFICE Docs",
-    "product_family": "server",
-    "attack_types": [
-      "path"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "5.6.3"
-    ],
-    "patch_url": "https://github.com/ONLYOFFICE/DocumentServer/blob/903fe5ab7a275bd69c3c3346af2d21cf87ebeabf/CHANGELOG.md#563"
-  },
-  {
-    "id": "CVE-2026-41709",
-    "title": "VMware ESX의 로깅 미흡 취약점으로, 악의적인 관리자가 일부 작업을 로그에 남기지 않고 수행할 수 있습니다",
-    "score": 17,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.3,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 2.7,
-      "decay": -35.9
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-11",
-    "kev_added_at": "2026-10-28",
-    "published_at": "2026-07-30T23:16:57.42+09:00",
-    "poc_count": 0,
-    "epss": 0.0090,
-    "epss_percentile": 0.61,
-    "cvss": 2.7,
-    "cvss_version": "3.1",
-    "severity": "LOW",
-    "primary_product": "VMware ESXi",
-    "product_family": "cloud",
-    "attack_types": [
-      "other"
-    ],
-    "summary_what": "VMware ESX의 로깅 미흡 취약점으로, 악의적인 관리자가 일부 작업을 로그에 남기지 않고 수행할 수 있습니다.",
-    "fix_versions": [
-      "9.0.2.0100"
-    ],
-    "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/38017"
-  },
-  {
-    "id": "CVE-2026-96654",
-    "title": "Plex Media Server before 1.43.3.10861 does not correctly neutralize URL values…",
-    "score": 17,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 5.6,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 6.5,
-      "decay": -45.5
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-23",
-    "kev_added_at": "2026-10-20",
-    "published_at": "2026-09-24T02:17:23.517+09:00",
-    "poc_count": 0,
-    "epss": 0.19,
-    "epss_percentile": 0.97,
-    "cvss": 6.5,
-    "cvss_version": "3.1",
-    "severity": "MEDIUM",
-    "primary_product": "Plex Media Server",
-    "product_family": "server",
-    "attack_types": [
-      "other"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "1.43.3.10861"
-    ],
-    "patch_url": "https://forums.plex.tv/t/plex-media-server/30447/711"
-  },
-  {
-    "id": "CVE-2026-96652",
-    "title": "Plex Media Server before 1.43.3.10861 allows SSRF via '/player/timeline'",
-    "score": 16,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 6.2,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 4.3,
-      "decay": -44.3
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-03",
-    "kev_added_at": "2026-10-20",
-    "published_at": "2026-09-24T02:17:23.363+09:00",
-    "poc_count": 0,
-    "epss": 0.21,
-    "epss_percentile": 0.97,
-    "cvss": 4.3,
-    "cvss_version": "3.1",
-    "severity": "MEDIUM",
-    "primary_product": "Plex Media Server",
-    "product_family": "server",
-    "attack_types": [
-      "request_forgery"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "1.43.3.10861"
-    ],
-    "patch_url": "https://forums.plex.tv/t/plex-media-server/30447/711"
-  },
-  {
-    "id": "CVE-2026-96655",
-    "title": "Plex Media Server before 1.43.3.10861 allows an authenticated user to request…",
-    "score": 16,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 4.7,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 4.3,
-      "decay": -43.2
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-03",
-    "kev_added_at": "2026-10-20",
-    "published_at": "2026-09-24T02:17:23.677+09:00",
-    "poc_count": 0,
-    "epss": 0.16,
-    "epss_percentile": 0.97,
-    "cvss": 4.3,
-    "cvss_version": "3.1",
-    "severity": "MEDIUM",
-    "primary_product": "Plex Media Server",
-    "product_family": "server",
-    "attack_types": [
-      "request_forgery"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "1.43.3.10861"
-    ],
-    "patch_url": "https://forums.plex.tv/t/plex-media-server/30447/711"
-  },
-  {
-    "id": "CVE-2026-106931",
-    "title": "OS 명령 삽입 취약점으로 공격자가 영향을 받는 시스템에서 root 또는 SYSTEM 권한으로 임의의 OS 명령을 실행할 수 있습니다",
-    "score": 16,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.8,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 7.8,
-      "decay": -42.9
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-23",
-    "kev_added_at": "2026-10-20",
-    "published_at": "2026-10-14T14:16:42.633+09:00",
-    "poc_count": 0,
-    "epss": 0.025,
-    "epss_percentile": 0.85,
-    "cvss": 7.8,
-    "cvss_version": "3.0",
-    "severity": "HIGH",
-    "primary_product": "SiteGuard",
-    "product_family": null,
-    "attack_types": [
-      "rce",
-      "injection"
-    ],
-    "summary_what": "OS 명령 삽입 취약점으로 공격자가 영향을 받는 시스템에서 root 또는 SYSTEM 권한으로 임의의 OS 명령을 실행할 수 있습니다.",
-    "fix_versions": [
-      "8.00",
-      "7.00",
-      "3.10"
-    ],
-    "patch_url": "https://www.eg-secure.co.jp/siteguard/news/alert-202610-1"
-  },
-  {
-    "id": "CVE-2026-114938",
-    "title": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM…",
-    "score": 16,
-    "score_breakdown": {
-      "kev": 0.0,
-      "ransomware": 0.0,
-      "epss": 21.6,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.1,
-      "decay": -14.2
-    },
-    "why_now": "30일 내 악용 확률 상위 1%",
-    "is_kev": false,
-    "kev_ransomware": false,
-    "kev_due_date": null,
-    "kev_added_at": null,
-    "published_at": "2026-11-18T07:18:23.777+09:00",
-    "poc_count": 0,
-    "epss": 0.72,
-    "epss_percentile": 0.995,
-    "cvss": 8.1,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Java SE",
-    "product_family": "dev",
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": "https://github.com/chainguard-dev/cg-skills/pull/17"
-  },
-  {
-    "id": "CVE-2026-110936",
-    "title": "A vulnerability has been identified in Siemens Software Center (All versions <…",
-    "score": 15,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.1,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 6.7,
-      "decay": -41.6
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-03",
-    "kev_added_at": "2026-10-20",
-    "published_at": "2026-10-16T00:17:30.383+09:00",
-    "poc_count": 0,
-    "epss": 0.0046,
-    "epss_percentile": 0.41,
-    "cvss": 6.7,
-    "cvss_version": "3.1",
-    "severity": "MEDIUM",
-    "primary_product": "Siemens Software Center",
-    "product_family": "desktop",
-    "attack_types": [
-      "other"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "4.0.9.8"
-    ],
-    "patch_url": "https://cert-portal.siemens.com/productcert/html/ssa-580366.html"
-  },
-  {
-    "id": "CVE-2026-125812",
-    "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')…",
-    "score": 15,
-    "score_breakdown": {
-      "kev": 0.0,
-      "ransomware": 0.0,
-      "epss": 14.2,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -9.0
-    },
-    "why_now": "30일 내 악용 확률 상위 1%",
-    "is_kev": false,
-    "kev_ransomware": false,
-    "kev_due_date": null,
-    "kev_added_at": null,
-    "published_at": "2026-11-25T22:17:26.063+09:00",
-    "poc_count": 0,
-    "epss": 0.47,
-    "epss_percentile": 0.98,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": null,
-    "product_family": "web_cms",
-    "attack_types": [
-      "path"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
-  },
-  {
-    "id": "CVE-2026-76519",
-    "title": "A vulnerability in the Advanced Malware Protection (AMP) feature of Cisco…",
-    "score": 15,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 2.0,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -47.1
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-17",
-    "kev_added_at": "2026-10-14",
-    "published_at": "2026-10-15T02:19:10.747+09:00",
-    "poc_count": 0,
-    "epss": 0.066,
-    "epss_percentile": 0.94,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "Cisco AsyncOS",
-    "product_family": "network",
-    "attack_types": [
-      "path"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "15.5.5-014",
-      "16.5.0-780"
-    ],
-    "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-afw-zqYJkjxp"
-  },
-  {
-    "id": "CVE-2026-96951",
-    "title": "Improper neutralization of special elements used in a command ('command…",
-    "score": 15,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 3.9,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.8,
-      "decay": -48.2
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-16",
-    "kev_added_at": "2026-10-13",
-    "published_at": "2026-10-14T04:22:07.76+09:00",
-    "poc_count": 0,
-    "epss": 0.13,
-    "epss_percentile": 0.96,
-    "cvss": 8.8,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Windows",
-    "product_family": "os",
-    "attack_types": [
-      "rce",
-      "injection"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "10.0.14393.9612",
-      "10.0.17763.9376",
-      "10.0.19044.7807",
-      "10.0.19045.7807",
-      "10.0.22631.7652",
-      "10.0.26100.9711",
-      "10.0.26200.9711",
-      "10.0.28000.3231",
-      "10.0.20348.5761",
-      "10.0.26100.33650"
-    ],
-    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96951"
-  },
-  {
-    "id": "CVE-2026-129245",
-    "title": "GeoServer is an open source server that allows users to share and edit…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 0.0,
-      "ransomware": 0.0,
-      "epss": 7.3,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.2,
-      "decay": -2.5
-    },
-    "why_now": "30일 내 악용 확률 상위 2%",
-    "is_kev": false,
-    "kev_ransomware": false,
-    "kev_due_date": null,
-    "kev_added_at": null,
-    "published_at": "2026-12-09T06:20:15.57+09:00",
-    "poc_count": 0,
-    "epss": 0.24,
-    "epss_percentile": 0.97,
-    "cvss": 9.2,
-    "cvss_version": "4.0",
-    "severity": "CRITICAL",
-    "primary_product": null,
-    "product_family": null,
-    "attack_types": [
-      "rce",
-      "injection",
-      "auth",
-      "info",
-      "request_forgery"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
-  },
-  {
-    "id": "CVE-2025-61624",
-    "title": "An Improper Limitation of a Pathname to a Restricted Directory ('Path…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.4,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 6.5,
-      "decay": -43.0
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-19",
-    "kev_added_at": "2026-10-16",
-    "published_at": "2026-04-15T01:16:31.3+09:00",
-    "poc_count": 0,
-    "epss": 0.014,
-    "epss_percentile": 0.73,
-    "cvss": 6.5,
-    "cvss_version": "3.1",
-    "severity": "MEDIUM",
-    "primary_product": "FortiOS",
-    "product_family": "network",
-    "attack_types": [
-      "path"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "7.4.10",
-      "7.6.5"
-    ],
-    "patch_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-122"
-  },
-  {
-    "id": "CVE-2026-0322",
-    "title": "A remote code execution (RCE) vulnerability in the management interface of Palo…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.7,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 7.2,
-      "decay": -44.2
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-17",
-    "kev_added_at": "2026-10-14",
-    "published_at": "2026-10-15T03:17:07.743+09:00",
-    "poc_count": 0,
-    "epss": 0.024,
-    "epss_percentile": 0.84,
-    "cvss": 7.2,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Palo Alto PAN-OS",
-    "product_family": "network",
-    "attack_types": [
-      "rce",
-      "injection"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "10.2.0",
-      "12.2.4"
-    ],
-    "patch_url": "https://security.paloaltonetworks.com/CVE-2026-0322"
-  },
-  {
-    "id": "CVE-2026-88771",
-    "title": "Improper input validation vulnerability in Citrix NetScaler ADC and Citrix…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 24.9,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -71.2
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-09-30",
-    "kev_added_at": "2026-09-27",
-    "published_at": "2026-09-28T02:16:56.26+09:00",
-    "poc_count": 0,
-    "epss": 0.83,
-    "epss_percentile": 0.997,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "Citrix NetScaler ADC·Gateway",
-    "product_family": "network",
-    "attack_types": [
-      "other"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "13.1-64.23",
-      "13.1.37.279",
-      "14.1-73.37"
-    ],
-    "patch_url": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697096"
-  },
-  {
-    "id": "CVE-2026-76504",
-    "title": "A vulnerability in the API session-based authentication management of Cisco…",
-    "score": 14,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 19.2,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -65.5
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-03",
-    "kev_added_at": "2026-09-30",
-    "published_at": "2026-09-30T22:17:20.247+09:00",
-    "poc_count": 0,
-    "epss": 0.64,
-    "epss_percentile": 0.993,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "Cisco Catalyst SD-WAN Manager",
-    "product_family": "network",
-    "attack_types": [
-      "other"
-    ],
-    "summary_what": null,
-    "fix_versions": [
-      "20.9.10.1",
-      "20.12.8.2",
-      "20.15.6.1",
-      "20.18.4.1",
-      "26.1.2.1"
-    ],
-    "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-webauth-xr8beuuU"
   }
 ]
