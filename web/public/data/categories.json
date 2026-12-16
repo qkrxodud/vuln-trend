@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 310,
-      "count_30d": 1091,
+      "count_7d": 252,
+      "count_30d": 1082,
       "kev_count": 335,
       "top": [
         {
@@ -754,8 +754,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 393,
-      "count_30d": 1605,
+      "count_7d": 322,
+      "count_30d": 1588,
       "kev_count": 316,
       "top": [
         {
@@ -1510,8 +1510,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 553,
-      "count_30d": 2264,
+      "count_7d": 424,
+      "count_30d": 2239,
       "kev_count": 33,
       "top": [
         {
@@ -2201,8 +2201,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1211,
-      "count_30d": 5119,
+      "count_7d": 921,
+      "count_30d": 5004,
       "kev_count": 281,
       "top": [
         {
@@ -2934,8 +2934,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 190,
-      "count_30d": 937,
+      "count_7d": 158,
+      "count_30d": 922,
       "kev_count": 28,
       "top": [
         {
@@ -3642,8 +3642,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 544,
-      "count_30d": 3109,
+      "count_7d": 505,
+      "count_30d": 3089,
       "kev_count": 464,
       "top": [
         {
@@ -4340,28 +4340,28 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-151116",
-          "title": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115",
+          "id": "CVE-2026-145683",
+          "title": "In transaction and statement pooling mode, PgBouncer before 1.26.2 can release…",
           "score": 10,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.2,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -0.3
+            "cvss": 9.9,
+            "decay": 0.0
           },
-          "why_now": "CVSS 10.0, 최근 공개",
+          "why_now": "CVSS 9.9, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-14T22:17:54.03+09:00",
+          "published_at": "2026-12-17T00:17:57.96+09:00",
           "poc_count": 0,
-          "epss": 0.0075,
-          "epss_percentile": 0.56,
-          "cvss": 10.0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -4378,8 +4378,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 320,
-      "count_30d": 1322,
+      "count_7d": 261,
+      "count_30d": 1309,
       "kev_count": 14,
       "top": [
         {
@@ -5076,8 +5076,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 222,
-      "count_30d": 949,
+      "count_7d": 161,
+      "count_30d": 919,
       "kev_count": 165,
       "top": [
         {
@@ -5795,8 +5795,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 181,
-      "count_30d": 741,
+      "count_7d": 138,
+      "count_30d": 727,
       "kev_count": 35,
       "top": [
         {
@@ -6224,6 +6224,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-150817",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in acowebs Product Addons for…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T23:20:02.603+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-150627",
           "title": "Cross-Site Request Forgery (CSRF) vulnerability in Aman FunnelKit Automations…",
           "score": 9,
@@ -6462,48 +6496,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-136807",
-          "title": "The filter string input in the Floodlight (FL) RPCs for querying recorded…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -1.5
-          },
-          "why_now": "CVSS 9.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T06:21:22.983+09:00",
-          "poc_count": 0,
-          "epss": 0.0032,
-          "epss_percentile": 0.27,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 555,
-      "count_30d": 2570,
+      "count_7d": 437,
+      "count_30d": 2519,
       "kev_count": 241,
       "top": [
         {
@@ -7274,8 +7274,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 8,
-      "count_30d": 3034,
+      "count_7d": 3,
+      "count_30d": 3040,
       "kev_count": 288,
       "top": [
         {
@@ -7904,6 +7904,50 @@
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122481"
         },
         {
+          "id": "CVE-2026-122630",
+          "title": "Use after free in Windows Remote Assistance allows an unauthorized attacker to…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:19:19.563+09:00",
+          "poc_count": 0,
+          "epss": 0.0069,
+          "epss_percentile": 0.54,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "10.0.14393.9782",
+            "10.0.17763.9623",
+            "10.0.19044.7940",
+            "10.0.19045.7940",
+            "10.0.26100.10185",
+            "10.0.26200.10185",
+            "10.0.28000.3779",
+            "10.0.20348.6016",
+            "10.0.26100.33917"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122630"
+        },
+        {
           "id": "CVE-2026-145312",
           "title": "Double free in Windows Fax Compose Form allows an unauthorized attacker to…",
           "score": 8,
@@ -8022,50 +8066,6 @@
             "10.0.26100.33917"
           ],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709"
-        },
-        {
-          "id": "CVE-2026-53266",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -51.5
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-21",
-          "kev_added_at": "2026-09-18",
-          "published_at": "2026-06-25T18:16:44.643+09:00",
-          "poc_count": 0,
-          "epss": 0.0093,
-          "epss_percentile": 0.62,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Linux Kernel",
-          "product_family": "os",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "5.5",
-            "5.9",
-            "5.10.259",
-            "5.15.210",
-            "6.1.176",
-            "6.6.143",
-            "6.12.94",
-            "6.18.36",
-            "7.0.13"
-          ],
-          "patch_url": "https://git.kernel.org/stable/c/153ea96c806aea395daba907a4f88480b6ad5093"
         }
       ]
     },
@@ -8765,7 +8765,7 @@
     {
       "key": "network",
       "label": "네트워크·보안 장비",
-      "count_7d": 3,
+      "count_7d": 0,
       "count_30d": 3,
       "kev_count": 178,
       "top": [
@@ -9521,8 +9521,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 645,
-      "count_30d": 2442,
+      "count_7d": 443,
+      "count_30d": 2436,
       "kev_count": 26,
       "top": [
         {
@@ -10275,7 +10275,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 49,
+      "count_30d": 48,
       "kev_count": 168,
       "top": [
         {
@@ -11003,8 +11003,8 @@
     {
       "key": "dev",
       "label": "개발 라이브러리·도구",
-      "count_7d": 13,
-      "count_30d": 209,
+      "count_7d": 0,
+      "count_30d": 172,
       "kev_count": 75,
       "top": [
         {
@@ -12484,8 +12484,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 60,
-      "count_30d": 146,
+      "count_7d": 59,
+      "count_30d": 138,
       "kev_count": 141,
       "top": [
         {
@@ -13874,7 +13874,7 @@
       "key": "desktop",
       "label": "업무용·데스크톱 앱",
       "count_7d": 0,
-      "count_30d": 55,
+      "count_30d": 62,
       "kev_count": 70,
       "top": [
         {
@@ -13980,6 +13980,142 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
+        },
+        {
+          "id": "CVE-2026-141657",
+          "title": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:23:16.5+09:00",
+          "poc_count": 0,
+          "epss": 0.0095,
+          "epss_percentile": 0.62,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141657"
+        },
+        {
+          "id": "CVE-2026-141656",
+          "title": "Integer overflow or wraparound in Microsoft Office Outlook allows an…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:23:16.303+09:00",
+          "poc_count": 0,
+          "epss": 0.0095,
+          "epss_percentile": 0.62,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141656"
+        },
+        {
+          "id": "CVE-2026-141652",
+          "title": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:23:15.64+09:00",
+          "poc_count": 0,
+          "epss": 0.0095,
+          "epss_percentile": 0.62,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141652"
+        },
+        {
+          "id": "CVE-2026-141650",
+          "title": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:23:15.317+09:00",
+          "poc_count": 0,
+          "epss": 0.0095,
+          "epss_percentile": 0.62,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141650"
         },
         {
           "id": "CVE-2026-141664",
@@ -14422,142 +14558,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130107"
-        },
-        {
-          "id": "CVE-2026-130106",
-          "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:17.837+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130106"
-        },
-        {
-          "id": "CVE-2026-130105",
-          "title": "Use after free in Microsoft Office Word allows an unauthorized attacker to…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:17.66+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130105"
-        },
-        {
-          "id": "CVE-2026-130103",
-          "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:17.307+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130103"
-        },
-        {
-          "id": "CVE-2026-130101",
-          "title": "Stack-based buffer overflow in Microsoft Office Word allows an unauthorized…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:16.97+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130101"
         }
       ]
     }
