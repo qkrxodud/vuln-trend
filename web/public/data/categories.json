@@ -754,8 +754,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 378,
-      "count_30d": 1590,
+      "count_7d": 379,
+      "count_30d": 1591,
       "kev_count": 316,
       "top": [
         {
@@ -1510,8 +1510,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 481,
-      "count_30d": 2192,
+      "count_7d": 499,
+      "count_30d": 2210,
       "kev_count": 33,
       "top": [
         {
@@ -2201,8 +2201,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1112,
-      "count_30d": 5019,
+      "count_7d": 1147,
+      "count_30d": 5054,
       "kev_count": 281,
       "top": [
         {
@@ -2934,8 +2934,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 167,
-      "count_30d": 913,
+      "count_7d": 169,
+      "count_30d": 915,
       "kev_count": 28,
       "top": [
         {
@@ -3642,8 +3642,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 363,
-      "count_30d": 2926,
+      "count_7d": 537,
+      "count_30d": 3100,
       "kev_count": 464,
       "top": [
         {
@@ -4378,8 +4378,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 298,
-      "count_30d": 1300,
+      "count_7d": 300,
+      "count_30d": 1302,
       "kev_count": 14,
       "top": [
         {
@@ -4867,6 +4867,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-134907",
+          "title": "Inefficient Algorithmic Complexity vulnerability in…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T13:17:45.527+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.2,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-121807",
           "title": "Allocation of Resources Without Limits or Throttling vulnerability in the…",
           "score": 8,
@@ -5036,48 +5070,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-123639",
-          "title": "When a TLS or DTLS peer sends a certificate chain that is not ordered from the…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-10T00:18:08.54+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 213,
-      "count_30d": 940,
+      "count_7d": 214,
+      "count_30d": 941,
       "kev_count": 165,
       "top": [
         {
@@ -5723,6 +5723,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-145201",
+          "title": "The VikAppointments Services Booking Calendar plugin for WordPress is…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T13:17:47.283+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-150339",
           "title": "Incus incusd before 7.7.0 lets users confined to restricted projects reach the…",
           "score": 10,
@@ -5755,48 +5789,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2025-8387",
-          "title": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T19:19:00.047+09:00",
-          "poc_count": 0,
-          "epss": 0.0095,
-          "epss_percentile": 0.62,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 170,
-      "count_30d": 730,
+      "count_7d": 171,
+      "count_30d": 731,
       "kev_count": 35,
       "top": [
         {
@@ -6501,8 +6501,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 465,
-      "count_30d": 2480,
+      "count_7d": 509,
+      "count_30d": 2524,
       "kev_count": 241,
       "top": [
         {
@@ -8071,8 +8071,8 @@
     {
       "key": "browser",
       "label": "브라우저",
-      "count_7d": 0,
-      "count_30d": 633,
+      "count_7d": 236,
+      "count_30d": 869,
       "kev_count": 112,
       "top": [
         {
@@ -9556,8 +9556,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 561,
-      "count_30d": 2358,
+      "count_7d": 584,
+      "count_30d": 2381,
       "kev_count": 26,
       "top": [
         {
@@ -9999,6 +9999,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-145201",
+          "title": "The VikAppointments Services Booking Calendar plugin for WordPress is…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T13:17:47.283+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-135648",
+          "title": "The User Frontend – Membership, User Registration, User Profile, User Directory…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T13:17:45.887+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-144346",
           "title": "The JetAppointment (jet-appointments-booking) plugin for WordPress is…",
           "score": 10,
@@ -10227,74 +10295,6 @@
           "poc_count": 0,
           "epss": 0.0086,
           "epss_percentile": 0.60,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-144041",
-          "title": "Deserialization of Untrusted Data vulnerability in QuantumCloud Conversational…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T21:19:57.927+09:00",
-          "poc_count": 0,
-          "epss": 0.0090,
-          "epss_percentile": 0.61,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-143984",
-          "title": "Deserialization of Untrusted Data vulnerability in add-ons.org PDF for WPForms…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T21:19:57.757+09:00",
-          "poc_count": 0,
-          "epss": 0.0090,
-          "epss_percentile": 0.61,
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
