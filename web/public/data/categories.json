@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 256,
-      "count_30d": 1086,
+      "count_7d": 263,
+      "count_30d": 1093,
       "kev_count": 335,
       "top": [
         {
@@ -754,8 +754,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 331,
-      "count_30d": 1597,
+      "count_7d": 346,
+      "count_30d": 1612,
       "kev_count": 317,
       "top": [
         {
@@ -818,14 +818,16 @@
           "cvss": 10.0,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "ADOdb",
+          "primary_product": "Adodb",
           "product_family": null,
           "attack_types": [
             "injection"
           ],
           "summary_what": "PostgreSQL에서 사용자 제공 데이터로 pg_insert_id()를 호출할 때 쿼리 매개변수의 이스케이프가 부적절하면 공격자가 임의의 SQL 문을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "5.22.9"
+          ],
+          "patch_url": "https://github.com/ADOdb/ADOdb/commit/11107d6d6e5160b62e05dff8a3a2678cf0e3a426"
         },
         {
           "id": "CVE-2026-145717",
@@ -1498,8 +1500,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 435,
-      "count_30d": 2250,
+      "count_7d": 467,
+      "count_30d": 2282,
       "kev_count": 36,
       "top": [
         {
@@ -1751,6 +1753,41 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-151340",
+          "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-17T06:22:04.767+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss",
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-125649",
           "title": "Improper neutralization of input during web page generation ('cross-site…",
           "score": 9,
@@ -1807,6 +1844,40 @@
           "epss": null,
           "epss_percentile": null,
           "cvss": 8.8,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-146794",
+          "title": "Joomla Extension - extensionsforjoomla.com - Unauthenticated stored XSS in room…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-17T06:21:38.06+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
           "cvss_version": "4.0",
           "severity": "HIGH",
           "primary_product": null,
@@ -2024,63 +2095,28 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-149617",
-          "title": "Esi and Ssi applied their patterns to the whole body of a response, so they…",
+          "id": "CVE-2026-146786",
+          "title": "Joomla Extension - joomlatools.com - Stored XSS in titles, author names and…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.2,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.2,
+            "cvss": 8.4,
             "decay": 0.0
           },
-          "why_now": "CVSS 8.2, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-16T18:17:49.15+09:00",
+          "published_at": "2026-12-17T06:21:37.01+09:00",
           "poc_count": 0,
-          "epss": 0.0068,
-          "epss_percentile": 0.53,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss",
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-141187",
-          "title": "A stored Cross-Site Scripting (XSS) vulnerability in the legacy messaging…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.5,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-14T20:19:06.43+09:00",
-          "poc_count": 0,
-          "epss": 0.0063,
-          "epss_percentile": 0.51,
-          "cvss": 8.5,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "4.0",
           "severity": "HIGH",
           "primary_product": null,
@@ -2093,30 +2129,30 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-52847",
-          "title": "MantisBT is an open source bug tracker",
+          "id": "CVE-2026-146785",
+          "title": "Joomla Extension - joomlatools.com - Stored XSS through uploaded HTML, XML and…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.4,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.2,
-            "decay": -1.3
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 9.2, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-10T05:25:15.3+09:00",
+          "published_at": "2026-12-17T06:21:36.89+09:00",
           "poc_count": 0,
-          "epss": 0.012,
-          "epss_percentile": 0.70,
-          "cvss": 9.2,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "4.0",
-          "severity": "CRITICAL",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
@@ -2127,64 +2163,30 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-138008",
-          "title": "ColdFusion is affected by a reflected Cross-Site Scripting (XSS) vulnerability",
+          "id": "CVE-2026-145524",
+          "title": "Joomla Extension - joomlatools.com - Stored XSS through uploaded HTML, XML and…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.5,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -1.5
+            "cvss": 8.4,
+            "decay": 0.0
           },
-          "why_now": "CVSS 9.3, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-09T04:18:09.783+09:00",
+          "published_at": "2026-12-17T06:21:32.237+09:00",
           "poc_count": 0,
-          "epss": 0.017,
-          "epss_percentile": 0.77,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-144496",
-          "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.4,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 9.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:22:02.737+09:00",
-          "poc_count": 0,
-          "epss": 0.0071,
-          "epss_percentile": 0.55,
-          "cvss": 9.4,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
           "cvss_version": "4.0",
-          "severity": "CRITICAL",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
@@ -2199,8 +2201,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 970,
-      "count_30d": 5054,
+      "count_7d": 1023,
+      "count_30d": 5109,
       "kev_count": 288,
       "top": [
         {
@@ -2414,14 +2416,14 @@
           "cvss": 10.0,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "NetWeaver AS ABAP and ABAP Platform",
+          "primary_product": "Netweaver Application Server Abap",
           "product_family": null,
           "attack_types": [
             "auth"
           ],
           "summary_what": "특정 구성에서 인증 어설션 검증이 불충분해 인증되지 않은 공격자가 인증을 우회하고 임의 사용자, 권한 있는 계정까지 가장해 시스템을 장악할 수 있습니다.",
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://url.sap/sapsecuritypatchday"
         },
         {
           "id": "CVE-2026-58073",
@@ -2433,7 +2435,7 @@
             "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.5,
+            "cvss": 9.8,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -2445,17 +2447,19 @@
           "poc_count": 0,
           "epss": 0.0032,
           "epss_percentile": 0.26,
-          "cvss": 9.5,
-          "cvss_version": "4.0",
+          "cvss": 9.8,
+          "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "Service Provider Console",
+          "primary_product": "Veeam Service Provider Console",
           "product_family": null,
           "attack_types": [
             "auth"
           ],
           "summary_what": "인증되지 않은 공격자가 관리 대상 에이전트를 사칭해 해당 에이전트의 자격 증명을 얻을 수 있는 취약점입니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "9.3.0.35057"
+          ],
+          "patch_url": "https://www.veeam.com/kb4893"
         },
         {
           "id": "CVE-2026-41225",
@@ -2932,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 169,
-      "count_30d": 933,
+      "count_7d": 202,
+      "count_30d": 966,
       "kev_count": 28,
       "top": [
         {
@@ -3292,6 +3296,76 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-151293",
+          "title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-17T06:21:59.59+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "injection",
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-151292",
+          "title": "Improper Neutralization of Special Elements in Output Used by a Downstream…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-17T06:21:59.473+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "injection",
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-5945",
           "title": "On Arm C1-Pro, unprivileged software may infer data belonging to a higher…",
           "score": 9,
@@ -3566,85 +3640,50 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-149635",
-          "title": "With a rediss: or valkeys: DSN and Redis Sentinel, Symfony connected to the…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-16T18:17:52.22+09:00",
-          "poc_count": 0,
-          "epss": 0.0028,
-          "epss_percentile": 0.20,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-104654",
-          "title": "In Eclipse Grizzly AHC (Async HTTP Client…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T01:18:48.94+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "auth",
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 537,
-      "count_30d": 3128,
-      "kev_count": 468,
+      "count_7d": 564,
+      "count_30d": 3161,
+      "kev_count": 469,
       "top": [
+        {
+          "id": "CVE-2026-145705",
+          "title": "Windows HTTP.sys의 범위를 벗어난 읽기 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 정보를 노출할 수 있습니다",
+          "score": 81,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 23.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-19",
+          "kev_added_at": "2026-12-16",
+          "published_at": "2026-12-09T03:24:07.037+09:00",
+          "poc_count": 0,
+          "epss": 0.77,
+          "epss_percentile": 0.996,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": "Windows HTTP.sys의 범위를 벗어난 읽기 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 정보를 노출할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
         {
           "id": "CVE-2026-131524",
           "title": "VPN 웹 서버의 내부 버퍼 처리 오류로 인증되지 않은 원격 공격자가 서비스 거부를 일으키거나 루트 권한으로 임의 코드를 실행해 장치를 완전히…",
@@ -3670,14 +3709,14 @@
           "cvss": 10.0,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) ",
-          "product_family": null,
+          "primary_product": "Cisco ASA·FTD",
+          "product_family": "network",
           "attack_types": [
             "memory"
           ],
           "summary_what": "VPN 웹 서버의 내부 버퍼 처리 오류로 인증되지 않은 원격 공격자가 서비스 거부를 일으키거나 루트 권한으로 임의 코드를 실행해 장치를 완전히 장악할 수 있습니다.",
           "fix_versions": [],
-          "patch_url": null
+          "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
         },
         {
           "id": "CVE-2024-3157",
@@ -4021,40 +4060,6 @@
           "patch_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html"
         },
         {
-          "id": "CVE-2026-145705",
-          "title": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to…",
-          "score": 26,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 23.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -4.7
-          },
-          "why_now": "30일 내 악용 확률 상위 1%",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:24:07.037+09:00",
-          "poc_count": 0,
-          "epss": 0.77,
-          "epss_percentile": 0.996,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2026-46300",
           "title": "skb 병합 과정에서 공유 프래그먼트 표시가 사라져 ESP가 페이지 캐시 데이터를 제자리에서 복호화할 수 있는 커널 취약점입니다",
           "score": 21,
@@ -4383,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 268,
-      "count_30d": 1316,
+      "count_7d": 279,
+      "count_30d": 1327,
       "kev_count": 14,
       "top": [
         {
@@ -5080,8 +5085,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 170,
-      "count_30d": 928,
+      "count_7d": 178,
+      "count_30d": 936,
       "kev_count": 167,
       "top": [
         {
@@ -5109,26 +5114,30 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "FortiWeb",
+          "primary_product": "Fortiweb",
           "product_family": null,
           "attack_types": [
             "path"
           ],
           "summary_what": "경로 탐색 취약점으로 원격 비인증 공격자가 인증을 우회하고 관리자 권한으로 요청을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "7.4.14",
+            "7.6.10",
+            "8.0.6"
+          ],
+          "patch_url": "https://fortiguard.fortinet.com/psirt/#7607"
         },
         {
           "id": "CVE-2026-58072",
           "title": "Veeam Service Provider Console의 취약점으로 관리 서버에 임의 파일을 쓸 수 있으며, 원격 코드 실행으로 이어질 수…",
-          "score": 59,
+          "score": 60,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
             "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.0,
+            "cvss": 9.9,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -5140,17 +5149,19 @@
           "poc_count": 0,
           "epss": 0.0047,
           "epss_percentile": 0.42,
-          "cvss": 9.0,
-          "cvss_version": "4.0",
+          "cvss": 9.9,
+          "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "Service Provider Console",
+          "primary_product": "Veeam Service Provider Console",
           "product_family": null,
           "attack_types": [
             "path"
           ],
           "summary_what": "Veeam Service Provider Console의 취약점으로 관리 서버에 임의 파일을 쓸 수 있으며, 원격 코드 실행으로 이어질 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "9.3.0.35057"
+          ],
+          "patch_url": "https://www.veeam.com/kb4893"
         },
         {
           "id": "CVE-2026-133968",
@@ -5799,8 +5810,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 149,
-      "count_30d": 738,
+      "count_7d": 155,
+      "count_30d": 744,
       "kev_count": 36,
       "top": [
         {
@@ -6506,8 +6517,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 468,
-      "count_30d": 2550,
+      "count_7d": 493,
+      "count_30d": 2575,
       "kev_count": 244,
       "top": [
         {
@@ -7271,9 +7282,43 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 314,
-      "count_30d": 3368,
-      "kev_count": 288,
+      "count_30d": 3373,
+      "kev_count": 289,
       "top": [
+        {
+          "id": "CVE-2026-145705",
+          "title": "Windows HTTP.sys의 범위를 벗어난 읽기 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 정보를 노출할 수 있습니다",
+          "score": 81,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 23.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-19",
+          "kev_added_at": "2026-12-16",
+          "published_at": "2026-12-09T03:24:07.037+09:00",
+          "poc_count": 0,
+          "epss": 0.77,
+          "epss_percentile": 0.996,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": "Windows HTTP.sys의 범위를 벗어난 읽기 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 정보를 노출할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
         {
           "id": "CVE-2026-105519",
           "title": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해…",
@@ -8030,50 +8075,6 @@
             "10.0.26100.33917"
           ],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122630"
-        },
-        {
-          "id": "CVE-2026-145312",
-          "title": "Double free in Windows Fax Compose Form allows an unauthorized attacker to…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:23:57.79+09:00",
-          "poc_count": 0,
-          "epss": 0.0055,
-          "epss_percentile": 0.47,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Windows",
-          "product_family": "os",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "10.0.14393.9782",
-            "10.0.17763.9623",
-            "10.0.19044.7940",
-            "10.0.19045.7940",
-            "10.0.26100.10185",
-            "10.0.26200.10185",
-            "10.0.28000.3779",
-            "10.0.20348.6016",
-            "10.0.26100.33917"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145312"
         }
       ]
     },
@@ -8081,7 +8082,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 236,
-      "count_30d": 881,
+      "count_30d": 889,
       "kev_count": 113,
       "top": [
         {
@@ -8775,10 +8776,44 @@
     {
       "key": "network",
       "label": "네트워크·보안 장비",
-      "count_7d": 0,
-      "count_30d": 3,
-      "kev_count": 179,
+      "count_7d": 1,
+      "count_30d": 4,
+      "kev_count": 180,
       "top": [
+        {
+          "id": "CVE-2026-131524",
+          "title": "VPN 웹 서버의 내부 버퍼 처리 오류로 인증되지 않은 원격 공격자가 서비스 거부를 일으키거나 루트 권한으로 임의 코드를 실행해 장치를 완전히…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 10.0,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-19",
+          "kev_added_at": "2026-12-16",
+          "published_at": "2026-12-17T02:17:53.093+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 10.0,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Cisco ASA·FTD",
+          "product_family": "network",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": "VPN 웹 서버의 내부 버퍼 처리 오류로 인증되지 않은 원격 공격자가 서비스 거부를 일으키거나 루트 권한으로 임의 코드를 실행해 장치를 완전히 장악할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
+        },
         {
           "id": "CVE-2026-41225",
           "title": "iControl REST 취약점으로, Manager 이상 권한을 가진 인증된 공격자가 설정 객체를 만들어 임의 명령을 실행할 수 있습니다",
@@ -9488,40 +9523,6 @@
             "14.1-73.41"
           ],
           "patch_url": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697174"
-        },
-        {
-          "id": "CVE-2026-76460",
-          "title": "A vulnerability in an API of Cisco Identity Services Engine (ISE) could allow…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 22.8,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -72.5
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-19",
-          "kev_added_at": "2026-09-16",
-          "published_at": "2026-09-17T06:17:21.43+09:00",
-          "poc_count": 0,
-          "epss": 0.76,
-          "epss_percentile": 0.996,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Cisco Identity Services Engine",
-          "product_family": "network",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ISE-ABP-VNSW7Tn5"
         }
       ]
     },
@@ -10282,7 +10283,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 51,
+      "count_30d": 56,
       "kev_count": 170,
       "top": [
         {
@@ -12490,8 +12491,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 59,
-      "count_30d": 138,
+      "count_7d": 60,
+      "count_30d": 139,
       "kev_count": 142,
       "top": [
         {
@@ -13015,6 +13016,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-128092",
+          "title": "In single-application-slot builds with MCUBOOT_VALIDATE_PRIMARY_SLOT_ONCE…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-17T06:21:23.31+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-127228",
           "title": "The control interface of the device requires no pairing, bonding, or encryption…",
           "score": 8,
@@ -13139,40 +13174,6 @@
           "epss": 0.0083,
           "epss_percentile": 0.59,
           "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-112932",
-          "title": "The led_write_channels() system call verifier z_vrfy_led_write_channels() in…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 7.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-16T00:17:55.92+09:00",
-          "poc_count": 0,
-          "epss": 0.0026,
-          "epss_percentile": 0.18,
-          "cvss": 7.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -13886,7 +13887,7 @@
       "key": "desktop",
       "label": "업무용·데스크톱 앱",
       "count_7d": 0,
-      "count_30d": 75,
+      "count_30d": 83,
       "kev_count": 70,
       "top": [
         {
@@ -14334,6 +14335,176 @@
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130097"
         },
         {
+          "id": "CVE-2026-130289",
+          "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:56.167+09:00",
+          "poc_count": 0,
+          "epss": 0.0084,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130289"
+        },
+        {
+          "id": "CVE-2026-130287",
+          "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:55.723+09:00",
+          "poc_count": 0,
+          "epss": 0.0084,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130287"
+        },
+        {
+          "id": "CVE-2026-130285",
+          "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:54.6+09:00",
+          "poc_count": 0,
+          "epss": 0.0084,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130285"
+        },
+        {
+          "id": "CVE-2026-130284",
+          "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:54.377+09:00",
+          "poc_count": 0,
+          "epss": 0.0084,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130284"
+        },
+        {
+          "id": "CVE-2026-130281",
+          "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:53.757+09:00",
+          "poc_count": 0,
+          "epss": 0.0084,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130281"
+        },
+        {
           "id": "CVE-2026-130228",
           "title": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an…",
           "score": 8,
@@ -14400,176 +14571,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130109"
-        },
-        {
-          "id": "CVE-2026-130207",
-          "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:41.733+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130207"
-        },
-        {
-          "id": "CVE-2026-130202",
-          "title": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:41.05+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130202"
-        },
-        {
-          "id": "CVE-2026-130189",
-          "title": "Use after free in Microsoft Office Word allows an unauthorized attacker to…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:27.027+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130189"
-        },
-        {
-          "id": "CVE-2026-130145",
-          "title": "Double free in Microsoft Office Word allows an unauthorized attacker to execute…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:24.857+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130145"
-        },
-        {
-          "id": "CVE-2026-130127",
-          "title": "Untrusted pointer dereference in Microsoft Office Word allows an unauthorized…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:21.687+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130127"
         }
       ]
     }

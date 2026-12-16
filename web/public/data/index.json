@@ -188,6 +188,40 @@
     "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
   },
   {
+    "id": "CVE-2026-145705",
+    "title": "Windows HTTP.sys의 범위를 벗어난 읽기 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 정보를 노출할 수 있습니다",
+    "score": 81,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 23.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 7.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2026-12-09T03:24:07.037+09:00",
+    "poc_count": 0,
+    "epss": 0.77,
+    "epss_percentile": 0.996,
+    "cvss": 7.5,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Windows",
+    "product_family": "os",
+    "attack_types": [
+      "memory"
+    ],
+    "summary_what": "Windows HTTP.sys의 범위를 벗어난 읽기 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 정보를 노출할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
     "id": "CVE-2026-105519",
     "title": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해…",
     "score": 77,
@@ -370,14 +404,18 @@
     "cvss": 9.8,
     "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "FortiWeb",
+    "primary_product": "Fortiweb",
     "product_family": null,
     "attack_types": [
       "path"
     ],
     "summary_what": "경로 탐색 취약점으로 원격 비인증 공격자가 인증을 우회하고 관리자 권한으로 요청을 실행할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "7.4.14",
+      "7.6.10",
+      "8.0.6"
+    ],
+    "patch_url": "https://fortiguard.fortinet.com/psirt/#7607"
   },
   {
     "id": "CVE-2024-38474",
@@ -440,14 +478,16 @@
     "cvss": 10.0,
     "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "ADOdb",
+    "primary_product": "Adodb",
     "product_family": null,
     "attack_types": [
       "injection"
     ],
     "summary_what": "PostgreSQL에서 사용자 제공 데이터로 pg_insert_id()를 호출할 때 쿼리 매개변수의 이스케이프가 부적절하면 공격자가 임의의 SQL 문을 실행할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "5.22.9"
+    ],
+    "patch_url": "https://github.com/ADOdb/ADOdb/commit/11107d6d6e5160b62e05dff8a3a2678cf0e3a426"
   },
   {
     "id": "CVE-2026-120017",
@@ -474,14 +514,50 @@
     "cvss": 10.0,
     "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "NetWeaver AS ABAP and ABAP Platform",
+    "primary_product": "Netweaver Application Server Abap",
     "product_family": null,
     "attack_types": [
       "auth"
     ],
     "summary_what": "특정 구성에서 인증 어설션 검증이 불충분해 인증되지 않은 공격자가 인증을 우회하고 임의 사용자, 권한 있는 계정까지 가장해 시스템을 장악할 수 있습니다.",
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://url.sap/sapsecuritypatchday"
+  },
+  {
+    "id": "CVE-2026-58072",
+    "title": "Veeam Service Provider Console의 취약점으로 관리 서버에 임의 파일을 쓸 수 있으며, 원격 코드 실행으로 이어질 수…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.9,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2026-08-05T02:16:56.633+09:00",
+    "poc_count": 0,
+    "epss": 0.0047,
+    "epss_percentile": 0.42,
+    "cvss": 9.9,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Veeam Service Provider Console",
+    "product_family": null,
+    "attack_types": [
+      "path"
+    ],
+    "summary_what": "Veeam Service Provider Console의 취약점으로 관리 서버에 임의 파일을 쓸 수 있으며, 원격 코드 실행으로 이어질 수 있습니다.",
+    "fix_versions": [
+      "9.3.0.35057"
+    ],
+    "patch_url": "https://www.veeam.com/kb4893"
   },
   {
     "id": "CVE-2026-131524",
@@ -508,14 +584,50 @@
     "cvss": 10.0,
     "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) ",
-    "product_family": null,
+    "primary_product": "Cisco ASA·FTD",
+    "product_family": "network",
     "attack_types": [
       "memory"
     ],
     "summary_what": "VPN 웹 서버의 내부 버퍼 처리 오류로 인증되지 않은 원격 공격자가 서비스 거부를 일으키거나 루트 권한으로 임의 코드를 실행해 장치를 완전히 장악할 수 있습니다.",
     "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
+  },
+  {
+    "id": "CVE-2026-58073",
+    "title": "인증되지 않은 공격자가 관리 대상 에이전트를 사칭해 해당 에이전트의 자격 증명을 얻을 수 있는 취약점입니다",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-19",
+    "kev_added_at": "2026-12-16",
+    "published_at": "2026-08-05T02:16:56.93+09:00",
+    "poc_count": 0,
+    "epss": 0.0032,
+    "epss_percentile": 0.26,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Veeam Service Provider Console",
+    "product_family": null,
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "인증되지 않은 공격자가 관리 대상 에이전트를 사칭해 해당 에이전트의 자격 증명을 얻을 수 있는 취약점입니다.",
+    "fix_versions": [
+      "9.3.0.35057"
+    ],
+    "patch_url": "https://www.veeam.com/kb4893"
   },
   {
     "id": "CVE-2024-3157",
@@ -552,40 +664,6 @@
       "123.0.6312.122"
     ],
     "patch_url": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html"
-  },
-  {
-    "id": "CVE-2026-58073",
-    "title": "인증되지 않은 공격자가 관리 대상 에이전트를 사칭해 해당 에이전트의 자격 증명을 얻을 수 있는 취약점입니다",
-    "score": 60,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.1,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.5,
-      "decay": 0.0
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-12-19",
-    "kev_added_at": "2026-12-16",
-    "published_at": "2026-08-05T02:16:56.93+09:00",
-    "poc_count": 0,
-    "epss": 0.0032,
-    "epss_percentile": 0.26,
-    "cvss": 9.5,
-    "cvss_version": "4.0",
-    "severity": "CRITICAL",
-    "primary_product": "Service Provider Console",
-    "product_family": null,
-    "attack_types": [
-      "auth"
-    ],
-    "summary_what": "인증되지 않은 공격자가 관리 대상 에이전트를 사칭해 해당 에이전트의 자격 증명을 얻을 수 있는 취약점입니다.",
-    "fix_versions": [],
-    "patch_url": null
   },
   {
     "id": "CVE-2026-41225",
@@ -656,40 +734,6 @@
       "26.0.3"
     ],
     "patch_url": "https://support.claris.com/s/answerview?anum=000049217&language=en_US"
-  },
-  {
-    "id": "CVE-2026-58072",
-    "title": "Veeam Service Provider Console의 취약점으로 관리 서버에 임의 파일을 쓸 수 있으며, 원격 코드 실행으로 이어질 수…",
-    "score": 59,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.1,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.0,
-      "decay": 0.0
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-12-19",
-    "kev_added_at": "2026-12-16",
-    "published_at": "2026-08-05T02:16:56.633+09:00",
-    "poc_count": 0,
-    "epss": 0.0047,
-    "epss_percentile": 0.42,
-    "cvss": 9.0,
-    "cvss_version": "4.0",
-    "severity": "CRITICAL",
-    "primary_product": "Service Provider Console",
-    "product_family": null,
-    "attack_types": [
-      "path"
-    ],
-    "summary_what": "Veeam Service Provider Console의 취약점으로 관리 서버에 임의 파일을 쓸 수 있으며, 원격 코드 실행으로 이어질 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
   },
   {
     "id": "CVE-2024-37152",
@@ -2992,40 +3036,6 @@
       "157.0.8103.50"
     ],
     "patch_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html"
-  },
-  {
-    "id": "CVE-2026-145705",
-    "title": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to…",
-    "score": 26,
-    "score_breakdown": {
-      "kev": 0.0,
-      "ransomware": 0.0,
-      "epss": 23.1,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 7.5,
-      "decay": -4.7
-    },
-    "why_now": "30일 내 악용 확률 상위 1%",
-    "is_kev": false,
-    "kev_ransomware": false,
-    "kev_due_date": null,
-    "kev_added_at": null,
-    "published_at": "2026-12-09T03:24:07.037+09:00",
-    "poc_count": 0,
-    "epss": 0.77,
-    "epss_percentile": 0.996,
-    "cvss": 7.5,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": null,
-    "product_family": null,
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
   },
   {
     "id": "CVE-2026-48356",
