@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 306,
-      "count_30d": 1087,
+      "count_7d": 310,
+      "count_30d": 1091,
       "kev_count": 335,
       "top": [
         {
@@ -754,8 +754,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 387,
-      "count_30d": 1599,
+      "count_7d": 393,
+      "count_30d": 1605,
       "kev_count": 316,
       "top": [
         {
@@ -1510,8 +1510,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 536,
-      "count_30d": 2247,
+      "count_7d": 550,
+      "count_30d": 2261,
       "kev_count": 33,
       "top": [
         {
@@ -2201,8 +2201,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1186,
-      "count_30d": 5093,
+      "count_7d": 1206,
+      "count_30d": 5113,
       "kev_count": 281,
       "top": [
         {
@@ -2934,8 +2934,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 184,
-      "count_30d": 930,
+      "count_7d": 189,
+      "count_30d": 935,
       "kev_count": 28,
       "top": [
         {
@@ -3642,8 +3642,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 538,
-      "count_30d": 3101,
+      "count_7d": 543,
+      "count_30d": 3106,
       "kev_count": 464,
       "top": [
         {
@@ -4378,8 +4378,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 315,
-      "count_30d": 1317,
+      "count_7d": 319,
+      "count_30d": 1321,
       "kev_count": 14,
       "top": [
         {
@@ -5076,8 +5076,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 220,
-      "count_30d": 947,
+      "count_7d": 222,
+      "count_30d": 949,
       "kev_count": 165,
       "top": [
         {
@@ -5757,8 +5757,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-125284",
-          "title": "The VikAppointments Services Booking Calendar plugin for WordPress is…",
+          "id": "CVE-2026-121566",
+          "title": "The Gravity Forms plugin for WordPress is vulnerable to Remote Code Execution…",
           "score": 10,
           "score_breakdown": {
             "kev": 0.0,
@@ -5774,7 +5774,7 @@
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-16T18:17:45.367+09:00",
+          "published_at": "2026-12-16T19:17:48.09+09:00",
           "poc_count": 0,
           "epss": null,
           "epss_percentile": null,
@@ -5795,8 +5795,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 180,
-      "count_30d": 740,
+      "count_7d": 181,
+      "count_30d": 741,
       "kev_count": 35,
       "top": [
         {
@@ -6501,8 +6501,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 536,
-      "count_30d": 2551,
+      "count_7d": 551,
+      "count_30d": 2566,
       "kev_count": 241,
       "top": [
         {
@@ -8148,6 +8148,176 @@
           "patch_url": "https://support.apple.com/en-us/120896"
         },
         {
+          "id": "CVE-2026-153274",
+          "title": "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T09:23:54.027+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-153175",
+          "title": "Use after free in Model in Google Chrome prior to 159.0.8154.107 allowed a…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T09:23:41.833+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-153152",
+          "title": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T09:23:39.063+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-153140",
+          "title": "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.107 allowed…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T09:23:37.627+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-153120",
+          "title": "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T09:23:35.16+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "browser",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-147913",
           "title": "Use after free in ANGLE in Google Chrome on on Android prior to 159.0.8154.58…",
           "score": 9,
@@ -8614,186 +8784,6 @@
             "159.0.8154.58"
           ],
           "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
-        },
-        {
-          "id": "CVE-2026-147890",
-          "title": "Use after free in USB in Google Chrome prior to 159.0.8154.58 allowed a remote…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:22:55.423+09:00",
-          "poc_count": 0,
-          "epss": 0.0080,
-          "epss_percentile": 0.58,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "159.0.8154.58"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
-        },
-        {
-          "id": "CVE-2026-141869",
-          "title": "Use after free in Ozone in Google Chrome prior to 158.0.8127.107 allowed a…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:21:51.537+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "158.0.8127.107"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
-        },
-        {
-          "id": "CVE-2026-141837",
-          "title": "Use after free in PictureInPicture in Google Chrome prior to 158.0.8127.107…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:21:45.82+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "158.0.8127.107"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
-        },
-        {
-          "id": "CVE-2026-141830",
-          "title": "Use after free in Payments in Google Chrome prior to 158.0.8127.107 allowed a…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:21:44.49+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "158.0.8127.107"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
-        },
-        {
-          "id": "CVE-2026-141700",
-          "title": "Use after free in Linux Toolkit Theming in Google Chrome prior to…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T16:21:19.593+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Chrome",
-          "product_family": "browser",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "158.0.8127.107"
-          ],
-          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
         }
       ]
     },
@@ -9556,8 +9546,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 634,
-      "count_30d": 2431,
+      "count_7d": 642,
+      "count_30d": 2439,
       "kev_count": 26,
       "top": [
         {
@@ -10033,6 +10023,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-121566",
+          "title": "The Gravity Forms plugin for WordPress is vulnerable to Remote Code Execution…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T19:17:48.09+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-133427",
           "title": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass…",
           "score": 10,
@@ -10265,40 +10289,6 @@
           "product_family": "web_cms",
           "attack_types": [
             "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-121015",
-          "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-14T20:19:04.173+09:00",
-          "poc_count": 0,
-          "epss": 0.0067,
-          "epss_percentile": 0.53,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "injection"
           ],
           "summary_what": null,
           "fix_versions": [],
