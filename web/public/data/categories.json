@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 297,
-      "count_30d": 1077,
+      "count_7d": 302,
+      "count_30d": 1083,
       "kev_count": 335,
       "top": [
         {
@@ -754,8 +754,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 369,
-      "count_30d": 1581,
+      "count_7d": 378,
+      "count_30d": 1590,
       "kev_count": 316,
       "top": [
         {
@@ -1510,8 +1510,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 472,
-      "count_30d": 2183,
+      "count_7d": 481,
+      "count_30d": 2192,
       "kev_count": 33,
       "top": [
         {
@@ -1780,6 +1780,40 @@
           "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-140311",
+          "title": "An authenticated user with upload access submits an HTML file containing an…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T07:19:44.413+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
           "attack_types": [
             "xss"
           ],
@@ -2161,48 +2195,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-149700",
-          "title": "XWiki Platform is a generic wiki platform",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T01:17:53.257+09:00",
-          "poc_count": 0,
-          "epss": 0.0049,
-          "epss_percentile": 0.43,
-          "cvss": 8.6,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1014,
-      "count_30d": 4920,
+      "count_7d": 1112,
+      "count_30d": 5019,
       "kev_count": 281,
       "top": [
         {
@@ -2934,8 +2934,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 163,
-      "count_30d": 907,
+      "count_7d": 167,
+      "count_30d": 913,
       "kev_count": 28,
       "top": [
         {
@@ -3250,6 +3250,40 @@
           "cvss": 8.7,
           "cvss_version": "4.0",
           "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-5945",
+          "title": "On Arm C1-Pro, unprivileged software may infer data belonging to a higher…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.3
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T02:17:41.643+09:00",
+          "poc_count": 0,
+          "epss": 0.0025,
+          "epss_percentile": 0.16,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
@@ -3602,48 +3636,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-142577",
-          "title": "A format string vulnerability in Fireware OS's management CLI MUVPN export…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T02:17:29.353+09:00",
-          "poc_count": 0,
-          "epss": 0.0085,
-          "epss_percentile": 0.59,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 336,
-      "count_30d": 2893,
+      "count_7d": 363,
+      "count_30d": 2926,
       "kev_count": 464,
       "top": [
         {
@@ -4378,8 +4378,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 275,
-      "count_30d": 1276,
+      "count_7d": 298,
+      "count_30d": 1300,
       "kev_count": 14,
       "top": [
         {
@@ -5076,8 +5076,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 206,
-      "count_30d": 933,
+      "count_7d": 213,
+      "count_30d": 940,
       "kev_count": 165,
       "top": [
         {
@@ -5795,8 +5795,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 164,
-      "count_30d": 724,
+      "count_7d": 170,
+      "count_30d": 730,
       "kev_count": 35,
       "top": [
         {
@@ -6501,8 +6501,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 433,
-      "count_30d": 2431,
+      "count_7d": 465,
+      "count_30d": 2480,
       "kev_count": 241,
       "top": [
         {
@@ -9556,8 +9556,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 557,
-      "count_30d": 2354,
+      "count_7d": 561,
+      "count_30d": 2358,
       "kev_count": 26,
       "top": [
         {
@@ -12522,8 +12522,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 50,
-      "count_30d": 136,
+      "count_7d": 60,
+      "count_30d": 146,
       "kev_count": 141,
       "top": [
         {
@@ -12909,6 +12909,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-140311",
+          "title": "An authenticated user with upload access submits an HTML file containing an…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T07:19:44.413+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-123004",
           "title": "A path traversal vulnerability exists in the profile import functionality that…",
           "score": 9,
@@ -13169,40 +13203,6 @@
           "epss": null,
           "epss_percentile": null,
           "cvss": 7.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-112927",
-          "title": "The NET_CMSG_NXTHDR() macro in include/zephyr/net/net_ip.h advances to the next…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.7,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T08:17:47.397+09:00",
-          "poc_count": 0,
-          "epss": 0.0014,
-          "epss_percentile": 0.03,
-          "cvss": 7.7,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
