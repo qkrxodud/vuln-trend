@@ -534,6 +534,44 @@
     "patch_url": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp"
   },
   {
+    "id": "CVE-2026-151754",
+    "title": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.3,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-20",
+    "kev_added_at": "2026-12-17",
+    "published_at": "2026-12-17T06:22:07.21+09:00",
+    "poc_count": 0,
+    "epss": 0.011,
+    "epss_percentile": 0.68,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Email Security Gateway 300 Firmware",
+    "product_family": "ics_iot",
+    "attack_types": [
+      "rce",
+      "injection",
+      "auth"
+    ],
+    "summary_what": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스 권한으로 운영체제 명령을 실행할 수 있습니다.",
+    "fix_versions": [
+      "9.4.0.033"
+    ],
+    "patch_url": "https://trust.barracuda.com/security/cve-2026-151754"
+  },
+  {
     "id": "CVE-2026-142383",
     "title": "경로 탐색 취약점으로 원격 비인증 공격자가 인증을 우회하고 관리자 권한으로 요청을 실행할 수 있습니다",
     "score": 60,
@@ -645,16 +683,16 @@
     "patch_url": "https://httpd.apache.org/security/vulnerabilities_24.html"
   },
   {
-    "id": "CVE-2026-151754",
-    "title": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스…",
+    "id": "CVE-2026-133146",
+    "title": "기본 보안 강화가 적용되지 않은 특정 배포 환경에서 자체 등록 검증이 부적절해 예약된 신원과 충돌하는 사용자 이름을 등록한 공격자가 일시적으로…",
     "score": 60,
     "score_breakdown": {
       "kev": 50.0,
       "ransomware": 0.0,
-      "epss": 0.3,
+      "epss": 0.0,
       "news": 0.0,
       "poc": 0.0,
-      "cvss": 9.2,
+      "cvss": 9.5,
       "decay": 0.0
     },
     "why_now": "CISA 악용 목록 등재",
@@ -662,21 +700,19 @@
     "kev_ransomware": false,
     "kev_due_date": "2026-12-20",
     "kev_added_at": "2026-12-17",
-    "published_at": "2026-12-17T06:22:07.21+09:00",
+    "published_at": "2026-12-18T01:18:20.4+09:00",
     "poc_count": 0,
-    "epss": 0.011,
-    "epss_percentile": 0.68,
-    "cvss": 9.2,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 9.5,
     "cvss_version": "4.0",
     "severity": "CRITICAL",
-    "primary_product": "Email Security Gateway (ESG)",
+    "primary_product": "PingAM",
     "product_family": null,
     "attack_types": [
-      "rce",
-      "injection",
-      "auth"
+      "other"
     ],
-    "summary_what": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스 권한으로 운영체제 명령을 실행할 수 있습니다.",
+    "summary_what": "기본 보안 강화가 적용되지 않은 특정 배포 환경에서 자체 등록 검증이 부적절해 예약된 신원과 충돌하는 사용자 이름을 등록한 공격자가 일시적으로 의도치 않은 권한 상승을 얻을 수 있습니다.",
     "fix_versions": [],
     "patch_url": null
   },
@@ -1072,6 +1108,40 @@
       "7.2"
     ],
     "patch_url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608"
+  },
+  {
+    "id": "CVE-2026-154269",
+    "title": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful…",
+    "score": 55,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.0,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 5.3,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-20",
+    "kev_added_at": "2026-12-17",
+    "published_at": "2026-12-18T06:18:06.43+09:00",
+    "poc_count": 0,
+    "epss": null,
+    "epss_percentile": null,
+    "cvss": 5.3,
+    "cvss_version": "3.1",
+    "severity": "MEDIUM",
+    "primary_product": "Drupal",
+    "product_family": "web_cms",
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": null,
+    "fix_versions": [],
+    "patch_url": null
   },
   {
     "id": "CVE-2026-145693",
@@ -3607,78 +3677,5 @@
     "summary_what": null,
     "fix_versions": [],
     "patch_url": null
-  },
-  {
-    "id": "CVE-2026-111357",
-    "title": "dsinvoked 브로커가 DSCache 설정 데이터를 신뢰하는 방식의 취약점으로 공격자가 루트 권한을 획득할 수 있습니다",
-    "score": 19,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.3,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 7.0,
-      "decay": -38.4
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-02",
-    "kev_added_at": "2026-10-30",
-    "published_at": "2026-10-16T06:17:13.19+09:00",
-    "poc_count": 0,
-    "epss": 0.0100,
-    "epss_percentile": 0.64,
-    "cvss": 7.0,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Ivanti Connect Secure",
-    "product_family": "network",
-    "attack_types": [
-      "other"
-    ],
-    "summary_what": "dsinvoked 브로커가 DSCache 설정 데이터를 신뢰하는 방식의 취약점으로 공격자가 루트 권한을 획득할 수 있습니다.",
-    "fix_versions": [
-      "25.1.1.3"
-    ],
-    "patch_url": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935"
-  },
-  {
-    "id": "CVE-2026-105133",
-    "title": "API의 인증 처리 취약점으로 원격 공격자가 인증을 우회할 수 있으며, 공개된 공격 방법이 있습니다",
-    "score": 19,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 25.3,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 7.3,
-      "decay": -63.8
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-17",
-    "kev_added_at": "2026-10-14",
-    "published_at": "2026-10-04T16:16:33.087+09:00",
-    "poc_count": 0,
-    "epss": 0.84,
-    "epss_percentile": 0.998,
-    "cvss": 7.3,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "AhsayCBS",
-    "product_family": "server",
-    "attack_types": [
-      "auth"
-    ],
-    "summary_what": "API의 인증 처리 취약점으로 원격 공격자가 인증을 우회할 수 있으며, 공개된 공격 방법이 있습니다.",
-    "fix_versions": [
-      "9.15.2.70",
-      "10.3.4.45"
-    ],
-    "patch_url": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update"
   }
 ]
