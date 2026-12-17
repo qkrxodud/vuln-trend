@@ -218,8 +218,18 @@
       "memory"
     ],
     "summary_what": "Windows HTTP.sys의 범위를 벗어난 읽기 취약점으로, 인증되지 않은 공격자가 네트워크를 통해 정보를 노출할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.0.14393.9782",
+      "10.0.17763.9623",
+      "10.0.19044.7940",
+      "10.0.19045.7940",
+      "10.0.26100.10185",
+      "10.0.26200.10185",
+      "10.0.28000.3779",
+      "10.0.20348.6016",
+      "10.0.26100.33917"
+    ],
+    "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
   },
   {
     "id": "CVE-2026-105519",
@@ -985,7 +995,10 @@
       "xss"
     ],
     "summary_what": null,
-    "fix_versions": [],
+    "fix_versions": [
+      "2024.Q1.16",
+      "2025.Q1.5"
+    ],
     "patch_url": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576"
   },
   {
