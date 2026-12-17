@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 201,
-      "count_30d": 1075,
+      "count_7d": 213,
+      "count_30d": 1087,
       "kev_count": 335,
       "top": [
         {
@@ -754,8 +754,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 295,
-      "count_30d": 1596,
+      "count_7d": 310,
+      "count_30d": 1611,
       "kev_count": 317,
       "top": [
         {
@@ -1500,8 +1500,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 451,
-      "count_30d": 2270,
+      "count_7d": 454,
+      "count_30d": 2273,
       "kev_count": 36,
       "top": [
         {
@@ -2204,8 +2204,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 959,
-      "count_30d": 4556,
+      "count_7d": 982,
+      "count_30d": 4579,
       "kev_count": 288,
       "top": [
         {
@@ -2939,8 +2939,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 175,
-      "count_30d": 844,
+      "count_7d": 190,
+      "count_30d": 859,
       "kev_count": 28,
       "top": [
         {
@@ -3649,8 +3649,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 615,
-      "count_30d": 3111,
+      "count_7d": 628,
+      "count_30d": 3124,
       "kev_count": 469,
       "top": [
         {
@@ -4401,8 +4401,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 284,
-      "count_30d": 1297,
+      "count_7d": 319,
+      "count_30d": 1332,
       "kev_count": 14,
       "top": [
         {
@@ -4441,6 +4441,40 @@
             "13.2"
           ],
           "patch_url": "http://kb.juniper.net/InfoCenter/index?page=content&id=JSA10718"
+        },
+        {
+          "id": "CVE-2026-116373",
+          "title": "A remote attacker who can connect to spamd can cause a denial of service in…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 10.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 10.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-18T01:18:14.67+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 10.0,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-137115",
@@ -5054,50 +5088,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-77279",
-          "title": "OpenDJ is an LDAPv3 compliant directory service",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.4,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 9.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T07:18:24.127+09:00",
-          "poc_count": 0,
-          "epss": 0.012,
-          "epss_percentile": 0.69,
-          "cvss": 9.4,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos",
-            "path",
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 162,
-      "count_30d": 919,
+      "count_7d": 168,
+      "count_30d": 926,
       "kev_count": 167,
       "top": [
         {
@@ -5815,8 +5813,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 150,
-      "count_30d": 717,
+      "count_7d": 153,
+      "count_30d": 720,
       "kev_count": 36,
       "top": [
         {
@@ -6522,8 +6520,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 477,
-      "count_30d": 2476,
+      "count_7d": 505,
+      "count_30d": 2504,
       "kev_count": 244,
       "top": [
         {
@@ -7287,7 +7285,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 312,
-      "count_30d": 3417,
+      "count_30d": 3426,
       "kev_count": 289,
       "top": [
         {
@@ -10219,7 +10217,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 59,
+      "count_30d": 60,
       "kev_count": 170,
       "top": [
         {
