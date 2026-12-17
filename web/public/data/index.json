@@ -645,6 +645,42 @@
     "patch_url": "https://httpd.apache.org/security/vulnerabilities_24.html"
   },
   {
+    "id": "CVE-2026-151754",
+    "title": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.3,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.2,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-20",
+    "kev_added_at": "2026-12-17",
+    "published_at": "2026-12-17T06:22:07.21+09:00",
+    "poc_count": 0,
+    "epss": 0.011,
+    "epss_percentile": 0.68,
+    "cvss": 9.2,
+    "cvss_version": "4.0",
+    "severity": "CRITICAL",
+    "primary_product": "Email Security Gateway (ESG)",
+    "product_family": null,
+    "attack_types": [
+      "rce",
+      "injection",
+      "auth"
+    ],
+    "summary_what": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스 권한으로 운영체제 명령을 실행할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
     "id": "CVE-2025-46337",
     "title": "PostgreSQL에서 사용자 제공 데이터로 pg_insert_id()를 호출할 때 쿼리 매개변수의 이스케이프가 부적절하면 공격자가 임의의…",
     "score": 59,
@@ -3644,39 +3680,5 @@
       "10.3.4.45"
     ],
     "patch_url": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update"
-  },
-  {
-    "id": "CVE-2026-102764",
-    "title": "메시지 발신 출처 검증이 미흡해 공격자가 조건에 따라 어플라이언스에서 파일 작업을 수행할 수 있습니다",
-    "score": 19,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 18.2,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -59.4
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-19",
-    "kev_added_at": "2026-10-16",
-    "published_at": "2026-10-16T06:17:00.117+09:00",
-    "poc_count": 0,
-    "epss": 0.61,
-    "epss_percentile": 0.992,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "BeyondTrust Remote Support",
-    "product_family": "server",
-    "attack_types": [
-      "auth"
-    ],
-    "summary_what": "메시지 발신 출처 검증이 미흡해 공격자가 조건에 따라 어플라이언스에서 파일 작업을 수행할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": "https://www.beyondtrust.com/blog/entry/bt26-05"
   }
 ]

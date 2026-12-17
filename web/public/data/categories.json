@@ -3,9 +3,9 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 213,
-      "count_30d": 1087,
-      "kev_count": 335,
+      "count_7d": 234,
+      "count_30d": 1108,
+      "kev_count": 336,
       "top": [
         {
           "id": "CVE-2026-142748",
@@ -78,6 +78,42 @@
             "12.9.0"
           ],
           "patch_url": "https://barricadecyber.com/onlyoffice-community-server-viewstate-rce/"
+        },
+        {
+          "id": "CVE-2026-151754",
+          "title": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-20",
+          "kev_added_at": "2026-12-17",
+          "published_at": "2026-12-17T06:22:07.21+09:00",
+          "poc_count": 0,
+          "epss": 0.011,
+          "epss_percentile": 0.68,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "Email Security Gateway (ESG)",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection",
+            "auth"
+          ],
+          "summary_what": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스 권한으로 운영체제 명령을 실행할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-145717",
@@ -702,61 +738,15 @@
             "3.10"
           ],
           "patch_url": "https://www.eg-secure.co.jp/siteguard/news/alert-202610-1"
-        },
-        {
-          "id": "CVE-2026-96951",
-          "title": "Improper neutralization of special elements used in a command ('command…",
-          "score": 14,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 3.9,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -48.5
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-16",
-          "kev_added_at": "2026-10-13",
-          "published_at": "2026-10-14T04:22:07.76+09:00",
-          "poc_count": 0,
-          "epss": 0.13,
-          "epss_percentile": 0.96,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Windows",
-          "product_family": "os",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "10.0.14393.9612",
-            "10.0.17763.9376",
-            "10.0.19044.7807",
-            "10.0.19045.7807",
-            "10.0.22631.7652",
-            "10.0.26100.9711",
-            "10.0.26200.9711",
-            "10.0.28000.3231",
-            "10.0.20348.5761",
-            "10.0.26100.33650"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96951"
         }
       ]
     },
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 310,
-      "count_30d": 1611,
-      "kev_count": 317,
+      "count_7d": 340,
+      "count_30d": 1641,
+      "kev_count": 318,
       "top": [
         {
           "id": "CVE-2026-142748",
@@ -792,6 +782,42 @@
           "summary_what": " .NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        },
+        {
+          "id": "CVE-2026-151754",
+          "title": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-20",
+          "kev_added_at": "2026-12-17",
+          "published_at": "2026-12-17T06:22:07.21+09:00",
+          "poc_count": 0,
+          "epss": 0.011,
+          "epss_percentile": 0.68,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "Email Security Gateway (ESG)",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection",
+            "auth"
+          ],
+          "summary_what": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스 권한으로 운영체제 명령을 실행할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2025-46337",
@@ -1455,53 +1481,14 @@
             "2.3.28.1"
           ],
           "patch_url": "http://www.oracle.com/technetwork/security-advisory/cpujul2016-2881720.html"
-        },
-        {
-          "id": "CVE-2026-106931",
-          "title": "OS 명령 삽입 취약점으로 공격자가 영향을 받는 시스템에서 root 또는 SYSTEM 권한으로 임의의 OS 명령을 실행할 수 있습니다",
-          "score": 15,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.8,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -43.2
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-23",
-          "kev_added_at": "2026-10-20",
-          "published_at": "2026-10-14T14:16:42.633+09:00",
-          "poc_count": 0,
-          "epss": 0.025,
-          "epss_percentile": 0.85,
-          "cvss": 7.8,
-          "cvss_version": "3.0",
-          "severity": "HIGH",
-          "primary_product": "SiteGuard",
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "OS 명령 삽입 취약점으로 공격자가 영향을 받는 시스템에서 root 또는 SYSTEM 권한으로 임의의 OS 명령을 실행할 수 있습니다.",
-          "fix_versions": [
-            "8.00",
-            "7.00",
-            "3.10"
-          ],
-          "patch_url": "https://www.eg-secure.co.jp/siteguard/news/alert-202610-1"
         }
       ]
     },
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 454,
-      "count_30d": 2273,
+      "count_7d": 472,
+      "count_30d": 2291,
       "kev_count": 36,
       "top": [
         {
@@ -1677,6 +1664,40 @@
           "epss_percentile": 0.63,
           "cvss": 9.3,
           "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-119540",
+          "title": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-18T04:17:56.9+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.0,
+          "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
           "product_family": null,
@@ -2164,49 +2185,15 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-149437",
-          "title": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T00:18:32.31+09:00",
-          "poc_count": 0,
-          "epss": 0.0044,
-          "epss_percentile": 0.39,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 982,
-      "count_30d": 4579,
-      "kev_count": 288,
+      "count_7d": 1049,
+      "count_30d": 4646,
+      "kev_count": 289,
       "top": [
         {
           "id": "CVE-2022-0342",
@@ -2431,6 +2418,42 @@
             "2.11.3"
           ],
           "patch_url": "https://github.com/argoproj/argo-cd/commit/256d90178b11b04bc8174d08d7b663a2a7b1771b"
+        },
+        {
+          "id": "CVE-2026-151754",
+          "title": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-20",
+          "kev_added_at": "2026-12-17",
+          "published_at": "2026-12-17T06:22:07.21+09:00",
+          "poc_count": 0,
+          "epss": 0.011,
+          "epss_percentile": 0.68,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "Email Security Gateway (ESG)",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection",
+            "auth"
+          ],
+          "summary_what": "메일 로그 관련 웹 엔드포인트의 OS 명령 삽입 취약점으로, 공격자는 조작된 메일 메타데이터가 로그에 기록되고 처리되도록 해 웹 서비스 권한으로 운영체제 명령을 실행할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-120017",
@@ -2897,50 +2920,14 @@
             "4.2"
           ],
           "patch_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2025-03-01/"
-        },
-        {
-          "id": "CVE-2026-116606",
-          "title": "인증 우회 취약점으로 인증되지 않은 원격 공격자가 구성 가져오기 기능을 호출해 조작된 호환 백업을 복원하고 장비의 전역 구성을 무단 변경할 수…",
-          "score": 35,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 23.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -47.7
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-13",
-          "kev_added_at": "2026-11-10",
-          "published_at": "2026-11-02T22:17:37.017+09:00",
-          "poc_count": 0,
-          "epss": 0.77,
-          "epss_percentile": 0.996,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Email Security Gateway 300 Firmware",
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "인증 우회 취약점으로 인증되지 않은 원격 공격자가 구성 가져오기 기능을 호출해 조작된 호환 백업을 복원하고 장비의 전역 구성을 무단 변경할 수 있습니다.",
-          "fix_versions": [
-            "9.4.0.030"
-          ],
-          "patch_url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
         }
       ]
     },
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 190,
-      "count_30d": 859,
+      "count_7d": 207,
+      "count_30d": 876,
       "kev_count": 28,
       "top": [
         {
@@ -3182,6 +3169,40 @@
           "epss": 0.0076,
           "epss_percentile": 0.57,
           "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-137380",
+          "title": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-18T04:18:15.18+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.1,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -3437,6 +3458,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-127521",
+          "title": "Vulnerability in the Oracle Customer Support product of Oracle E-Business Suite…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T07:19:27.003+09:00",
+          "poc_count": 0,
+          "epss": 0.0056,
+          "epss_percentile": 0.47,
+          "cvss": 8.6,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-127435",
+          "title": "Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T07:19:14.31+09:00",
+          "poc_count": 0,
+          "epss": 0.0030,
+          "epss_percentile": 0.24,
+          "cvss": 8.6,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-104654",
           "title": "In Eclipse Grizzly AHC (Async HTTP Client…",
           "score": 8,
@@ -3540,117 +3629,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-5945",
-          "title": "On Arm C1-Pro, unprivileged software may infer data belonging to a higher…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -1.7
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T02:17:41.643+09:00",
-          "poc_count": 0,
-          "epss": 0.0070,
-          "epss_percentile": 0.55,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-151726",
-          "title": "PdoSessionHandler accepts a database URL, like the DATABASE_URL that Doctrine…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-16T18:17:58.79+09:00",
-          "poc_count": 0,
-          "epss": 0.0025,
-          "epss_percentile": 0.17,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "auth",
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-149654",
-          "title": "With a rediss: or valkeys: DSN and Redis Cluster, the Redis transport of…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-16T18:17:53.883+09:00",
-          "poc_count": 0,
-          "epss": 0.0026,
-          "epss_percentile": 0.18,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 628,
-      "count_30d": 3124,
+      "count_7d": 651,
+      "count_30d": 3147,
       "kev_count": 469,
       "top": [
         {
@@ -4401,8 +4387,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 319,
-      "count_30d": 1332,
+      "count_7d": 331,
+      "count_30d": 1344,
       "kev_count": 14,
       "top": [
         {
@@ -5094,8 +5080,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 168,
-      "count_30d": 926,
+      "count_7d": 179,
+      "count_30d": 937,
       "kev_count": 167,
       "top": [
         {
@@ -5813,8 +5799,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 153,
-      "count_30d": 720,
+      "count_7d": 170,
+      "count_30d": 737,
       "kev_count": 36,
       "top": [
         {
@@ -6309,6 +6295,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-150957",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in e4jvikwp VikBooking Hotel…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-18T04:18:29.43+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-148738",
           "title": "Cross-Site Request Forgery (CSRF) vulnerability in FunnelKit Funnel Builder by…",
           "score": 9,
@@ -6411,6 +6431,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-148670",
+          "title": "IBM WebSphere Application Server - Liberty 17.0.0.3 through 26.0.0.11 and IBM…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-18T04:18:23.46+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-77279",
           "title": "OpenDJ is an LDAPv3 compliant directory service",
           "score": 9,
@@ -6445,83 +6499,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-106168",
-          "title": "A Confused Deputy vulnerability in the synchronization process of Google Cloud…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T03:18:41.08+09:00",
-          "poc_count": 0,
-          "epss": 0.0036,
-          "epss_percentile": 0.31,
-          "cvss": 8.6,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-141189",
-          "title": "During validation, SiVa retrieves URLs taken from the \nsubmitted document, the…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T19:19:56.85+09:00",
-          "poc_count": 0,
-          "epss": 0.0036,
-          "epss_percentile": 0.30,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos",
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 505,
-      "count_30d": 2504,
+      "count_7d": 533,
+      "count_30d": 2533,
       "kev_count": 244,
       "top": [
         {
@@ -7285,7 +7270,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 312,
-      "count_30d": 3426,
+      "count_30d": 3497,
       "kev_count": 289,
       "top": [
         {
@@ -7941,6 +7926,50 @@
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122851"
         },
         {
+          "id": "CVE-2026-125554",
+          "title": "Heap-based buffer overflow in Windows NetBIOS allows an unauthorized attacker…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.7
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:20:34.093+09:00",
+          "poc_count": 0,
+          "epss": 0.0072,
+          "epss_percentile": 0.55,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Windows",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "10.0.14393.9782",
+            "10.0.17763.9623",
+            "10.0.19044.7940",
+            "10.0.19045.7940",
+            "10.0.26100.10185",
+            "10.0.26200.10185",
+            "10.0.28000.3779",
+            "10.0.20348.6016",
+            "10.0.26100.33917"
+          ],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125554"
+        },
+        {
           "id": "CVE-2026-146010",
           "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: fix…",
           "score": 8,
@@ -7971,38 +8000,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-146227",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 8.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T01:19:47.03+09:00",
-          "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.24,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
@@ -8010,7 +8007,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 236,
-      "count_30d": 691,
+      "count_30d": 692,
       "kev_count": 113,
       "top": [
         {
@@ -9463,8 +9460,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 426,
-      "count_30d": 2376,
+      "count_7d": 435,
+      "count_30d": 2385,
       "kev_count": 26,
       "top": [
         {
@@ -10217,7 +10214,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 60,
+      "count_30d": 63,
       "kev_count": 170,
       "top": [
         {
