@@ -754,8 +754,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 351,
-      "count_30d": 1617,
+      "count_7d": 352,
+      "count_30d": 1618,
       "kev_count": 317,
       "top": [
         {
@@ -1500,8 +1500,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 470,
-      "count_30d": 2285,
+      "count_7d": 472,
+      "count_30d": 2287,
       "kev_count": 36,
       "top": [
         {
@@ -1959,6 +1959,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-149339",
+          "title": "Joomla Extension - joomboost.com - Stored XSS in names, descriptions, social…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-17T09:18:41.583+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.6,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-149437",
           "title": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that…",
           "score": 9,
@@ -2161,48 +2195,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-146786",
-          "title": "Joomla Extension - joomlatools.com - Stored XSS in titles, author names and…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T06:21:37.01+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 8.4,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1038,
-      "count_30d": 5124,
+      "count_7d": 1044,
+      "count_30d": 5130,
       "kev_count": 288,
       "top": [
         {
@@ -4388,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 283,
-      "count_30d": 1331,
+      "count_7d": 284,
+      "count_30d": 1332,
       "kev_count": 14,
       "top": [
         {
@@ -5085,8 +5085,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 181,
-      "count_30d": 939,
+      "count_7d": 182,
+      "count_30d": 940,
       "kev_count": 167,
       "top": [
         {
@@ -5810,8 +5810,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 158,
-      "count_30d": 747,
+      "count_7d": 159,
+      "count_30d": 748,
       "kev_count": 36,
       "top": [
         {
@@ -6517,8 +6517,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 500,
-      "count_30d": 2582,
+      "count_7d": 504,
+      "count_30d": 2586,
       "kev_count": 244,
       "top": [
         {
