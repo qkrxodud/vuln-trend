@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 263,
-      "count_30d": 1093,
+      "count_7d": 266,
+      "count_30d": 1096,
       "kev_count": 335,
       "top": [
         {
@@ -754,8 +754,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 346,
-      "count_30d": 1612,
+      "count_7d": 351,
+      "count_30d": 1617,
       "kev_count": 317,
       "top": [
         {
@@ -1500,8 +1500,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 467,
-      "count_30d": 2282,
+      "count_7d": 470,
+      "count_30d": 2285,
       "kev_count": 36,
       "top": [
         {
@@ -2095,6 +2095,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-146808",
+          "title": "Joomla Extension - joomunited.com - Stored XSS in download statistics in…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-17T07:22:12.413+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-146804",
+          "title": "Joomla Extension - tzportfolio.com - Stored XSS in HTML attributes in TZ…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-17T07:22:12.003+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-146786",
           "title": "Joomla Extension - joomlatools.com - Stored XSS in titles, author names and…",
           "score": 8,
@@ -2127,82 +2195,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-146785",
-          "title": "Joomla Extension - joomlatools.com - Stored XSS through uploaded HTML, XML and…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T06:21:36.89+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 8.4,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-145524",
-          "title": "Joomla Extension - joomlatools.com - Stored XSS through uploaded HTML, XML and…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T06:21:32.237+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 8.4,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1023,
-      "count_30d": 5109,
+      "count_7d": 1038,
+      "count_30d": 5124,
       "kev_count": 288,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 202,
-      "count_30d": 966,
+      "count_7d": 204,
+      "count_30d": 968,
       "kev_count": 28,
       "top": [
         {
@@ -3215,6 +3215,40 @@
           "epss": 0.0074,
           "epss_percentile": 0.56,
           "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-149327",
+          "title": "Joomla Extension - hikashop.com - Payment notification bypass through debug…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-17T08:17:46.88+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.1,
           "cvss_version": "4.0",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -3606,48 +3640,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-149637",
-          "title": "With a rediss: or valkeys: DSN and Redis Cluster, Symfony connected to the seed…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-16T18:17:52.523+09:00",
-          "poc_count": 0,
-          "epss": 0.0028,
-          "epss_percentile": 0.20,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 564,
-      "count_30d": 3161,
+      "count_7d": 571,
+      "count_30d": 3168,
       "kev_count": 469,
       "top": [
         {
@@ -4388,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 279,
-      "count_30d": 1327,
+      "count_7d": 283,
+      "count_30d": 1331,
       "kev_count": 14,
       "top": [
         {
@@ -4428,6 +4428,40 @@
             "13.2"
           ],
           "patch_url": "http://kb.juniper.net/InfoCenter/index?page=content&id=JSA10718"
+        },
+        {
+          "id": "CVE-2026-137115",
+          "title": "Missing release of memory after effective lifetime vulnerability in Apache…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-16T03:17:52.543+09:00",
+          "poc_count": 0,
+          "epss": 0.0039,
+          "epss_percentile": 0.34,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-148591",
@@ -5045,48 +5079,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-151744",
-          "title": "With detectCorrupted, the Image constraint decodes the whole image with GD to…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-16T18:18:01.317+09:00",
-          "poc_count": 0,
-          "epss": 0.0065,
-          "epss_percentile": 0.52,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 178,
-      "count_30d": 936,
+      "count_7d": 181,
+      "count_30d": 939,
       "kev_count": 167,
       "top": [
         {
@@ -5810,8 +5810,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 155,
-      "count_30d": 744,
+      "count_7d": 158,
+      "count_30d": 747,
       "kev_count": 36,
       "top": [
         {
@@ -6517,8 +6517,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 493,
-      "count_30d": 2575,
+      "count_7d": 500,
+      "count_30d": 2582,
       "kev_count": 244,
       "top": [
         {
@@ -7282,7 +7282,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 314,
-      "count_30d": 3373,
+      "count_30d": 3375,
       "kev_count": 289,
       "top": [
         {
