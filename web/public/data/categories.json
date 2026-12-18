@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 250,
-      "count_30d": 1124,
+      "count_7d": 258,
+      "count_30d": 1132,
       "kev_count": 336,
       "top": [
         {
@@ -746,8 +746,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 363,
-      "count_30d": 1664,
+      "count_7d": 370,
+      "count_30d": 1671,
       "kev_count": 318,
       "top": [
         {
@@ -1491,8 +1491,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 479,
-      "count_30d": 2298,
+      "count_7d": 482,
+      "count_30d": 2301,
       "kev_count": 36,
       "top": [
         {
@@ -2195,8 +2195,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1100,
-      "count_30d": 4697,
+      "count_7d": 1116,
+      "count_30d": 4713,
       "kev_count": 290,
       "top": [
         {
@@ -2930,8 +2930,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 214,
-      "count_30d": 883,
+      "count_7d": 217,
+      "count_30d": 886,
       "kev_count": 28,
       "top": [
         {
@@ -3638,8 +3638,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 677,
-      "count_30d": 3178,
+      "count_7d": 687,
+      "count_30d": 3188,
       "kev_count": 469,
       "top": [
         {
@@ -4390,8 +4390,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 337,
-      "count_30d": 1350,
+      "count_7d": 338,
+      "count_30d": 1351,
       "kev_count": 14,
       "top": [
         {
@@ -5083,8 +5083,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 183,
-      "count_30d": 941,
+      "count_7d": 185,
+      "count_30d": 943,
       "kev_count": 167,
       "top": [
         {
@@ -6508,8 +6508,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 555,
-      "count_30d": 2555,
+      "count_7d": 563,
+      "count_30d": 2563,
       "kev_count": 245,
       "top": [
         {
@@ -12424,8 +12424,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 51,
-      "count_30d": 147,
+      "count_7d": 71,
+      "count_30d": 167,
       "kev_count": 143,
       "top": [
         {
@@ -12680,6 +12680,108 @@
           "patch_url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
         },
         {
+          "id": "CVE-2026-144285",
+          "title": "Netis Systems MW5360 Router\n contains a hidden, undocumented function in its…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 10.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 10.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-18T09:17:47.107+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 10.0,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-134911",
+          "title": "DPS Telecom NetGuardian 832A G5 associates web administrative authorization…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-18T10:17:46.36+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-134905",
+          "title": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT\nships with hard-coded credentials for the…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-18T09:17:46.133+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-147536",
           "title": "In all versions of Crebri ERP, an unauthenticated attacker can access the…",
           "score": 10,
@@ -12919,6 +13021,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-149190",
+          "title": "DPS Telecom NetGuardian 832A G5 does not cryptographically verify the…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-18T10:17:49.42+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-147761",
           "title": "The Tozed ZLT X300 5G CPE router contains an OS command injection vulnerability…",
           "score": 9,
@@ -12982,142 +13118,6 @@
           "product_family": "ics_iot",
           "attack_types": [
             "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-127229",
-          "title": "The firmware update mechanism uses the standard WCH ISP protocol, which has no…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T12:17:51.707+09:00",
-          "poc_count": 0,
-          "epss": 0.0028,
-          "epss_percentile": 0.21,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-128092",
-          "title": "In single-application-slot builds with MCUBOOT_VALIDATE_PRIMARY_SLOT_ONCE…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T06:21:23.31+09:00",
-          "poc_count": 0,
-          "epss": 0.0027,
-          "epss_percentile": 0.19,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-126930",
-          "title": "Dynon SkyView applies no software interlock on the autopilot servo command…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-12T03:22:10.79+09:00",
-          "poc_count": 0,
-          "epss": 0.0051,
-          "epss_percentile": 0.44,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-123004",
-          "title": "A path traversal vulnerability exists in the profile import functionality that…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-11T12:20:20.56+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.71,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "path"
           ],
           "summary_what": null,
           "fix_versions": [],
