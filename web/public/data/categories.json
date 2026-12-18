@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 263,
-      "count_30d": 1123,
+      "count_7d": 266,
+      "count_30d": 1126,
       "kev_count": 336,
       "top": [
         {
@@ -746,8 +746,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 386,
-      "count_30d": 1651,
+      "count_7d": 389,
+      "count_30d": 1654,
       "kev_count": 318,
       "top": [
         {
@@ -1491,8 +1491,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 530,
-      "count_30d": 2249,
+      "count_7d": 535,
+      "count_30d": 2254,
       "kev_count": 36,
       "top": [
         {
@@ -2194,8 +2194,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1147,
-      "count_30d": 4666,
+      "count_7d": 1157,
+      "count_30d": 4676,
       "kev_count": 290,
       "top": [
         {
@@ -2934,8 +2934,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 216,
-      "count_30d": 862,
+      "count_7d": 217,
+      "count_30d": 863,
       "kev_count": 28,
       "top": [
         {
@@ -3640,8 +3640,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 697,
-      "count_30d": 3166,
+      "count_7d": 700,
+      "count_30d": 3169,
       "kev_count": 469,
       "top": [
         {
@@ -6506,8 +6506,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 564,
-      "count_30d": 2526,
+      "count_7d": 567,
+      "count_30d": 2529,
       "kev_count": 245,
       "top": [
         {
@@ -6633,6 +6633,40 @@
           "patch_url": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp"
         },
         {
+          "id": "CVE-2026-133146",
+          "title": "기본 보안 강화가 적용되지 않은 특정 배포 환경에서 자체 등록 검증이 부적절해 예약된 신원과 충돌하는 사용자 이름을 등록한 공격자가 일시적으로…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -0.4
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-20",
+          "kev_added_at": "2026-12-17",
+          "published_at": "2026-12-18T01:18:20.4+09:00",
+          "poc_count": 0,
+          "epss": 0.0085,
+          "epss_percentile": 0.60,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Pingam",
+          "product_family": null,
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": "기본 보안 강화가 적용되지 않은 특정 배포 환경에서 자체 등록 검증이 부적절해 예약된 신원과 충돌하는 사용자 이름을 등록한 공격자가 일시적으로 의도치 않은 권한 상승을 얻을 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2024-38474",
           "title": "mod_rewrite의 대체 인코딩 취약점으로 공격자가 설정상 허용된 디렉터리의 스크립트를 실행하거나 CGI 전용 스크립트 내용을 노출할 수…",
           "score": 58,
@@ -6667,42 +6701,6 @@
             "2.4.60"
           ],
           "patch_url": "https://httpd.apache.org/security/vulnerabilities_24.html"
-        },
-        {
-          "id": "CVE-2026-133146",
-          "title": "기본 보안 강화가 적용되지 않은 특정 배포 환경에서 자체 등록 검증이 부적절해 예약된 신원과 충돌하는 사용자 이름을 등록한 공격자가 일시적으로…",
-          "score": 58,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -0.4
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-12-20",
-          "kev_added_at": "2026-12-17",
-          "published_at": "2026-12-18T01:18:20.4+09:00",
-          "poc_count": 0,
-          "epss": 0.0085,
-          "epss_percentile": 0.60,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Pingam",
-          "product_family": null,
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": "기본 보안 강화가 적용되지 않은 특정 배포 환경에서 자체 등록 검증이 부적절해 예약된 신원과 충돌하는 사용자 이름을 등록한 공격자가 일시적으로 의도치 않은 권한 상승을 얻을 수 있습니다.",
-          "fix_versions": [
-            "8.0.2"
-          ],
-          "patch_url": null
         },
         {
           "id": "CVE-2024-25608",
@@ -7269,7 +7267,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 312,
-      "count_30d": 3550,
+      "count_30d": 3559,
       "kev_count": 289,
       "top": [
         {
@@ -9459,8 +9457,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 490,
-      "count_30d": 2466,
+      "count_7d": 494,
+      "count_30d": 2470,
       "kev_count": 27,
       "top": [
         {
@@ -13830,7 +13828,7 @@
       "key": "desktop",
       "label": "업무용·데스크톱 앱",
       "count_7d": 0,
-      "count_30d": 131,
+      "count_30d": 152,
       "kev_count": 70,
       "top": [
         {
@@ -13902,6 +13900,108 @@
             "4.0.9.8"
           ],
           "patch_url": "https://cert-portal.siemens.com/productcert/html/ssa-580366.html"
+        },
+        {
+          "id": "CVE-2026-130098",
+          "title": "Use after free in Microsoft Office Visio allows an unauthorized attacker to…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.9
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:16.46+09:00",
+          "poc_count": 0,
+          "epss": 0.0100,
+          "epss_percentile": 0.64,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130098"
+        },
+        {
+          "id": "CVE-2026-130095",
+          "title": "Use after free in Microsoft Office Visio allows an unauthorized attacker to…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.9
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:15.947+09:00",
+          "poc_count": 0,
+          "epss": 0.0100,
+          "epss_percentile": 0.64,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130095"
+        },
+        {
+          "id": "CVE-2026-129213",
+          "title": "Out-of-bounds read in Microsoft Office Visio allows an unauthorized attacker to…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.9
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:15.137+09:00",
+          "poc_count": 0,
+          "epss": 0.0072,
+          "epss_percentile": 0.55,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129213"
         },
         {
           "id": "CVE-2026-135338",
@@ -14004,6 +14104,40 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141661"
+        },
+        {
+          "id": "CVE-2026-130128",
+          "title": "Stack-based buffer overflow in Microsoft Office Access allows an unauthorized…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.7
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-09T03:21:21.86+09:00",
+          "poc_count": 0,
+          "epss": 0.0095,
+          "epss_percentile": 0.62,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Microsoft Office",
+          "product_family": "desktop",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130128"
         },
         {
           "id": "CVE-2026-141664",
@@ -14378,142 +14512,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130133"
-        },
-        {
-          "id": "CVE-2026-130097",
-          "title": "Stack-based buffer overflow in Microsoft Office Word allows an unauthorized…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.7
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:16.29+09:00",
-          "poc_count": 0,
-          "epss": 0.0093,
-          "epss_percentile": 0.62,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130097"
-        },
-        {
-          "id": "CVE-2026-135344",
-          "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.7
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:22:34.367+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.59,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135344"
-        },
-        {
-          "id": "CVE-2026-135336",
-          "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.7
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:22:33.003+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.59,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135336"
-        },
-        {
-          "id": "CVE-2026-133375",
-          "title": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.7
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:22:10.917+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.59,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Microsoft Office",
-          "product_family": "desktop",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133375"
         }
       ]
     }
