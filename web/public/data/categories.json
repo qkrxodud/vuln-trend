@@ -3,9 +3,9 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 266,
-      "count_30d": 1126,
-      "kev_count": 336,
+      "count_7d": 272,
+      "count_30d": 1132,
+      "kev_count": 340,
       "top": [
         {
           "id": "CVE-2026-142748",
@@ -116,6 +116,146 @@
             "9.4.0.033"
           ],
           "patch_url": "https://trust.barracuda.com/security/cve-2026-151754"
+        },
+        {
+          "id": "CVE-2026-152079",
+          "title": "운영체제 명령 삽입 취약점으로 로컬 공격자가 권한을 상승시킬 수 있습니다",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-18T00:24:44.807+09:00",
+          "poc_count": 0,
+          "epss": 0.0082,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.0",
+          "severity": "HIGH",
+          "primary_product": "Acronis Backup",
+          "product_family": "server",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "운영체제 명령 삽입 취약점으로 로컬 공격자가 권한을 상승시킬 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-146888",
+          "title": "A command injection vulnerability in the Audio, Web, and Video (AWV)…",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.0,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T01:18:01.11+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.0,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "MiCollab",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-155112",
+          "title": "A command injection vulnerability in the Audio, Web and Video Conferencing…",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T01:18:15.75+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "MiCollab",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-146859",
+          "title": "A command injection vulnerability in the Audio, Web, and Video Conferencing…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T01:18:00.62+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.2,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "MiCollab",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-145717",
@@ -590,165 +730,15 @@
             "26.4.303"
           ],
           "patch_url": "https://help.nextcloud.com/t/to-collabora-built-in-user-update-asap/250516"
-        },
-        {
-          "id": "CVE-2026-105134",
-          "title": "Replication Receiver의 취약점으로 원격 공격자가 OS 명령을 실행할 수 있습니다",
-          "score": 19,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 26.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -67.2
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-17",
-          "kev_added_at": "2026-10-14",
-          "published_at": "2026-10-04T16:16:33.48+09:00",
-          "poc_count": 0,
-          "epss": 0.88,
-          "epss_percentile": 0.998,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "AhsayCBS",
-          "product_family": "server",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "Replication Receiver의 취약점으로 원격 공격자가 OS 명령을 실행할 수 있습니다.",
-          "fix_versions": [
-            "9.15.2.70",
-            "10.3.4.45"
-          ],
-          "patch_url": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update"
-        },
-        {
-          "id": "CVE-2026-115560",
-          "title": "Session serializer mismatch can lead to remote code execution",
-          "score": 19,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 26.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.2,
-            "decay": -17.1
-          },
-          "why_now": "30일 내 악용 확률 상위 1%",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-20T00:17:24.61+09:00",
-          "poc_count": 0,
-          "epss": 0.88,
-          "epss_percentile": 0.998,
-          "cvss": 9.2,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2016-3081",
-          "title": "동적 메서드 호출이 활성화된 Apache Struts에서 연쇄 표현식 관련 취약점으로 원격 공격자가 임의 코드를 실행할 수 있습니다",
-          "score": 17,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 29.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -70.3
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-11",
-          "kev_added_at": "2026-10-08",
-          "published_at": "2016-04-26T23:59:02.207+09:00",
-          "poc_count": 0,
-          "epss": 0.97,
-          "epss_percentile": 0.999,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Apache Struts",
-          "product_family": "dev",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "동적 메서드 호출이 활성화된 Apache Struts에서 연쇄 표현식 관련 취약점으로 원격 공격자가 임의 코드를 실행할 수 있습니다.",
-          "fix_versions": [
-            "2.3.20.3",
-            "2.3.24.3",
-            "2.3.28.1"
-          ],
-          "patch_url": "http://www.oracle.com/technetwork/security-advisory/cpujul2016-2881720.html"
-        },
-        {
-          "id": "CVE-2026-106931",
-          "title": "OS 명령 삽입 취약점으로 공격자가 영향을 받는 시스템에서 root 또는 SYSTEM 권한으로 임의의 OS 명령을 실행할 수 있습니다",
-          "score": 15,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.8,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -43.6
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-23",
-          "kev_added_at": "2026-10-20",
-          "published_at": "2026-10-14T14:16:42.633+09:00",
-          "poc_count": 0,
-          "epss": 0.025,
-          "epss_percentile": 0.85,
-          "cvss": 7.8,
-          "cvss_version": "3.0",
-          "severity": "HIGH",
-          "primary_product": "SiteGuard",
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "OS 명령 삽입 취약점으로 공격자가 영향을 받는 시스템에서 root 또는 SYSTEM 권한으로 임의의 OS 명령을 실행할 수 있습니다.",
-          "fix_versions": [
-            "8.00",
-            "7.00",
-            "3.10"
-          ],
-          "patch_url": "https://www.eg-secure.co.jp/siteguard/news/alert-202610-1"
         }
       ]
     },
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 389,
-      "count_30d": 1654,
-      "kev_count": 318,
+      "count_7d": 398,
+      "count_30d": 1663,
+      "kev_count": 323,
       "top": [
         {
           "id": "CVE-2026-142748",
@@ -824,6 +814,111 @@
           "patch_url": "https://trust.barracuda.com/security/cve-2026-151754"
         },
         {
+          "id": "CVE-2026-152079",
+          "title": "운영체제 명령 삽입 취약점으로 로컬 공격자가 권한을 상승시킬 수 있습니다",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-18T00:24:44.807+09:00",
+          "poc_count": 0,
+          "epss": 0.0082,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.0",
+          "severity": "HIGH",
+          "primary_product": "Acronis Backup",
+          "product_family": "server",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "운영체제 명령 삽입 취약점으로 로컬 공격자가 권한을 상승시킬 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-146888",
+          "title": "A command injection vulnerability in the Audio, Web, and Video (AWV)…",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.0,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T01:18:01.11+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.0,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "MiCollab",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-155112",
+          "title": "A command injection vulnerability in the Audio, Web and Video Conferencing…",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T01:18:15.75+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "MiCollab",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2025-46337",
           "title": "PostgreSQL에서 사용자 제공 데이터로 pg_insert_id()를 호출할 때 쿼리 매개변수의 이스케이프가 부적절하면 공격자가 임의의…",
           "score": 58,
@@ -858,6 +953,75 @@
             "5.22.9"
           ],
           "patch_url": "https://github.com/ADOdb/ADOdb/commit/11107d6d6e5160b62e05dff8a3a2678cf0e3a426"
+        },
+        {
+          "id": "CVE-2026-146859",
+          "title": "A command injection vulnerability in the Audio, Web, and Video Conferencing…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T01:18:00.62+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.2,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "MiCollab",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-146857",
+          "title": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T01:18:00.427+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.2,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "MiCollab",
+          "product_family": null,
+          "attack_types": [
+            "injection"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-145717",
@@ -1297,202 +1461,14 @@
             "1.11.3"
           ],
           "patch_url": "https://github.com/signalwire/freeswitch/commit/7015f6a73ab3d67fed5fbfc277ecfb88a74c2a86"
-        },
-        {
-          "id": "CVE-2026-20320",
-          "title": "Cisco BroadWorks의 OCI XML 파서가 외부 엔티티를 기본 허용해 발생하는 취약점으로, 비인증 원격 공격자가 민감한 파일과 설정…",
-          "score": 24,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.8,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -34.1
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-24",
-          "kev_added_at": "2026-11-10",
-          "published_at": "2026-08-20T02:18:40.433+09:00",
-          "poc_count": 0,
-          "epss": 0.027,
-          "epss_percentile": 0.86,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Broadworks Application Delivery Platform",
-          "product_family": null,
-          "attack_types": [
-            "injection"
-          ],
-          "summary_what": "Cisco BroadWorks의 OCI XML 파서가 외부 엔티티를 기본 허용해 발생하는 취약점으로, 비인증 원격 공격자가 민감한 파일과 설정 정보를 읽을 수 있습니다.",
-          "fix_versions": [
-            "ri.2026.07"
-          ],
-          "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt"
-        },
-        {
-          "id": "CVE-2026-110447",
-          "title": "CODE 서버가 실행 중이지 않을 때 proxy.php의 OS 명령 주입 취약점으로 원격 코드 실행이 가능하며, 실제 악용 사례가 보고되었습니다",
-          "score": 23,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 23.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -60.1
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-26",
-          "kev_added_at": "2026-10-23",
-          "published_at": "2026-10-14T12:17:20.683+09:00",
-          "poc_count": 0,
-          "epss": 0.77,
-          "epss_percentile": 0.996,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Collabora Online",
-          "product_family": "server",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "CODE 서버가 실행 중이지 않을 때 proxy.php의 OS 명령 주입 취약점으로 원격 코드 실행이 가능하며, 실제 악용 사례가 보고되었습니다.",
-          "fix_versions": [
-            "26.4.303"
-          ],
-          "patch_url": "https://help.nextcloud.com/t/to-collabora-built-in-user-update-asap/250516"
-        },
-        {
-          "id": "CVE-2026-105134",
-          "title": "Replication Receiver의 취약점으로 원격 공격자가 OS 명령을 실행할 수 있습니다",
-          "score": 19,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 26.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -67.2
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-17",
-          "kev_added_at": "2026-10-14",
-          "published_at": "2026-10-04T16:16:33.48+09:00",
-          "poc_count": 0,
-          "epss": 0.88,
-          "epss_percentile": 0.998,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "AhsayCBS",
-          "product_family": "server",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "Replication Receiver의 취약점으로 원격 공격자가 OS 명령을 실행할 수 있습니다.",
-          "fix_versions": [
-            "9.15.2.70",
-            "10.3.4.45"
-          ],
-          "patch_url": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update"
-        },
-        {
-          "id": "CVE-2026-114625",
-          "title": "인증된 사용자가 운영자 권한을 얻어 내부 전용 기능에 접근하고 VCO 호스트와 관리 데이터의 기밀성·무결성·가용성을 침해할 수 있습니다",
-          "score": 17,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 2.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -45.4
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-26",
-          "kev_added_at": "2026-10-23",
-          "published_at": "2026-10-23T06:17:16.87+09:00",
-          "poc_count": 0,
-          "epss": 0.090,
-          "epss_percentile": 0.95,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "VeloCloud Orchestrator",
-          "product_family": "network",
-          "attack_types": [
-            "injection"
-          ],
-          "summary_what": "인증된 사용자가 운영자 권한을 얻어 내부 전용 기능에 접근하고 VCO 호스트와 관리 데이터의 기밀성·무결성·가용성을 침해할 수 있습니다.",
-          "fix_versions": [
-            "5.2.3.18",
-            "6.1.3.10",
-            "6.4.2.12"
-          ],
-          "patch_url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24838-security-advisory-0199"
-        },
-        {
-          "id": "CVE-2016-3081",
-          "title": "동적 메서드 호출이 활성화된 Apache Struts에서 연쇄 표현식 관련 취약점으로 원격 공격자가 임의 코드를 실행할 수 있습니다",
-          "score": 17,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 29.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -70.3
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-11",
-          "kev_added_at": "2026-10-08",
-          "published_at": "2016-04-26T23:59:02.207+09:00",
-          "poc_count": 0,
-          "epss": 0.97,
-          "epss_percentile": 0.999,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Apache Struts",
-          "product_family": "dev",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "동적 메서드 호출이 활성화된 Apache Struts에서 연쇄 표현식 관련 취약점으로 원격 공격자가 임의 코드를 실행할 수 있습니다.",
-          "fix_versions": [
-            "2.3.20.3",
-            "2.3.24.3",
-            "2.3.28.1"
-          ],
-          "patch_url": "http://www.oracle.com/technetwork/security-advisory/cpujul2016-2881720.html"
         }
       ]
     },
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 535,
-      "count_30d": 2254,
+      "count_7d": 543,
+      "count_30d": 2262,
       "kev_count": 36,
       "top": [
         {
@@ -2194,9 +2170,9 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1157,
-      "count_30d": 4676,
-      "kev_count": 290,
+      "count_7d": 1177,
+      "count_30d": 4696,
+      "kev_count": 291,
       "top": [
         {
           "id": "CVE-2022-0342",
@@ -2497,6 +2473,40 @@
           "patch_url": "https://trust.barracuda.com/security/cve-2026-151754"
         },
         {
+          "id": "CVE-2026-152070",
+          "title": "Local privilege escalation due to improper authorization in system log…",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-18T00:24:42.45+09:00",
+          "poc_count": 0,
+          "epss": 0.0014,
+          "epss_percentile": 0.03,
+          "cvss": 8.8,
+          "cvss_version": "3.0",
+          "severity": "HIGH",
+          "primary_product": "Acronis Backup",
+          "product_family": "server",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-120017",
           "title": "특정 구성에서 인증 어설션 검증이 불충분해 인증되지 않은 공격자가 인증을 우회하고 임의 사용자, 권한 있는 계정까지 가장해 시스템을 장악할 수…",
           "score": 58,
@@ -2601,6 +2611,40 @@
           "patch_url": "https://my.f5.com/manage/s/article/K000160916"
         },
         {
+          "id": "CVE-2026-146879",
+          "title": "A use of hard-coded credentials vulnerability in the Audio, Web and Video…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T01:18:00.943+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 6.5,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": "MiCollab",
+          "product_family": null,
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-154269",
           "title": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful…",
           "score": 55,
@@ -2674,40 +2718,6 @@
             "8.0.3"
           ],
           "patch_url": "https://fortiguard.fortinet.com/psirt/#9222"
-        },
-        {
-          "id": "CVE-2026-80325",
-          "title": "인증된 사용자가 정책 객체 검증을 악용해 IDM 서버에서 임의 스크립트를 실행하고 애플리케이션을 무단으로 제어할 수 있는 취약점입니다",
-          "score": 51,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 9.9,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -19.3
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-12-07",
-          "kev_added_at": "2026-12-04",
-          "published_at": "2026-12-03T06:18:17.43+09:00",
-          "poc_count": 0,
-          "epss": 0.33,
-          "epss_percentile": 0.98,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Pingidm",
-          "product_family": null,
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "인증된 사용자가 정책 객체 검증을 악용해 IDM 서버에서 임의 스크립트를 실행하고 애플리케이션을 무단으로 제어할 수 있는 취약점입니다.",
-          "fix_versions": [],
-          "patch_url": null
         },
         {
           "id": "CVE-2026-132165",
@@ -2891,51 +2901,14 @@
             "1.9.3"
           ],
           "patch_url": "https://security-advisory.acronis.com/advisories/SEC-12645"
-        },
-        {
-          "id": "CVE-2026-133469",
-          "title": "인증 토큰 쿠키 파싱 취약점으로, 공격자는 다른 사용자의 인증을 우회하고 재사용 가능한 로그인 토큰 ID를 탈취할 수 있습니다",
-          "score": 41,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 10.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -28.8
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-28",
-          "kev_added_at": "2026-11-25",
-          "published_at": "2026-11-24T02:17:31.78+09:00",
-          "poc_count": 0,
-          "epss": 0.33,
-          "epss_percentile": 0.98,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Xen Orchestra Server",
-          "product_family": null,
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "인증 토큰 쿠키 파싱 취약점으로, 공격자는 다른 사용자의 인증을 우회하고 재사용 가능한 로그인 토큰 ID를 탈취할 수 있습니다.",
-          "fix_versions": [
-            "5.211.2",
-            "5.213.1"
-          ],
-          "patch_url": "https://github.com/vatesfr/xen-orchestra/commit/50166fe3a49c02069d35ba9046ca4a1f77f4e11d"
         }
       ]
     },
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 217,
-      "count_30d": 863,
+      "count_7d": 221,
+      "count_30d": 867,
       "kev_count": 28,
       "top": [
         {
@@ -3640,8 +3613,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 700,
-      "count_30d": 3169,
+      "count_7d": 704,
+      "count_30d": 3174,
       "kev_count": 469,
       "top": [
         {
@@ -4392,8 +4365,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 336,
-      "count_30d": 1345,
+      "count_7d": 343,
+      "count_30d": 1352,
       "kev_count": 14,
       "top": [
         {
@@ -4457,6 +4430,40 @@
           "epss_percentile": 0.45,
           "cvss": 10.0,
           "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-140183",
+          "title": "Apache Pinot 0.5.0 through 1.6.0 can spend excessive controller worker time…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-18T00:23:17.747+09:00",
+          "poc_count": 0,
+          "epss": 0.0036,
+          "epss_percentile": 0.32,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
           "product_family": null,
@@ -5044,49 +5051,15 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-104655",
-          "title": "In Eclipse Grizzly versions before 5.0.3, the asynchronous write queue of a…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T02:17:51.927+09:00",
-          "poc_count": 0,
-          "epss": 0.0053,
-          "epss_percentile": 0.46,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 185,
-      "count_30d": 922,
-      "kev_count": 167,
+      "count_7d": 188,
+      "count_30d": 925,
+      "kev_count": 168,
       "top": [
         {
           "id": "CVE-2026-142383",
@@ -5125,6 +5098,40 @@
             "8.0.6"
           ],
           "patch_url": "https://fortiguard.fortinet.com/psirt/#7607"
+        },
+        {
+          "id": "CVE-2026-146868",
+          "title": "인증된 공격자가 업로드 파일 검증 미흡을 악용해 임의 파일을 올리고 웹 서버 권한으로 코드를 실행해 민감 정보와 시스템·애플리케이션 데이터에…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T00:18:20.373+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "MiCollab and MiVoice",
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": "인증된 공격자가 업로드 파일 검증 미흡을 악용해 임의 파일을 올리고 웹 서버 권한으로 코드를 실행해 민감 정보와 시스템·애플리케이션 데이터에 접근하거나 서비스를 방해할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-58072",
@@ -5763,48 +5770,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-153054",
-          "title": "Path traversal, symlink following, and race conditions in instance and volume…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 9.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-19T01:18:13.27+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 164,
-      "count_30d": 741,
+      "count_7d": 169,
+      "count_30d": 746,
       "kev_count": 36,
       "top": [
         {
@@ -6506,9 +6479,9 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 567,
-      "count_30d": 2529,
-      "kev_count": 245,
+      "count_7d": 585,
+      "count_30d": 2547,
+      "kev_count": 246,
       "top": [
         {
           "id": "CVE-2026-105519",
@@ -6703,6 +6676,74 @@
           "patch_url": "https://httpd.apache.org/security/vulnerabilities_24.html"
         },
         {
+          "id": "CVE-2026-155111",
+          "title": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of…",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.1,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T01:18:15.587+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.1,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "MiCollab",
+          "product_family": null,
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-155117",
+          "title": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel…",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-21",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-19T00:18:32.153+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "MiCollab",
+          "product_family": null,
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2024-25608",
           "title": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older…",
           "score": 54,
@@ -6811,40 +6852,6 @@
             "11.4.14"
           ],
           "patch_url": "https://www.drupal.org/sa-core-2026-019"
-        },
-        {
-          "id": "CVE-2026-80326",
-          "title": "관리 객체 복사 과정에서 필드 수준 접근 제어가 제대로 보존되지 않아 권한이 낮은 사용자가 이를 우회하고 권한을 높이거나 애플리케이션을…",
-          "score": 43,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -16.4
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-12-07",
-          "kev_added_at": "2026-12-04",
-          "published_at": "2026-12-03T06:18:17.59+09:00",
-          "poc_count": 0,
-          "epss": 0.020,
-          "epss_percentile": 0.81,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Pingidm",
-          "product_family": null,
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": "관리 객체 복사 과정에서 필드 수준 접근 제어가 제대로 보존되지 않아 권한이 낮은 사용자가 이를 우회하고 권한을 높이거나 애플리케이션을 무단으로 제어할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
         },
         {
           "id": "CVE-2023-25915",
@@ -7222,42 +7229,6 @@
             "1.1.22.0"
           ],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-118527",
-          "title": "예측 가능한 파일명 사용으로 인증된 원격 공격자가 디스크의 알려진 위치에 공격자 제어 콘텐츠를 업로드할 수 있습니다",
-          "score": 20,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 2.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 4.3,
-            "decay": -36.3
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-13",
-          "kev_added_at": "2026-10-30",
-          "published_at": "2026-11-04T00:17:24.92+09:00",
-          "poc_count": 0,
-          "epss": 0.078,
-          "epss_percentile": 0.94,
-          "cvss": 4.3,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "Ivanti Connect Secure",
-          "product_family": "network",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": "예측 가능한 파일명 사용으로 인증된 원격 공격자가 디스크의 알려진 위치에 공격자 제어 콘텐츠를 업로드할 수 있습니다.",
-          "fix_versions": [
-            "25.1.1.3"
-          ],
-          "patch_url": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935?language=en_US"
         }
       ]
     }
@@ -7267,7 +7238,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 312,
-      "count_30d": 3559,
+      "count_30d": 3560,
       "kev_count": 289,
       "top": [
         {
@@ -8004,7 +7975,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 254,
-      "count_30d": 715,
+      "count_30d": 716,
       "kev_count": 113,
       "top": [
         {
@@ -10215,9 +10186,9 @@
     {
       "key": "server",
       "label": "서버·DB·미들웨어",
-      "count_7d": 0,
-      "count_30d": 66,
-      "kev_count": 170,
+      "count_7d": 2,
+      "count_30d": 70,
+      "kev_count": 172,
       "top": [
         {
           "id": "CVE-2023-45648",
@@ -10256,6 +10227,75 @@
             "10.1.14"
           ],
           "patch_url": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp"
+        },
+        {
+          "id": "CVE-2026-152079",
+          "title": "운영체제 명령 삽입 취약점으로 로컬 공격자가 권한을 상승시킬 수 있습니다",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-18T00:24:44.807+09:00",
+          "poc_count": 0,
+          "epss": 0.0082,
+          "epss_percentile": 0.59,
+          "cvss": 8.8,
+          "cvss_version": "3.0",
+          "severity": "HIGH",
+          "primary_product": "Acronis Backup",
+          "product_family": "server",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "운영체제 명령 삽입 취약점으로 로컬 공격자가 권한을 상승시킬 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-152070",
+          "title": "Local privilege escalation due to improper authorization in system log…",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-18",
+          "published_at": "2026-12-18T00:24:42.45+09:00",
+          "poc_count": 0,
+          "epss": 0.0014,
+          "epss_percentile": 0.03,
+          "cvss": 8.8,
+          "cvss_version": "3.0",
+          "severity": "HIGH",
+          "primary_product": "Acronis Backup",
+          "product_family": "server",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2024-38474",
@@ -10866,78 +10906,6 @@
             "16.0.20326.20440"
           ],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130196"
-        },
-        {
-          "id": "CVE-2026-102490",
-          "title": "Zammad packages built with packager.io (DEB and RPM) could have allowed a local…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 3.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.8,
-            "decay": -51.1
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-05",
-          "kev_added_at": "2026-10-02",
-          "published_at": "2026-10-01T02:16:40.707+09:00",
-          "poc_count": 0,
-          "epss": 0.12,
-          "epss_percentile": 0.96,
-          "cvss": 7.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Zammad",
-          "product_family": "server",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "7.2.2"
-          ],
-          "patch_url": "https://github.com/zammad/zammad/security/advisories/GHSA-p97w-927q-8vxq"
-        },
-        {
-          "id": "CVE-2026-136562",
-          "title": "Heap-based buffer overflow in Microsoft Office SharePoint allows an…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 1.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -2.2
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:22:37.45+09:00",
-          "poc_count": 0,
-          "epss": 0.053,
-          "epss_percentile": 0.92,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Microsoft SharePoint Server",
-          "product_family": "server",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "16.0.20326.20440"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136562"
         }
       ]
     },
@@ -13828,7 +13796,7 @@
       "key": "desktop",
       "label": "업무용·데스크톱 앱",
       "count_7d": 0,
-      "count_30d": 152,
+      "count_30d": 163,
       "kev_count": 70,
       "top": [
         {
