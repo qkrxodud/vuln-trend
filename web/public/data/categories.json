@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 225,
-      "count_30d": 1075,
+      "count_7d": 245,
+      "count_30d": 1095,
       "kev_count": 340,
       "top": [
         {
@@ -736,8 +736,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 324,
-      "count_30d": 1551,
+      "count_7d": 350,
+      "count_30d": 1577,
       "kev_count": 323,
       "top": [
         {
@@ -1467,8 +1467,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 475,
-      "count_30d": 2082,
+      "count_7d": 526,
+      "count_30d": 2133,
       "kev_count": 36,
       "top": [
         {
@@ -1621,6 +1621,142 @@
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
         },
         {
+          "id": "CVE-2026-18088",
+          "title": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:22:27.167+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.3,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-156044",
+          "title": "AVideo before 29.11.0 contains a cross-site scripting vulnerability where…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:16:49.183+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.3,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-156043",
+          "title": "AVideo before 29.11.0 contains a cross-site scripting vulnerability where…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:16:48.99+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.3,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-151203",
+          "title": "Summary\n\nAnyone who can get a Livebook user to open a notebook and execute a…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:13:05.613+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.9,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-119540",
           "title": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated…",
           "score": 9,
@@ -1655,6 +1791,108 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-156079",
+          "title": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:16:55.92+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-156144",
+          "title": "Snipe-IT before 8.8.1 contains a CSS sanitizer bypass vulnerability in…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:17:10.553+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-156054",
+          "title": "WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:16:51.113+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-155732",
           "title": "XWiki Platform is a generic wiki platform",
           "score": 9,
@@ -1678,6 +1916,40 @@
           "epss_percentile": 0.54,
           "cvss": 8.7,
           "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-156080",
+          "title": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:16:56.13+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.6,
+          "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
@@ -1859,302 +2131,29 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-155510",
-          "title": "XWiki Platform is a generic wiki platform",
-          "score": 8,
+          "id": "CVE-2026-155356",
+          "title": "Stump before 0.1.15 contains a stored cross-site scripting vulnerability in the…",
+          "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.5,
-            "decay": -0.3
+            "cvss": 8.7,
+            "decay": -0.4
           },
-          "why_now": "CVSS 8.5, 최근 공개",
+          "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-18T19:17:59.953+09:00",
-          "poc_count": 0,
-          "epss": 0.0070,
-          "epss_percentile": 0.54,
-          "cvss": 8.5,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-151340",
-          "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T06:22:04.767+09:00",
-          "poc_count": 0,
-          "epss": 0.0065,
-          "epss_percentile": 0.52,
-          "cvss": 8.8,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss",
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-125649",
-          "title": "Improper neutralization of input during web page generation ('cross-site…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.7
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T01:18:58.337+09:00",
-          "poc_count": 0,
-          "epss": 0.0078,
-          "epss_percentile": 0.57,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-122036",
-          "title": "Stored cross-site scripting in the control-plane GUI resource viewer of Kong…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.7
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T01:18:51.957+09:00",
-          "poc_count": 0,
-          "epss": 0.0068,
-          "epss_percentile": 0.53,
-          "cvss": 8.8,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-151477",
-          "title": "Joomla Extension - digital-peak.com - Stored XSS in media manager modals in…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T21:18:47.583+09:00",
+          "published_at": "2026-12-18T08:21:11.487+09:00",
           "poc_count": 0,
           "epss": 0.0061,
-          "epss_percentile": 0.50,
-          "cvss": 8.4,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-149339",
-          "title": "Joomla Extension - joomboost.com - Stored XSS in names, descriptions, social…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T09:18:41.583+09:00",
-          "poc_count": 0,
-          "epss": 0.0091,
-          "epss_percentile": 0.61,
-          "cvss": 8.6,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-146794",
-          "title": "Joomla Extension - extensionsforjoomla.com - Unauthenticated stored XSS in room…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T06:21:38.06+09:00",
-          "poc_count": 0,
-          "epss": 0.0055,
-          "epss_percentile": 0.47,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-140311",
-          "title": "An authenticated user with upload access submits an HTML file containing an…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-16T07:19:44.413+09:00",
-          "poc_count": 0,
-          "epss": 0.0065,
-          "epss_percentile": 0.52,
+          "epss_percentile": 0.51,
           "cvss": 8.7,
           "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-146786",
-          "title": "Joomla Extension - joomlatools.com - Stored XSS in titles, author names and…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T06:21:37.01+09:00",
-          "poc_count": 0,
-          "epss": 0.0083,
-          "epss_percentile": 0.59,
-          "cvss": 8.4,
-          "cvss_version": "4.0",
           "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
@@ -2170,8 +2169,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1046,
-      "count_30d": 4357,
+      "count_7d": 1148,
+      "count_30d": 4459,
       "kev_count": 291,
       "top": [
         {
@@ -2907,8 +2906,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 202,
-      "count_30d": 798,
+      "count_7d": 237,
+      "count_30d": 833,
       "kev_count": 28,
       "top": [
         {
@@ -3024,6 +3023,76 @@
             "4.8.0"
           ],
           "patch_url": "https://strapi.io/blog/security-disclosure-of-vulnerabilities-cve"
+        },
+        {
+          "id": "CVE-2026-155382",
+          "title": "Tapflow is a self-hosted platform for streaming iOS and Android simulators",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:16:05.17+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info",
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-153059",
+          "title": "A security issue was discovered in Cluster API Provider Azure (CAPZ) versions…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:14:28.867+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info",
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-151906",
@@ -3370,6 +3439,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-154286",
+          "title": "Observable Timing Discrepancy vulnerability in nerves-project nerves_ssh…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:15:16.027+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.2,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-149821",
           "title": "Placeholders in finisher options of the form framework are resolved without…",
           "score": 8,
@@ -3505,116 +3608,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-125457",
-          "title": "Exposure of sensitive information to an unauthorized actor in M365 Copilot…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 8.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T08:19:14.987+09:00",
-          "poc_count": 0,
-          "epss": 0.0099,
-          "epss_percentile": 0.64,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-149856",
-          "title": "Cookie::Jar versions before 0.5.0 for Perl send cookies set without a Domain…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-16T07:19:53.117+09:00",
-          "poc_count": 0,
-          "epss": 0.0067,
-          "epss_percentile": 0.53,
-          "cvss": 8.6,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-127521",
-          "title": "Vulnerability in the Oracle Customer Support product of Oracle E-Business Suite…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -0.8
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-16T07:19:27.003+09:00",
-          "poc_count": 0,
-          "epss": 0.0056,
-          "epss_percentile": 0.47,
-          "cvss": 8.6,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 660,
-      "count_30d": 3051,
+      "count_7d": 683,
+      "count_30d": 3074,
       "kev_count": 469,
       "top": [
         {
@@ -4327,27 +4328,27 @@
           "patch_url": "https://support.apple.com/en-us/149225"
         },
         {
-          "id": "CVE-2026-154160",
-          "title": "A vulnerability was identified in D-Link DIR-615 5.11RU",
+          "id": "CVE-2026-156191",
+          "title": "A vulnerability was identified in Symetrix Edge Audio DSP 1.26",
           "score": 10,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.6,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 10.0,
-            "decay": -0.7
+            "decay": 0.0
           },
           "why_now": "CVSS 10.0, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-17T08:17:49.007+09:00",
+          "published_at": "2026-12-21T06:17:18.577+09:00",
           "poc_count": 0,
-          "epss": 0.019,
-          "epss_percentile": 0.80,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 10.0,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
@@ -4365,8 +4366,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 290,
-      "count_30d": 1245,
+      "count_7d": 324,
+      "count_30d": 1279,
       "kev_count": 14,
       "top": [
         {
@@ -5057,8 +5058,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 165,
-      "count_30d": 857,
+      "count_7d": 181,
+      "count_30d": 873,
       "kev_count": 168,
       "top": [
         {
@@ -5706,6 +5707,41 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-155382",
+          "title": "Tapflow is a self-hosted platform for streaming iOS and Android simulators",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:16:05.17+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info",
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-153054",
           "title": "Path traversal, symlink following, and race conditions in instance and volume…",
           "score": 10,
@@ -5738,48 +5774,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-152461",
-          "title": "Unrestricted Upload of File with Dangerous Type vulnerability in HustleWP Ultra…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 10.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T17:17:47.84+09:00",
-          "poc_count": 0,
-          "epss": 0.0052,
-          "epss_percentile": 0.45,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 135,
-      "count_30d": 707,
+      "count_7d": 151,
+      "count_30d": 723,
       "kev_count": 36,
       "top": [
         {
@@ -6238,129 +6240,27 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-32855",
-          "title": "IFM (Improved File Manager) before 4.2.0 contains a server-side request forgery…",
+          "id": "CVE-2026-156181",
+          "title": "BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-19T05:19:17.47+09:00",
-          "poc_count": 0,
-          "epss": 0.0083,
-          "epss_percentile": 0.59,
-          "cvss": 8.6,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-152326",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Syed Balkhi WPChat – Live…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.3
+            "decay": 0.0
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-18T23:18:04.823+09:00",
+          "published_at": "2026-12-21T06:17:18.127+09:00",
           "poc_count": 0,
-          "epss": 0.0033,
-          "epss_percentile": 0.27,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-150850",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in DevItems HashBar – WordPress…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T23:18:03.833+09:00",
-          "poc_count": 0,
-          "epss": 0.0033,
-          "epss_percentile": 0.27,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-144184",
-          "title": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T19:17:56.53+09:00",
-          "poc_count": 0,
-          "epss": 0.0032,
-          "epss_percentile": 0.26,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -6374,27 +6274,27 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-150961",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in weDevs WP ERP erp allows…",
+          "id": "CVE-2026-152464",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Iqonic Design KiviCare…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.3
+            "decay": 0.0
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-18T18:18:17.397+09:00",
+          "published_at": "2026-12-21T06:14:03.363+09:00",
           "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -6408,27 +6308,27 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-150845",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Mohamed Magdy Quill Forms…",
+          "id": "CVE-2026-152428",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in MailerPress Team MailerPress…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.3
+            "decay": 0.0
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-18T18:18:16.74+09:00",
+          "published_at": "2026-12-21T06:13:59.803+09:00",
           "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -6442,27 +6342,129 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-150818",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Acowebs Dynamic Pricing With…",
+          "id": "CVE-2026-152427",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in WPManageNinja Best Payments…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.3
+            "decay": 0.0
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-18T18:18:16.277+09:00",
+          "published_at": "2026-12-21T06:13:59.6+09:00",
           "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-152395",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in ThemeGrill Magazine Blocks…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:13:56.81+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-152378",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in WPManageNinja Fluent Connect…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:13:55.527+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-152377",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in WPCreatix VidShop…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T06:13:55.36+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -6480,8 +6482,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 526,
-      "count_30d": 2398,
+      "count_7d": 583,
+      "count_30d": 2455,
       "kev_count": 246,
       "top": [
         {
@@ -9429,8 +9431,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 452,
-      "count_30d": 2214,
+      "count_7d": 556,
+      "count_30d": 2318,
       "kev_count": 27,
       "top": [
         {
