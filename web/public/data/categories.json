@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 245,
-      "count_30d": 1095,
+      "count_7d": 247,
+      "count_30d": 1097,
       "kev_count": 340,
       "top": [
         {
@@ -736,8 +736,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 350,
-      "count_30d": 1577,
+      "count_7d": 353,
+      "count_30d": 1580,
       "kev_count": 323,
       "top": [
         {
@@ -2169,8 +2169,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1148,
-      "count_30d": 4459,
+      "count_7d": 1155,
+      "count_30d": 4466,
       "kev_count": 291,
       "top": [
         {
@@ -2906,8 +2906,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 237,
-      "count_30d": 833,
+      "count_7d": 242,
+      "count_30d": 838,
       "kev_count": 28,
       "top": [
         {
@@ -3187,6 +3187,40 @@
           "cvss": 9.1,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-91975",
+          "title": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-21T08:16:05.507+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
@@ -3574,48 +3608,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-149239",
-          "title": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4]…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T18:18:15.517+09:00",
-          "poc_count": 0,
-          "epss": 0.0036,
-          "epss_percentile": 0.31,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 683,
-      "count_30d": 3074,
+      "count_7d": 686,
+      "count_30d": 3077,
       "kev_count": 469,
       "top": [
         {
@@ -5058,8 +5058,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 181,
-      "count_30d": 873,
+      "count_7d": 183,
+      "count_30d": 875,
       "kev_count": 168,
       "top": [
         {
@@ -5780,8 +5780,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 151,
-      "count_30d": 723,
+      "count_7d": 153,
+      "count_30d": 725,
       "kev_count": 36,
       "top": [
         {
