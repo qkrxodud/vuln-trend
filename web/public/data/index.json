@@ -452,14 +452,16 @@
     "cvss": 9.9,
     "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "MiCollab and MiVoice",
+    "primary_product": "Micollab",
     "product_family": null,
     "attack_types": [
       "path"
     ],
     "summary_what": "인증된 공격자가 업로드 파일 검증 미흡을 악용해 임의 파일을 올리고 웹 서버 권한으로 코드를 실행해 민감 정보와 시스템·애플리케이션 데이터에 접근하거나 서비스를 방해할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.3.0.105"
+    ],
+    "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
   },
   {
     "id": "CVE-2025-54249",
@@ -496,6 +498,42 @@
     "patch_url": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html"
   },
   {
+    "id": "CVE-2026-155111",
+    "title": "안전하지 않은 웹 서버 설정으로 인증되지 않은 공격자가 악성 콘텐츠를 실행해 웹 서버 권한으로 임의 코드를 실행하고 정보 유출, 시스템·데이터…",
+    "score": 57,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.5,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": -3.1
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-21",
+    "kev_added_at": "2026-12-18",
+    "published_at": "2026-12-19T01:18:15.587+09:00",
+    "poc_count": 0,
+    "epss": 0.018,
+    "epss_percentile": 0.79,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Micollab",
+    "product_family": null,
+    "attack_types": [
+      "other"
+    ],
+    "summary_what": "안전하지 않은 웹 서버 설정으로 인증되지 않은 공격자가 악성 콘텐츠를 실행해 웹 서버 권한으로 임의 코드를 실행하고 정보 유출, 시스템·데이터 변경 또는 서비스 중단을 일으킬 수 있습니다.",
+    "fix_versions": [
+      "10.3.0.105"
+    ],
+    "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+  },
+  {
     "id": "CVE-2026-146888",
     "title": "Mitel MiCollab의 AWV 회의 구성요소에서 입력값 검증 미흡으로 발생하는 명령어 삽입 취약점으로, 공격자는 활성 회의 식별자를 알고…",
     "score": 57,
@@ -520,15 +558,17 @@
     "cvss": 9.0,
     "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "MiCollab",
+    "primary_product": "Micollab",
     "product_family": null,
     "attack_types": [
       "rce",
       "injection"
     ],
     "summary_what": "Mitel MiCollab의 AWV 회의 구성요소에서 입력값 검증 미흡으로 발생하는 명령어 삽입 취약점으로, 공격자는 활성 회의 식별자를 알고 있으면 인증 없이 원격 코드 실행을 할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.3.0.105"
+    ],
+    "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
   },
   {
     "id": "CVE-2026-131524",
@@ -627,15 +667,17 @@
     "cvss": 8.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": "MiCollab",
+    "primary_product": "Micollab",
     "product_family": null,
     "attack_types": [
       "rce",
       "injection"
     ],
     "summary_what": "Mitel MiCollab의 AWV 구성 요소에서 입력값 검증 미흡으로 명령 삽입이 발생해, 인증된 공격자가 시스템에서 임의 명령을 실행하고 원격 코드 실행을 할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.3.0.105"
+    ],
+    "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
   },
   {
     "id": "CVE-2024-37152",
@@ -741,42 +783,10 @@
       "injection"
     ],
     "summary_what": "운영체제 명령 삽입 취약점으로 로컬 공격자가 권한을 상승시킬 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
-  },
-  {
-    "id": "CVE-2026-155111",
-    "title": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of…",
-    "score": 56,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.5,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.1,
-      "decay": -3.1
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-12-21",
-    "kev_added_at": "2026-12-18",
-    "published_at": "2026-12-19T01:18:15.587+09:00",
-    "poc_count": 0,
-    "epss": 0.018,
-    "epss_percentile": 0.79,
-    "cvss": 8.1,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "MiCollab",
-    "product_family": null,
-    "attack_types": [
-      "other"
+    "fix_versions": [
+      "1.9.3"
     ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "patch_url": "https://security-advisory.acronis.com/advisories/SEC-12778"
   },
   {
     "id": "CVE-2026-86934",
@@ -877,15 +887,17 @@
     "cvss": 7.2,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": "MiCollab",
+    "primary_product": "Micollab",
     "product_family": null,
     "attack_types": [
       "rce",
       "injection"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.3.0.105"
+    ],
+    "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
   },
   {
     "id": "CVE-2026-152070",
@@ -918,8 +930,10 @@
       "auth"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "1.9.3"
+    ],
+    "patch_url": "https://security-advisory.acronis.com/advisories/SEC-12765"
   },
   {
     "id": "CVE-2026-155117",
@@ -946,14 +960,16 @@
     "cvss": 7.8,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": "MiCollab",
+    "primary_product": "Micollab",
     "product_family": null,
     "attack_types": [
       "other"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.3.0.105"
+    ],
+    "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
   },
   {
     "id": "CVE-2026-146857",
@@ -980,14 +996,16 @@
     "cvss": 7.2,
     "cvss_version": "3.1",
     "severity": "HIGH",
-    "primary_product": "MiCollab",
+    "primary_product": "Micollab",
     "product_family": null,
     "attack_types": [
       "injection"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.3.0.105"
+    ],
+    "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
   },
   {
     "id": "CVE-2025-4388",
@@ -1087,14 +1105,16 @@
     "cvss": 6.5,
     "cvss_version": "3.1",
     "severity": "MEDIUM",
-    "primary_product": "MiCollab",
+    "primary_product": "Micollab",
     "product_family": null,
     "attack_types": [
       "auth"
     ],
     "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.3.0.105"
+    ],
+    "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
   },
   {
     "id": "CVE-2025-46337",
