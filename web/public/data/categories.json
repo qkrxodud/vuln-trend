@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 293,
-      "count_30d": 1179,
+      "count_7d": 305,
+      "count_30d": 1191,
       "kev_count": 341,
       "top": [
         {
@@ -741,8 +741,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 405,
-      "count_30d": 1673,
+      "count_7d": 420,
+      "count_30d": 1688,
       "kev_count": 324,
       "top": [
         {
@@ -1481,8 +1481,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 575,
-      "count_30d": 2367,
+      "count_7d": 581,
+      "count_30d": 2373,
       "kev_count": 36,
       "top": [
         {
@@ -2044,6 +2044,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-158933",
+          "title": "Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-24T02:18:20.503+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-158883",
           "title": "Gravitee API Management through 4.9.42, 4.10.x before 4.10.48, 4.11.x before…",
           "score": 9,
@@ -2144,48 +2178,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-121490",
-          "title": "The Ninja Job Board WordPress plugin before 2.0.0 does not sanitise and escape…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-21T05:35:03.87+09:00",
-          "poc_count": 0,
-          "epss": 0.0063,
-          "epss_percentile": 0.51,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1020,
-      "count_30d": 4686,
+      "count_7d": 1045,
+      "count_30d": 4711,
       "kev_count": 291,
       "top": [
         {
@@ -2925,8 +2925,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 174,
-      "count_30d": 873,
+      "count_7d": 176,
+      "count_30d": 875,
       "kev_count": 28,
       "top": [
         {
@@ -3634,8 +3634,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 460,
-      "count_30d": 3154,
+      "count_7d": 465,
+      "count_30d": 3159,
       "kev_count": 469,
       "top": [
         {
@@ -4380,8 +4380,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 334,
-      "count_30d": 1338,
+      "count_7d": 335,
+      "count_30d": 1339,
       "kev_count": 14,
       "top": [
         {
@@ -5075,8 +5075,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 228,
-      "count_30d": 949,
+      "count_7d": 236,
+      "count_30d": 957,
       "kev_count": 168,
       "top": [
         {
@@ -5796,8 +5796,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 144,
-      "count_30d": 748,
+      "count_7d": 152,
+      "count_30d": 756,
       "kev_count": 36,
       "top": [
         {
@@ -6499,8 +6499,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 484,
-      "count_30d": 2559,
+      "count_7d": 498,
+      "count_30d": 2573,
       "kev_count": 246,
       "top": [
         {
@@ -7262,7 +7262,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 553,
-      "count_30d": 3810,
+      "count_30d": 3834,
       "kev_count": 289,
       "top": [
         {
@@ -7974,7 +7974,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 18,
-      "count_30d": 771,
+      "count_30d": 772,
       "kev_count": 113,
       "top": [
         {
@@ -9447,8 +9447,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 631,
-      "count_30d": 2564,
+      "count_7d": 634,
+      "count_30d": 2567,
       "kev_count": 27,
       "top": [
         {
@@ -13123,7 +13123,7 @@
       "key": "mobile",
       "label": "모바일",
       "count_7d": 1,
-      "count_30d": 90,
+      "count_30d": 93,
       "kev_count": 102,
       "top": [
         {
@@ -13306,6 +13306,43 @@
           "patch_url": "https://support.apple.com/en-us/149225"
         },
         {
+          "id": "CVE-2026-132460",
+          "title": "An integer underflow was addressed with improved memory handling",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": -1.6
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:32.21+09:00",
+          "poc_count": 0,
+          "epss": 0.0068,
+          "epss_percentile": 0.54,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150141"
+        },
+        {
           "id": "CVE-2026-147105",
           "title": "Same-origin policy bypass in the Reader Mode component in Firefox for Android",
           "score": 7,
@@ -13370,6 +13407,42 @@
           "product_family": "mobile",
           "attack_types": [
             "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "id": "CVE-2026-132450",
+          "title": "An authorization issue was addressed with improved state management",
+          "score": 6,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": -1.3
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:31.247+09:00",
+          "poc_count": 0,
+          "epss": 0.0047,
+          "epss_percentile": 0.42,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "auth"
           ],
           "summary_what": null,
           "fix_versions": [
@@ -13748,74 +13821,6 @@
           "product_family": "mobile",
           "attack_types": [
             "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-59041",
-          "title": "In setRequestedApplicationGrammaticalGender of…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -3.3
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T06:17:21.49+09:00",
-          "poc_count": 0,
-          "epss": 0.0016,
-          "epss_percentile": 0.05,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-59040",
-          "title": "In multiple functions of RemoteViews.java, there is a possible permission…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.4,
-            "decay": -3.3
-          },
-          "why_now": "CVSS 8.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T06:17:21.37+09:00",
-          "poc_count": 0,
-          "epss": 0.0018,
-          "epss_percentile": 0.07,
-          "cvss": 8.4,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "other"
           ],
           "summary_what": null,
           "fix_versions": [],
