@@ -270,6 +270,46 @@
     "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
   },
   {
+    "id": "CVE-2026-125615",
+    "title": "Movable Type contains an OS command injection vulnerability",
+    "score": 68,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 7.9,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-26",
+    "kev_added_at": "2026-12-23",
+    "published_at": "2026-12-01T17:17:13.447+09:00",
+    "poc_count": 0,
+    "epss": 0.26,
+    "epss_percentile": 0.98,
+    "cvss": 9.8,
+    "cvss_version": "3.0",
+    "severity": "CRITICAL",
+    "primary_product": "Movable Type",
+    "product_family": null,
+    "attack_types": [
+      "rce",
+      "injection"
+    ],
+    "summary_what": "원격 비인증 공격자가 조작된 요청으로 OS 명령 삽입을 통해 임의의 OS 명령을 실행할 수 있습니다.",
+    "fix_versions": [
+      "2.20",
+      "8.8.8",
+      "9.0.12",
+      "9.3.2"
+    ],
+    "patch_url": "https://movabletype.org/news/2026/12/mt-932-released.html"
+  },
+  {
     "id": "CVE-2026-105519",
     "title": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해…",
     "score": 66,
@@ -346,6 +386,42 @@
     "summary_what": "인증되지 않은 사용자가 스크립트 샌드박스 제한을 우회해 영향을 받는 인스턴스에서 임의 코드를 실행할 수 있는 샌드박스 탈출 취약점입니다.",
     "fix_versions": [],
     "patch_url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+  },
+  {
+    "id": "CVE-2026-156441",
+    "title": "계정 생성 제한이 미흡해 원격 공격자가 관리자 계정 등을 만들고 애플리케이션에 인증된 접근을 얻을 수 있습니다",
+    "score": 59,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.2,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-26",
+    "kev_added_at": "2026-12-23",
+    "published_at": "2026-12-22T00:38:26.247+09:00",
+    "poc_count": 0,
+    "epss": 0.0082,
+    "epss_percentile": 0.59,
+    "cvss": 9.1,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "Catdv Server",
+    "product_family": null,
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "계정 생성 제한이 미흡해 원격 공격자가 관리자 계정 등을 만들고 애플리케이션에 인증된 접근을 얻을 수 있습니다.",
+    "fix_versions": [
+      "10.8.1"
+    ],
+    "patch_url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
   },
   {
     "id": "CVE-2026-136858",
@@ -425,6 +501,42 @@
     "patch_url": "https://github.com/vitejs/vite/commit/4b4291018a34d1591a6a18ab5c406d5b6a7a4ea1"
   },
   {
+    "id": "CVE-2026-156442",
+    "title": "인증된 사용자가 네트워크를 통해 기밀성과 무결성을 저하시킬 수 있는 취약점이며, 2026년 12월 실제 악용이 확인됐다",
+    "score": 58,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.1,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 8.1,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-26",
+    "kev_added_at": "2026-12-23",
+    "published_at": "2026-12-22T00:38:27.427+09:00",
+    "poc_count": 0,
+    "epss": 0.0046,
+    "epss_percentile": 0.41,
+    "cvss": 8.1,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Catdv Server",
+    "product_family": null,
+    "attack_types": [
+      "injection"
+    ],
+    "summary_what": "인증된 사용자가 네트워크를 통해 기밀성과 무결성을 저하시킬 수 있는 취약점이며, 2026년 12월 실제 악용이 확인됐다.",
+    "fix_versions": [
+      "10.8.1"
+    ],
+    "patch_url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+  },
+  {
     "id": "CVE-2026-142119",
     "title": "Mono에서 실행되는 ONLYOFFICE Workspace의 취약한 인증 페이지가 ViewState 데이터 무결성을 검증하지 않아, 인증되지…",
     "score": 58,
@@ -460,6 +572,45 @@
       "12.9.0"
     ],
     "patch_url": "https://barricadecyber.com/onlyoffice-community-server-viewstate-rce/"
+  },
+  {
+    "id": "CVE-2026-144980",
+    "title": "Movable Type의 관찰 가능한 불일치 취약점으로 원격 비인증 공격자가 민감한 정보를 획득할 수 있습니다",
+    "score": 58,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.2,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 7.5,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-26",
+    "kev_added_at": "2026-12-23",
+    "published_at": "2026-12-23T15:18:08.963+09:00",
+    "poc_count": 0,
+    "epss": 0.0076,
+    "epss_percentile": 0.57,
+    "cvss": 7.5,
+    "cvss_version": "3.0",
+    "severity": "HIGH",
+    "primary_product": "Movable Type",
+    "product_family": null,
+    "attack_types": [
+      "info"
+    ],
+    "summary_what": "Movable Type의 관찰 가능한 불일치 취약점으로 원격 비인증 공격자가 민감한 정보를 획득할 수 있습니다.",
+    "fix_versions": [
+      "2.21",
+      "8.8.9",
+      "9.0.13",
+      "9.3.3"
+    ],
+    "patch_url": "https://movabletype.org/news/2026/12/mt-933-released.html"
   },
   {
     "id": "CVE-2026-145459",
@@ -3526,145 +3677,5 @@
       "157.0.8103.50"
     ],
     "patch_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html"
-  },
-  {
-    "id": "CVE-2026-48356",
-    "title": "위험한 파일 형식의 무제한 업로드 취약점으로, 사용자가 악성 URL이나 손상된 웹페이지와 상호작용하면 공격자가 임의 코드를 실행하고 피해자의…",
-    "score": 22,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 22.8,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.3,
-      "decay": -60.1
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-10",
-    "kev_added_at": "2026-10-27",
-    "published_at": "2026-07-15T05:17:08.437+09:00",
-    "poc_count": 0,
-    "epss": 0.76,
-    "epss_percentile": 0.996,
-    "cvss": 9.3,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "Adobe Commerce",
-    "product_family": "web_cms",
-    "attack_types": [
-      "path"
-    ],
-    "summary_what": "위험한 파일 형식의 무제한 업로드 취약점으로, 사용자가 악성 URL이나 손상된 웹페이지와 상호작용하면 공격자가 임의 코드를 실행하고 피해자의 계정 또는 세션을 장악할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": "https://helpx.adobe.com/security/products/magento/apsb26-73.html"
-  },
-  {
-    "id": "CVE-2026-123218",
-    "title": "권한이 있는 사용자가 특정 메시지를 조작해 사용자 권한 검사를 우회하고 전체 관리자 권한을 얻을 수 있습니다",
-    "score": 22,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.3,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -38.4
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-12",
-    "kev_added_at": "2026-11-09",
-    "published_at": "2026-11-07T13:17:28.9+09:00",
-    "poc_count": 0,
-    "epss": 0.010,
-    "epss_percentile": 0.65,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "Aspera Faspex",
-    "product_family": null,
-    "attack_types": [
-      "auth"
-    ],
-    "summary_what": "권한이 있는 사용자가 특정 메시지를 조작해 사용자 권한 검사를 우회하고 전체 관리자 권한을 얻을 수 있습니다.",
-    "fix_versions": [
-      "5.0.19.1"
-    ],
-    "patch_url": "https://www.ibm.com/support/pages/node/7295921"
-  },
-  {
-    "id": "CVE-2026-20320",
-    "title": "Cisco BroadWorks의 OCI XML 파서가 외부 엔티티를 기본 허용해 발생하는 취약점으로, 비인증 원격 공격자가 민감한 파일과 설정…",
-    "score": 22,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 0.8,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 7.5,
-      "decay": -36.7
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-24",
-    "kev_added_at": "2026-11-10",
-    "published_at": "2026-08-20T02:18:40.433+09:00",
-    "poc_count": 0,
-    "epss": 0.027,
-    "epss_percentile": 0.86,
-    "cvss": 7.5,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Broadworks Application Delivery Platform",
-    "product_family": null,
-    "attack_types": [
-      "injection"
-    ],
-    "summary_what": "Cisco BroadWorks의 OCI XML 파서가 외부 엔티티를 기본 허용해 발생하는 취약점으로, 비인증 원격 공격자가 민감한 파일과 설정 정보를 읽을 수 있습니다.",
-    "fix_versions": [
-      "ri.2026.07"
-    ],
-    "patch_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt"
-  },
-  {
-    "id": "CVE-2026-127507",
-    "title": "Vulnerability in the XML Database component of Oracle Database Server",
-    "score": 21,
-    "score_breakdown": {
-      "kev": 0.0,
-      "ransomware": 0.0,
-      "epss": 15.2,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 9.8,
-      "decay": -3.8
-    },
-    "why_now": "30일 내 악용 확률 상위 1%",
-    "is_kev": false,
-    "kev_ransomware": false,
-    "kev_due_date": null,
-    "kev_added_at": null,
-    "published_at": "2026-12-16T07:19:24.71+09:00",
-    "poc_count": 0,
-    "epss": 0.51,
-    "epss_percentile": 0.98,
-    "cvss": 9.8,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": null,
-    "product_family": null,
-    "attack_types": [
-      "auth"
-    ],
-    "summary_what": null,
-    "fix_versions": [],
-    "patch_url": null
   }
 ]

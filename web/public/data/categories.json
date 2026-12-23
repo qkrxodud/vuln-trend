@@ -3,9 +3,9 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 305,
-      "count_30d": 1191,
-      "kev_count": 341,
+      "count_7d": 314,
+      "count_30d": 1200,
+      "kev_count": 342,
       "top": [
         {
           "id": "CVE-2026-142748",
@@ -41,6 +41,46 @@
           "summary_what": " .NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        },
+        {
+          "id": "CVE-2026-125615",
+          "title": "Movable Type contains an OS command injection vulnerability",
+          "score": 68,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 7.9,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-26",
+          "kev_added_at": "2026-12-23",
+          "published_at": "2026-12-01T17:17:13.447+09:00",
+          "poc_count": 0,
+          "epss": 0.26,
+          "epss_percentile": 0.98,
+          "cvss": 9.8,
+          "cvss_version": "3.0",
+          "severity": "CRITICAL",
+          "primary_product": "Movable Type",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "원격 비인증 공격자가 조작된 요청으로 OS 명령 삽입을 통해 임의의 OS 명령을 실행할 수 있습니다.",
+          "fix_versions": [
+            "2.20",
+            "8.8.8",
+            "9.0.12",
+            "9.3.2"
+          ],
+          "patch_url": "https://movabletype.org/news/2026/12/mt-932-released.html"
         },
         {
           "id": "CVE-2026-138442",
@@ -698,52 +738,15 @@
             "9.1.3"
           ],
           "patch_url": "https://portal.perforce.com/s/cve/a91Qi000003IaHpIAK/report-deserialization-code-execution"
-        },
-        {
-          "id": "CVE-2026-116779",
-          "title": "SIP MESSAGE 처리의 취약점으로 인증된 피어가 FreeSWITCH API 명령을 실행해 설정·인증정보를 노출하거나 통화를 제어하고…",
-          "score": 26,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 13.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -46.5
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-12",
-          "kev_added_at": "2026-11-09",
-          "published_at": "2026-11-06T05:17:44.79+09:00",
-          "poc_count": 0,
-          "epss": 0.44,
-          "epss_percentile": 0.98,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Freeswitch",
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "SIP MESSAGE 처리의 취약점으로 인증된 피어가 FreeSWITCH API 명령을 실행해 설정·인증정보를 노출하거나 통화를 제어하고 운영체제 명령을 실행할 수 있습니다.",
-          "fix_versions": [
-            "1.11.3"
-          ],
-          "patch_url": "https://github.com/signalwire/freeswitch/commit/7015f6a73ab3d67fed5fbfc277ecfb88a74c2a86"
         }
       ]
     },
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 420,
-      "count_30d": 1688,
-      "kev_count": 324,
+      "count_7d": 437,
+      "count_30d": 1705,
+      "kev_count": 326,
       "top": [
         {
           "id": "CVE-2026-142748",
@@ -779,6 +782,82 @@
           "summary_what": " .NET Framework의 코드 생성 제어 미흡으로 코드 삽입이 발생해, 인증되지 않은 공격자가 네트워크를 통해 코드를 실행할 수 있습니다.",
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        },
+        {
+          "id": "CVE-2026-125615",
+          "title": "Movable Type contains an OS command injection vulnerability",
+          "score": 68,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 7.9,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-26",
+          "kev_added_at": "2026-12-23",
+          "published_at": "2026-12-01T17:17:13.447+09:00",
+          "poc_count": 0,
+          "epss": 0.26,
+          "epss_percentile": 0.98,
+          "cvss": 9.8,
+          "cvss_version": "3.0",
+          "severity": "CRITICAL",
+          "primary_product": "Movable Type",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "원격 비인증 공격자가 조작된 요청으로 OS 명령 삽입을 통해 임의의 OS 명령을 실행할 수 있습니다.",
+          "fix_versions": [
+            "2.20",
+            "8.8.8",
+            "9.0.12",
+            "9.3.2"
+          ],
+          "patch_url": "https://movabletype.org/news/2026/12/mt-932-released.html"
+        },
+        {
+          "id": "CVE-2026-156442",
+          "title": "인증된 사용자가 네트워크를 통해 기밀성과 무결성을 저하시킬 수 있는 취약점이며, 2026년 12월 실제 악용이 확인됐다",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.1,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-26",
+          "kev_added_at": "2026-12-23",
+          "published_at": "2026-12-22T00:38:27.427+09:00",
+          "poc_count": 0,
+          "epss": 0.0046,
+          "epss_percentile": 0.41,
+          "cvss": 8.1,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Catdv Server",
+          "product_family": null,
+          "attack_types": [
+            "injection"
+          ],
+          "summary_what": "인증된 사용자가 네트워크를 통해 기밀성과 무결성을 저하시킬 수 있는 취약점이며, 2026년 12월 실제 악용이 확인됐다.",
+          "fix_versions": [
+            "10.8.1"
+          ],
+          "patch_url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
         },
         {
           "id": "CVE-2026-145459",
@@ -1403,86 +1482,14 @@
             "9.4.0.029"
           ],
           "patch_url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
-        },
-        {
-          "id": "CVE-2026-115731",
-          "title": "보고서 처리 코드의 신뢰할 수 없는 데이터 역직렬화 취약점으로, 공격자는 조작된 보고서를 제출해 Puppet Server에서 서비스 사용자…",
-          "score": 28,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 3.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -35.9
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-12-01",
-          "kev_added_at": "2026-11-17",
-          "published_at": "2026-11-04T06:17:01.867+09:00",
-          "poc_count": 0,
-          "epss": 0.12,
-          "epss_percentile": 0.96,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Puppet",
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "보고서 처리 코드의 신뢰할 수 없는 데이터 역직렬화 취약점으로, 공격자는 조작된 보고서를 제출해 Puppet Server에서 서비스 사용자 권한으로 임의 코드를 실행할 수 있습니다.",
-          "fix_versions": [
-            "8.22.2",
-            "9.1.3"
-          ],
-          "patch_url": "https://portal.perforce.com/s/cve/a91Qi000003IaHpIAK/report-deserialization-code-execution"
-        },
-        {
-          "id": "CVE-2025-42884",
-          "title": "인증되지 않은 공격자가 JNDI 조회에 사용할 환경 속성이나 URL을 주입해 의도하지 않은 JNDI 제공자에 접근하고 서버 정보를 노출하거나…",
-          "score": 27,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.5,
-            "decay": -30.4
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-23",
-          "kev_added_at": "2026-11-20",
-          "published_at": "2025-11-11T10:15:36.893+09:00",
-          "poc_count": 0,
-          "epss": 0.014,
-          "epss_percentile": 0.73,
-          "cvss": 6.5,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "SAP NetWeaver",
-          "product_family": "server",
-          "attack_types": [
-            "injection"
-          ],
-          "summary_what": "인증되지 않은 공격자가 JNDI 조회에 사용할 환경 속성이나 URL을 주입해 의도하지 않은 JNDI 제공자에 접근하고 서버 정보를 노출하거나 수정할 수 있으며, 가용성 영향은 없습니다.",
-          "fix_versions": [],
-          "patch_url": "https://url.sap/sapsecuritypatchday"
         }
       ]
     },
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 581,
-      "count_30d": 2373,
+      "count_7d": 597,
+      "count_30d": 2389,
       "kev_count": 36,
       "top": [
         {
@@ -2184,9 +2191,9 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1045,
-      "count_30d": 4711,
-      "kev_count": 291,
+      "count_7d": 1091,
+      "count_30d": 4757,
+      "kev_count": 292,
       "top": [
         {
           "id": "CVE-2022-0342",
@@ -2299,6 +2306,42 @@
             "9.1.2.0"
           ],
           "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+        },
+        {
+          "id": "CVE-2026-156441",
+          "title": "계정 생성 제한이 미흡해 원격 공격자가 관리자 계정 등을 만들고 애플리케이션에 인증된 접근을 얻을 수 있습니다",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-26",
+          "kev_added_at": "2026-12-23",
+          "published_at": "2026-12-22T00:38:26.247+09:00",
+          "poc_count": 0,
+          "epss": 0.0082,
+          "epss_percentile": 0.59,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Catdv Server",
+          "product_family": null,
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "계정 생성 제한이 미흡해 원격 공격자가 관리자 계정 등을 만들고 애플리케이션에 인증된 접근을 얻을 수 있습니다.",
+          "fix_versions": [
+            "10.8.1"
+          ],
+          "patch_url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
         },
         {
           "id": "CVE-2026-136858",
@@ -2882,53 +2925,55 @@
           "summary_what": "Azure API Management의 권한 부여 오류로 인증되지 않은 공격자가 네트워크를 통해 권한을 상승시킬 수 있습니다.",
           "fix_versions": [],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
-        },
-        {
-          "id": "CVE-2026-87887",
-          "title": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다",
-          "score": 38,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 1.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -21.3
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-12-17",
-          "kev_added_at": "2026-12-03",
-          "published_at": "2026-12-04T00:17:16.633+09:00",
-          "poc_count": 0,
-          "epss": 0.049,
-          "epss_percentile": 0.92,
-          "cvss": 7.5,
-          "cvss_version": "3.0",
-          "severity": "HIGH",
-          "primary_product": "Acronis Backup",
-          "product_family": "server",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "부적절한 권한 부여로 민감한 정보가 노출될 수 있습니다.",
-          "fix_versions": [
-            "1.8.12",
-            "1.9.3"
-          ],
-          "patch_url": "https://security-advisory.acronis.com/advisories/SEC-12645"
         }
       ]
     },
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 176,
-      "count_30d": 875,
-      "kev_count": 28,
+      "count_7d": 177,
+      "count_30d": 876,
+      "kev_count": 29,
       "top": [
+        {
+          "id": "CVE-2026-144980",
+          "title": "Movable Type의 관찰 가능한 불일치 취약점으로 원격 비인증 공격자가 민감한 정보를 획득할 수 있습니다",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2026-12-26",
+          "kev_added_at": "2026-12-23",
+          "published_at": "2026-12-23T15:18:08.963+09:00",
+          "poc_count": 0,
+          "epss": 0.0076,
+          "epss_percentile": 0.57,
+          "cvss": 7.5,
+          "cvss_version": "3.0",
+          "severity": "HIGH",
+          "primary_product": "Movable Type",
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": "Movable Type의 관찰 가능한 불일치 취약점으로 원격 비인증 공격자가 민감한 정보를 획득할 수 있습니다.",
+          "fix_versions": [
+            "2.21",
+            "8.8.9",
+            "9.0.13",
+            "9.3.3"
+          ],
+          "patch_url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+        },
         {
           "id": "CVE-2026-125160",
           "title": "업로드 저장 실패 시 오류 메시지로 파일 저장 경로가 노출되어 공격자가 업로드 파일의 공개 URL을 알아낼 수 있으며, 특정 서버에서는 이를…",
@@ -3379,14 +3424,16 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": null,
+          "primary_product": "Homeview Software",
           "product_family": null,
           "attack_types": [
             "info"
           ],
           "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150141"
         },
         {
           "id": "CVE-2026-137380",
@@ -3594,48 +3641,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-146980",
-          "title": "In Wren:AM through 15.3.1, the /cdcservlet endpoint for cross-domain SSO…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T00:23:51.373+09:00",
-          "poc_count": 0,
-          "epss": 0.0076,
-          "epss_percentile": 0.57,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 465,
-      "count_30d": 3159,
+      "count_7d": 487,
+      "count_30d": 3181,
       "kev_count": 469,
       "top": [
         {
@@ -4380,8 +4393,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 335,
-      "count_30d": 1339,
+      "count_7d": 352,
+      "count_30d": 1356,
       "kev_count": 14,
       "top": [
         {
@@ -5075,8 +5088,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 236,
-      "count_30d": 957,
+      "count_7d": 237,
+      "count_30d": 958,
       "kev_count": 168,
       "top": [
         {
@@ -5796,8 +5809,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 152,
-      "count_30d": 756,
+      "count_7d": 161,
+      "count_30d": 765,
       "kev_count": 36,
       "top": [
         {
@@ -6460,34 +6473,33 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-149352",
-          "title": "An enrolled client system passes an XPath filter that the connector evaluates…",
+          "id": "CVE-2026-17127",
+          "title": "IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.2,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -1.6
+            "cvss": 8.5,
+            "decay": 0.0
           },
-          "why_now": "CVSS 9.9, 최근 공개",
+          "why_now": "CVSS 8.5, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-15T19:19:57.773+09:00",
+          "published_at": "2026-12-24T05:19:41.07+09:00",
           "poc_count": 0,
-          "epss": 0.0071,
-          "epss_percentile": 0.55,
-          "cvss": 9.9,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.5,
           "cvss_version": "3.1",
-          "severity": "CRITICAL",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
-            "injection",
             "request_forgery"
           ],
           "summary_what": null,
@@ -6499,8 +6511,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 498,
-      "count_30d": 2573,
+      "count_7d": 521,
+      "count_30d": 2596,
       "kev_count": 246,
       "top": [
         {
@@ -7262,7 +7274,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 553,
-      "count_30d": 3834,
+      "count_30d": 3872,
       "kev_count": 289,
       "top": [
         {
@@ -7974,7 +7986,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 18,
-      "count_30d": 772,
+      "count_30d": 773,
       "kev_count": 113,
       "top": [
         {
@@ -13123,7 +13135,7 @@
       "key": "mobile",
       "label": "모바일",
       "count_7d": 1,
-      "count_30d": 93,
+      "count_30d": 114,
       "kev_count": 102,
       "top": [
         {
@@ -13306,6 +13318,80 @@
           "patch_url": "https://support.apple.com/en-us/149225"
         },
         {
+          "id": "CVE-2026-112422",
+          "title": "An out-of-bounds write was addressed with improved input validation",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.7
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:17:59.093+09:00",
+          "poc_count": 0,
+          "epss": 0.0063,
+          "epss_percentile": 0.51,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.2",
+            "27.2"
+          ],
+          "patch_url": "https://support.apple.com/en-us/149227"
+        },
+        {
+          "id": "CVE-2026-112564",
+          "title": "An authorization issue was addressed with improved state management",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.7
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:01.663+09:00",
+          "poc_count": 0,
+          "epss": 0.0046,
+          "epss_percentile": 0.41,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
+            "27.2"
+          ],
+          "patch_url": "https://support.apple.com/en-us/149230"
+        },
+        {
           "id": "CVE-2026-132460",
           "title": "An integer underflow was addressed with improved memory handling",
           "score": 8,
@@ -13330,6 +13416,154 @@
           "cvss": 9.1,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "id": "CVE-2026-112463",
+          "title": "The issue was addressed with improved memory handling",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.5
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:00.53+09:00",
+          "poc_count": 0,
+          "epss": 0.0053,
+          "epss_percentile": 0.46,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
+            "27.2"
+          ],
+          "patch_url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "id": "CVE-2026-112450",
+          "title": "An out-of-bounds write issue was addressed with improved bounds checking",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.5
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:00.073+09:00",
+          "poc_count": 0,
+          "epss": 0.0053,
+          "epss_percentile": 0.46,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
+            "27.2"
+          ],
+          "patch_url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "id": "CVE-2026-112549",
+          "title": "An out-of-bounds write issue was addressed with improved bounds checking",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:01.423+09:00",
+          "poc_count": 0,
+          "epss": 0.0020,
+          "epss_percentile": 0.09,
+          "cvss": 8.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
+            "27.2"
+          ],
+          "patch_url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "id": "CVE-2026-132466",
+          "title": "An out-of-bounds write issue was addressed with improved bounds checking",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.2,
+            "decay": -1.4
+          },
+          "why_now": "CVSS 8.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:32.657+09:00",
+          "poc_count": 0,
+          "epss": 0.0018,
+          "epss_percentile": 0.07,
+          "cvss": 8.2,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
           "primary_product": "iOS·iPadOS",
           "product_family": "mobile",
           "attack_types": [
@@ -13413,6 +13647,43 @@
             "27.3"
           ],
           "patch_url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "id": "CVE-2026-112573",
+          "title": "A privacy issue was addressed with improved handling of user preferences",
+          "score": 6,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": -1.3
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:01.977+09:00",
+          "poc_count": 0,
+          "epss": 0.0051,
+          "epss_percentile": 0.45,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
+            "27.2"
+          ],
+          "patch_url": "https://support.apple.com/en-us/149230"
         },
         {
           "id": "CVE-2026-132450",
@@ -13581,246 +13852,6 @@
           "product_family": "mobile",
           "attack_types": [
             "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-58896",
-          "title": "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -3.9
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:09.25+09:00",
-          "poc_count": 0,
-          "epss": 0.0062,
-          "epss_percentile": 0.51,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-58831",
-          "title": "In multiple locations, there is a possible use-after-free due to a logic error…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -3.9
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:06.917+09:00",
-          "poc_count": 0,
-          "epss": 0.0067,
-          "epss_percentile": 0.53,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-49929",
-          "title": "In hostapd_process_ml_assoc_req of ieee802_11_eht.c, there is a possible…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -3.9
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:04.37+09:00",
-          "poc_count": 0,
-          "epss": 0.0064,
-          "epss_percentile": 0.52,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-58704",
-          "title": "In Cellular Modem, there is a possible permission bypass due to a logic error…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -52.9
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-19",
-          "kev_added_at": "2026-09-16",
-          "published_at": "2026-09-16T04:17:32.297+09:00",
-          "poc_count": 0,
-          "epss": 0.0063,
-          "epss_percentile": 0.51,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/pixel/2026/2026-09-01"
-        },
-        {
-          "id": "CVE-2026-58888",
-          "title": "In wpa_bss_update of bss.c, there is a possible use-after-free due to a logic…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -3.9
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:08.82+09:00",
-          "poc_count": 0,
-          "epss": 0.0061,
-          "epss_percentile": 0.51,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://source.android.com/docs/security/bulletin/android-17-qpr2"
-        },
-        {
-          "id": "CVE-2026-122783",
-          "title": "Incorrect authorization in Microsoft Teams for Android allows an authorized…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.0,
-            "decay": -2.4
-          },
-          "why_now": "CVSS 8.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:19:36.31+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.72,
-          "cvss": 8.0,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Teams",
-          "product_family": "mobile",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "1.0.0.2026202302"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122783"
-        },
-        {
-          "id": "CVE-2026-49928",
-          "title": "In multiple locations, there is a possible out-of-bounds write due to an…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -3.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-02T05:19:04.257+09:00",
-          "poc_count": 0,
-          "epss": 0.0025,
-          "epss_percentile": 0.17,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Android",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
           ],
           "summary_what": null,
           "fix_versions": [],
