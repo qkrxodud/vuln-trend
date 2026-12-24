@@ -1,5 +1,2560 @@
 [
   {
+    "id": "CVE-2026-159039",
+    "title": "The driver keeps the rows and the keys of a scrollable or updatable cursor in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159038",
+    "title": "An application may use one connection from several threads, each with its own…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159037",
+    "title": "An application that binds a result column as SQL_C_DEFAULT sizes its buffer…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159036",
+    "title": "These cases affect Windows",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159035",
+    "title": "In the cases below a very long or an unexpected input crashed the application…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159034",
+    "title": "In the cases below a row referred to a large object other than the one the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159033",
+    "title": "In the cases below the driver dropped or cut a connection setting without an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159032",
+    "title": "SQLSetPos and SQLBulkOperations update or delete the row that the application…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-157950",
+    "title": "A flaw was found in the Model Context Protocol (MCP) server implementation…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155451",
+    "title": "Netskope is notified about the Broken Object Level Authorization (BOLA) issue…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-152239",
+    "title": "Dell System Update, versions prior to 2.3.0.2, contains an Improper…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-143923",
+    "title": "Dell Unisphere for PowerMax contains an SQL injection vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-143922",
+    "title": "Dell Unisphere for PowerMax contains a path traversal vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128946",
+    "title": "Dell System Update, versions prior to 2.3.0.2, contains a Heap-based Buffer…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128940",
+    "title": "Dell System Update, versions prior to 2.3.0.2, contains an Integer Overflow or…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128937",
+    "title": "Dell System Update, versions prior to 2.3.0.2, contains a Heap-based Buffer…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128932",
+    "title": "Dell System Update, versions prior to 2.3.0.2, contains an Incorrect Permission…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128930",
+    "title": "Dell System Update, versions prior to 2.3.0.2, contains an Improper…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-111512",
+    "title": "Dell OpenManage Ansible Modules  version prior to 11.0.0, contains an Insertion…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159460",
+    "title": "SQLite 3.54.0 before 3.55.0 contains a NULL pointer dereference in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159459",
+    "title": "SQLite before 3.55.0 contains a heap buffer over-read in expertBestIndex()…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159458",
+    "title": "SQLite before 3.55.0 built with FTS5 contains a heap buffer overflow…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159457",
+    "title": "SQLite 3.40.0 before 3.55.0 built with the kvvfs key-value VFS contains a heap…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159456",
+    "title": "SQLite before 3.55.0 built with SQLITE_ENABLE_RBU contains an integer underflow…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159455",
+    "title": "SQLite before 3.55.0 contains a use-after-free vulnerability in the zipfile…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159454",
+    "title": "SQLite 3.40.0 before 3.55.0 contains a NULL pointer dereference in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159453",
+    "title": "SQLite before 3.55.0 contains a NULL pointer dereference vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159452",
+    "title": "SQLite before 3.55.0 built with FTS5 contains a heap buffer overflow…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159451",
+    "title": "SQLite 3.31.0 before 3.55.0 contains an uncontrolled recursion vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159450",
+    "title": "SQLite before 3.55.0 built with SQLITE_ENABLE_SORTER_REFERENCES contains a heap…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159449",
+    "title": "SQLite 3.40.0 before 3.55.0 contains an integer overflow vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159448",
+    "title": "SQLite before 3.55.0 contains a NULL pointer dereference vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159447",
+    "title": "SQLite before 3.55.0 contains an uncontrolled recursion vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159446",
+    "title": "SQLite 3.46.0 before 3.55.0 contains a heap buffer over-read vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159445",
+    "title": "SQLite before 3.55.0 contains a NULL pointer dereference vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159444",
+    "title": "Platypush before 1.4.2 contains a stored cross-site scripting vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159443",
+    "title": "facileManager before 6.0.11 contains an sql injection vulnerability that allows…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159442",
+    "title": "ESMira-web before 3.7.6 contains a missing authorization vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159441",
+    "title": "ESMira-web before 3.7.4 contains a path traversal vulnerability that allows…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159440",
+    "title": "ESMira-web before 3.7.4 contains a path traversal vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159439",
+    "title": "Group-Office 26.0.x before 26.0.52 contains a server-side request forgery…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159438",
+    "title": "rConfig Core 8.1.0 before 8.3.11 and rConfig Pro 8.0.0 before 8.5.1 contain a…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159437",
+    "title": "rConfig Core 8.2.3 before 8.3.11 and rConfig Pro 8.0.0 before 8.4.1 Docker…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159436",
+    "title": "rConfig Core 8.0.0 before 8.3.11 on native installs contains an incorrect…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159435",
+    "title": "rConfig Core 8.0.0 before 8.3.11 and rConfig Pro 8.0.0 before 8.5.1 contain an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159434",
+    "title": "OpenClaw mcporter 0.11.0 before 0.20.1 contains an origin validation error in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159433",
+    "title": "Pinry before 2.1.16 contains an information disclosure vulnerability that…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159432",
+    "title": "Zr.Admin.NET through 4.0.0 contains an authorization bypass vulnerability that…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159431",
+    "title": "Zr.Admin.NET through 4.0.0 contains an SQL injection vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159430",
+    "title": "phpRedisAdmin through 1.29.0 contains a command injection vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159429",
+    "title": "Contributte NuSOAP through 0.10.1 contains an information disclosure…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159428",
+    "title": "JsSIP before 3.14.2 contains an improperly controlled prototype attribute…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159427",
+    "title": "rpc-websockets before 10.0.5 contains an uncaught exception vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159426",
+    "title": "Certimate through 0.4.42 contains a key exchange without entity authentication…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159425",
+    "title": "Certimate before 0.4.41 contains an improper certificate validation…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159424",
+    "title": "Osmocom libosmocore through 1.14.2 contains an out-of-bounds read vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159423",
+    "title": "Budibase through 4.6.0 contains an incorrect authorization vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159422",
+    "title": "Plane through 1.5.3 contains an incorrect authorization vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159421",
+    "title": "Convex Auth 0.0.25 before 0.0.98 contains an improper restriction of excessive…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159420",
+    "title": "Convex Auth before 0.0.100 contains an improper restriction of excessive…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159419",
+    "title": "Typemill 2.0.0 before 2.29.1 contains a cross-site request forgery…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159418",
+    "title": "Tianji before 2.1.1 contains a server-side request forgery vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159417",
+    "title": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159416",
+    "title": "jsonpath through 1.3.0 contains an uncontrolled recursion vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159126",
+    "title": "Improper neutralization of internal special elements vulnerability in Apache…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159125",
+    "title": "Uncontroller Resource Consumption vulnerability in Apache Commons Lang",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159123",
+    "title": "Uncontrolled Recursion vulnerability in Apache Commons Lang. Passing many…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154064",
+    "title": "Dell SupportAssist for Aluminium OS, versions prior to 1.1.0, contain an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154063",
+    "title": "Dell SupportAssist for Aluminium OS, versions prior to 1.1.0, contain an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154062",
+    "title": "Dell SupportAssist for Aluminium OS, versions prior to 1.1.0, contain an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154061",
+    "title": "Dell SupportAssist for Aluminium OS, versions prior to 1.1.0, contain an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-138778",
+    "title": "Dell Container Storage Modules, versions prior to 1.19.0, contain(s) a…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-138777",
+    "title": "Dell Container Storage Modules, versions prior to 1.19.0, contain(s) an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-133810",
+    "title": "Dell Container Storage Modules, versions prior to 1.19.0,  contain(s) an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-133809",
+    "title": "Dell SupportAssist for Aluminium OS, versions prior to 1.1.0, contain an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128955",
+    "title": "Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128953",
+    "title": "Dell System Update, versions prior to 2.3.0.2, contains an Improper Limitation…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128949",
+    "title": "Dell System Update, versions prior to 2.3.0.2, contains an Off-by-one Error…",
+    "product": null
+  },
+  {
+    "id": "CVE-2020-37295",
+    "title": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159391",
+    "title": "Missing Authorization vulnerability in DevItems Support Genix…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159388",
+    "title": "Missing Authorization vulnerability in Knit Pay Knit Pay knit-pay allows…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159265",
+    "title": "A vulnerability was detected in grommunio admin-api up to 1.20",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155579",
+    "title": "Joomla Extension - joomcoder.com - Unauthenticated arbitrary file download…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155578",
+    "title": "Joomla Extension - joomcoder.com - Unauthenticated arbitrary file deletion…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155577",
+    "title": "Joomla Extension - joomcoder.com - Unauthenticated stored XSS in Video field in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155576",
+    "title": "Joomla Extension - joomcoder.com - Unauthenticated remote code execution…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-133808",
+    "title": "Dell SupportAssist for Aluminium OS, versions prior to 1.1.0, contain an Use of…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155129",
+    "title": "A use-after-free flaw was found in cockpit-ws, the web service component of the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-110953",
+    "title": "A flaw has been found in 777genius agent-teams-ai up to 2.17.10",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159327",
+    "title": "The pandora malware analysis framework's TAR extraction worker in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159308",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159306",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159304",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159302",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159301",
+    "title": "Missing Authorization vulnerability in WPFactory Helpdesk Support Ticket System…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159278",
+    "title": "PlaywrightCapture, a browser-based capture library used by Lookyloo, contains…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159276",
+    "title": "Lookyloo's anonymous \"pull from another instance\" feature…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159268",
+    "title": "Lookyloo is a web application for monitoring and analyzing web captures",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159200",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159112",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159103",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159024",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158980",
+    "title": "Missing Authorization vulnerability in WP Sunshine Sunshine Photo Cart…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158773",
+    "title": "Missing Authorization vulnerability in AtlasAiDev Text To Speech TTS…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158758",
+    "title": "Missing Authorization vulnerability in Asgaros Asgaros Forum asgaros-forum…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158678",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158677",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158675",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158674",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158500",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158478",
+    "title": "Missing Authorization vulnerability in yalla ya! Simple Payment simple-payment…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-157178",
+    "title": "Missing Authorization vulnerability in ThemeGrill Masteriyo - LMS…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-157157",
+    "title": "Missing Authorization vulnerability in ThemeGrill Masteriyo - LMS…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-152706",
+    "title": "A vulnerability was found in cvat-ai cvat up to 2.86.0",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-152552",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-152551",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-152523",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-152424",
+    "title": "Missing Authorization vulnerability in ThemeGrill Masteriyo - LMS…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-150096",
+    "title": "An improper workflow enforcement vulnerability in Foxit Account allows…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-149300",
+    "title": "The Foxit Account password-reset flow contains insufficient object-level…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-149299",
+    "title": "A NoSQL injection vulnerability in Foxit PDF Editor Cloud's Template Gallery…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-149298",
+    "title": "An access-control vulnerability in Foxit Admin Console’s cloud Phee message bus…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-139945",
+    "title": "Cross-site request forgery (CSRF) in the user message endpoints in Checkmk…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159263",
+    "title": "LacusCore, the capture engine used by Lacus and Lookyloo, includes an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159262",
+    "title": "The ProxySettings Pydantic model in lookyloo-models accepted a user-supplied…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159260",
+    "title": "Lookyloo's CapturesIndex._build_cname_chain function in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159259",
+    "title": "MISP is vulnerable to a reflected cross-site scripting (XSS) attack through the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-152345",
+    "title": "Missing Authorization vulnerability in ThemeGrill Masteriyo - LMS…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107883",
+    "title": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 stores its…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107882",
+    "title": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 gives no…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107881",
+    "title": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 accepts…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107880",
+    "title": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 ignores…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107879",
+    "title": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 loads and…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107876",
+    "title": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 on macOS…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107874",
+    "title": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 parses…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107873",
+    "title": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.0 performs a…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107872",
+    "title": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 does not…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159107",
+    "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154842",
+    "title": "A path traversal vulnerability exists in Simple Scanner Utility v1.0.3.1 and…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-146423",
+    "title": "D-Link DIR-825M firmware IQ_V1.1.4 and IQ_V1.1.6 contains a hard-coded TLS…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-146422",
+    "title": "An OS command injection vulnerability in the traceroute diagnostic handler of…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-146421",
+    "title": "An OS command injection vulnerability in the ping diagnostic handler of the Boa…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159231",
+    "title": "Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-149253",
+    "title": "A vulnerability exists in ASTEMPO SMART plus and in the ポニークリーニング applications…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159220",
+    "title": "In NTFS-3G before 2026.9.18, there is an infinite loop in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159219",
+    "title": "dtSearch Engine before 2026.02 mishandles document parsing, aka a \"potentially…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159097",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159096",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159095",
+    "title": "Missing Authorization vulnerability in Themefic Hydra Booking hydra-booking…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159094",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159204",
+    "title": "n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-83604",
+    "title": "SNClient (Secure Naemon Client) is a general-purpose monitoring agent designed…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159197",
+    "title": "Forgejo before 15.0.15 and 16.x before 17.0.5, when a trusted CA is configured…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159196",
+    "title": "In Forgejo before 15.0.15 and 16.x before 17.0.5, the search implementation…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159195",
+    "title": "orgejo before 15.0.15 and 16.x before 17.0.5 does not prevent symlink attacks…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159194",
+    "title": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158693",
+    "title": "URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154795",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154793",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154792",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154791",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154790",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154789",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154788",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154787",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154786",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154784",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154783",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154782",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154781",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154780",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154779",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-149924",
+    "title": "HTTP::Promise versions before 0.8.0 for Perl free the headers of a request…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-149380",
+    "title": "JSON::Schema::Validate versions before 0.9.3 for Perl accept non-ASCII digits…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-149379",
+    "title": "JSON::Schema::Validate versions before 0.9.3 for Perl accept line breaks…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-149378",
+    "title": "JSON::Schema::Validate versions before 0.9.3 for Perl allow JavaScript…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-149377",
+    "title": "JSON::Schema::Validate versions from 0.9.2 before 0.9.3 for Perl allow…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-149376",
+    "title": "JSON::Schema::Validate versions before 0.9.3 for Perl allow CPU exhaustion via…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-130487",
+    "title": "JSON::YY versions before 0.07 for Perl allow stack exhaustion via unbounded…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-102889",
+    "title": "Ferret is a declarative-first, expression-oriented embedded language and…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-102883",
+    "title": "esm.sh is a no-build content delivery network (CDN) for web development",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-102545",
+    "title": "esm.sh is a no-build content delivery network (CDN) for web development",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-100393",
+    "title": "Open Brush is a free fork of Tilt Brush, a room-scale 3D-painting…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159186",
+    "title": "ZipGenius X through 10.0.5.0 on Windows contains a protection mechanism failure…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159185",
+    "title": "Filestash before commit efb6752 contains a missing authorization vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159184",
+    "title": "Filestash before commit efb6752 contains a server-side request forgery…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159182",
+    "title": "Heimdall 2.7.0 before 2.8.8 contains a missing authorization vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159181",
+    "title": "python-hdwallet before 3.8.1 contains a cryptographically weak pseudo-random…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159180",
+    "title": "Potato 2.2.0 before 2.16.3 contains a server-side request forgery vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159179",
+    "title": "Lychee before 7.13.2 contains a server-side request forgery vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159178",
+    "title": "FreeScout before 1.8.255 contains an authorization bypass vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159177",
+    "title": "GoDoxy 0.19.0 before 0.36.0 contains an authentication bypass vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159176",
+    "title": "Akaunting 1.3.0 before 3.3.0 contains a CRLF injection vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159175",
+    "title": "Remix-utils before 11.0.0 contains an open redirect vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159174",
+    "title": "Tanq16 local-content-share through 37 contains a path traversal vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159173",
+    "title": "evcc 0.310.0 before 0.319.0 contains an incorrect authorization vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159172",
+    "title": "Workout-tracker before 3.1.0 contains a path traversal vulnerability that…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159171",
+    "title": "Workout-tracker before 3.1.0 contains a mass assignment vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159170",
+    "title": "Locust through 2.48.0 contains a cross-site request forgery vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159169",
+    "title": "Directus before 12.8.0 contains a denial of service vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159168",
+    "title": "Directus 11.7.0 before 12.8.0 contains an incorrect authorization vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159167",
+    "title": "Laravel Telescope before 5.27.0 contains a stored cross-site scripting…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159166",
+    "title": "Aureus ERP 1.3.0 before 1.7.0 contains an improper restriction of excessive…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159165",
+    "title": "Aureus ERP 1.3.0 before 1.7.0 contains an incorrect authorization vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159164",
+    "title": "MediaCMS 1.7 before 9.9.4 contains a stored cross-site scripting vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159163",
+    "title": "Docspell 0.38.0 through 0.44.0 contains a path traversal vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159162",
+    "title": "openDCIM 26.01 before 26.02 contains an sql injection vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159161",
+    "title": "Luzifer OTS 1.10.0 before 1.24.2 contains an uncontrolled resource consumption…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159160",
+    "title": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159159",
+    "title": "libopenapi-validator before 0.16.3 contains an authentication bypass…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159158",
+    "title": "LibreCrawl through 2.72 contains a server-side request forgery vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159157",
+    "title": "SonicJS through 3.0.1 contains a password reset poisoning vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159156",
+    "title": "Aimeos 2023.04.1 before 2026.10.4 contains an insufficient session expiration…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159155",
+    "title": "Netmaker 0.26.0 before 1.8.0 contains an authorization bypass vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159154",
+    "title": "Webmin before 2.680 contains an incorrect authorization vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159153",
+    "title": "Platypush before 1.4.2 contains a path traversal vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159152",
+    "title": "facileManager before 6.0.11 contains a missing authentication vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159151",
+    "title": "Kanboard 1.0.34 before 1.2.60 contains an incorrect authorization vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159150",
+    "title": "Kanboard 1.0.31 before 1.2.60 contains an authorization bypass vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159149",
+    "title": "Kanboard before 1.2.60 contains a cross-site request forgery vulnerability that…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159148",
+    "title": "Kanboard before 1.2.60 contains an authorization bypass vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159147",
+    "title": "Kanboard 1.2.14 before 1.2.60 contains a stored HTML injection vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159146",
+    "title": "PsiTransfer 2.4.4 before 2.4.7 contains an uncaught exception vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159145",
+    "title": "PsiTransfer 2.2.0 before 2.4.8 contains an incorrect authorization…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159144",
+    "title": "PsiTransfer 2.2.0 before 2.4.8 contains an improper path equivalence…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159143",
+    "title": "FileGator 8.0.0-rc1 before 8.1.3 contains an insufficient session expiration…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159142",
+    "title": "FileGator 8.0.0-rc1 before 8.1.3 contains an improperly controlled modification…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159141",
+    "title": "FileGator 8.0.0-rc1 before 8.1.3 contains an authentication bypass…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159140",
+    "title": "FileGator 8.0.0-rc1 before 8.0.1 contains a reflected cross-site scripting…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159139",
+    "title": "Dagu before 2.29.0 contains an OS command injection vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159138",
+    "title": "Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159137",
+    "title": "Huabeitech agent-desk through 1.6.3 contains an improper privilege management…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159136",
+    "title": "PentestAgent before commit 534b577 contains an incorrect authorization…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159135",
+    "title": "one-mcp through 1.0.13 contains an information disclosure vulnerability that…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159134",
+    "title": "pdf-reader through 2.17.0 contains an inefficient algorithmic complexity…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159133",
+    "title": "GoClaw 3.15.0-beta.44 through 3.15.0-beta.362 contains an improper privilege…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159132",
+    "title": "GoClaw 3.15.0-beta.44 through 3.15.0-beta.362 contains an authorization bypass…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159131",
+    "title": "Reva 2.40.0 before 2.46.9 and 2.47.0 before 2.52.0 contains an unauthenticated…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154778",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154777",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154717",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154716",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154715",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154714",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154713",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154700",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154698",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154697",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154696",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154694",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154693",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154692",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154691",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154690",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154676",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154675",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154674",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-108393",
+    "title": "dd-plist is a java library providing support for ASCII, XML and binary property…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154673",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154672",
+    "title": "Open WebUI is a self-hosted artificial intelligence platform designed to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-77158",
+    "title": "A flaw was found in libvirt's handling of qemu-guest-agent replies",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-6814",
+    "title": "IBM Cloud Pak for Data 5.2.1 version 5.2.1 contains an improper access control…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-55560",
+    "title": "WsgiDAV is a generic and extendable WebDAV server based on WSGI",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159124",
+    "title": "A missing authorization check in the Ops Manager project API-key assignment…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159122",
+    "title": "A missing authorization check in the monitoring interface of Ops Manager lets…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159121",
+    "title": "An exposure of sensitive information in the audit log of MongoDB Ops Manager…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159120",
+    "title": "A flaw in password reset handling in the Ops Manager login service can expose a…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159089",
+    "title": "Missing Authorization vulnerability in e4jvikwp VikBooking Hotel Booking Engine…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159088",
+    "title": "An inefficient regular expression complexity issue in the monitoring data…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159087",
+    "title": "The reference decoders in the HDF5 library through 2.3.0 copy file-supplied…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159045",
+    "title": "The HDF5 library through 2.3.0 mishandles several object header messages and…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159031",
+    "title": "Ops Manager's HTTP Digest authentication code records a client-supplied value…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155723",
+    "title": "IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128529",
+    "title": "ShareOwnerGuard in Pingvin Share through 1.13.0…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128528",
+    "title": "SQL injection in SQLAlchemyDataLayer.get_all_user_threads in Chainlit through…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128527",
+    "title": "Missing authorization in the POST /api/v1/agentflowv2-generator/generate…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-102840",
+    "title": "mediasoup is a WebRTC video conferencing system",
+    "product": null
+  },
+  {
+    "id": "CVE-2025-13517",
+    "title": "IBM CPDS 2.0.0.0 through 2.0.2.1 Interim Fix 003 IBM Cloud Pak for Data System…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-97684",
+    "title": "When a broker has automatic address creation enabled (the default) it is…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-97153",
+    "title": "The STOMP frame decoder is subject to denial-of-service attacks from an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-96811",
+    "title": "An authenticated MQTT client lacking CONSUME permission can delete another…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-96397",
+    "title": "Artemis embeds an unescaped, attacker-controlled MQTT client ID into an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-93392",
+    "title": "An unauthenticated attacker can cause excessive memory allocation via excessive…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-80111",
+    "title": "IBM Power Systems Firmware FW1120.00 through FW1120.02, FW1110.00 through…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-80100",
+    "title": "IBM Power Systems Firmware FW1120.00 through FW1120.02, FW1110.00 through…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-61796",
+    "title": "In versions 1.5.0 through 1.5.2, the GLPI Oauthimap plugin renders a stored…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-46422",
+    "title": "Formcreator is a GLPI plugin that facilitates creation of custom forms and…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159080",
+    "title": "In Mongoose before 9.13.5, own __proto__ keys in query and aggregate options…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159044",
+    "title": "The HDF5 library through 2.3.0 has several metadata-cache deserialization…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159043",
+    "title": "H5HG__cache_heap_deserialize (src/H5HGcache.c) in the HDF5 library through…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159042",
+    "title": "A heap buffer overflow in H5G__dense_build_table() in src/H5Gdense.c and…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159041",
+    "title": "An out-of-bounds read and write in the version 2 B-tree node cache callbacks…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159040",
+    "title": "A divide-by-zero and integer underflow in the H5B2__hdr_init() function in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159030",
+    "title": "An integer overflow in H5P__dcrt_layout_dec() in src/H5Pdcpl.c in HDF5 1.10.0…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158638",
+    "title": "A flaw has been found in agno-agi agno up to 3.3.5",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158637",
+    "title": "A vulnerability was detected in Xorux LPAR2RRD up to 8.07",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158636",
+    "title": "A security vulnerability has been detected in whcmark laravel-angular-cms up to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158231",
+    "title": "In libjxl versions 0.7.0 through 0.12.0 (fixed in 0.13.0), per-frame and…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158230",
+    "title": "Not Failing Securely ('Failing Open') in the control plane POST /sts/token…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158229",
+    "title": "Incorrect Authorization in the control plane POST /sts/token handler…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158228",
+    "title": "Missing Authentication for Critical Function and Insufficiently Protected…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158227",
+    "title": "Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158226",
+    "title": "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158188",
+    "title": "Improper Authentication and issuer confusion vulnerability in the Generic…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156983",
+    "title": "Lemonldap::NG::Common versions from 2.0.0 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156869",
+    "title": "Chainguard melange through version 0.59.0 allows an attacker to execute…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155833",
+    "title": "NocoBase @nocobase/plugin-collection-fdw 2.0.3 through 2.2.64 contains a code…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155832",
+    "title": "NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155831",
+    "title": "WebP Convert prior to 2.10.3 contains an improper certificate validation…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-146782",
+    "title": "Improper neutralization of CRLF sequences ('CRLF injection') vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-146708",
+    "title": "Function Call with Incorrectly Specified Arguments in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-130564",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote attacker…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128883",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-127068",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-126038",
+    "title": "An unauthenticated client that sends only the beginning of an HTTP request can…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-125305",
+    "title": "An authenticated client with permission to send a message via any supported…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-120760",
+    "title": "An integer overflow in the virtual dataset (VDS) layout decoder of HDF5 1.10.0…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-120751",
+    "title": "A race between an authorization check and a concurrent security-settings change…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-120750",
+    "title": "An authenticated client with no permissions on a target address can cause…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-120748",
+    "title": "The broker decodes TypedProperties and Core SessionContinuationMessage packet…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-119815",
+    "title": "An authenticated user with no management permissions can create and invoke a…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-119698",
+    "title": "The broker does not redact password field values when returning the results of…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-118361",
+    "title": "IBM Power Systems Firemware FW1120.00 through FW1120.02, FW1110.00 through…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-118033",
+    "title": "An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-115500",
+    "title": "Improper restriction of XML external entity reference in XPATH selectors allows…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-111599",
+    "title": "A low-privilege, authenticated client can escalate their privileges by using…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-110722",
+    "title": "When an unauthenticated attacker sends an MQTT CONNECT packet with a known…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107673",
+    "title": "IBM Power Systems Firmware FW1120.00 through FW1120.02, FW1110.00 through…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107367",
+    "title": "An authenticated attacker can cause excessive memory allocation via Openwire…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-107344",
+    "title": "IBM Power Systems Firmware FW1120.00 through FW1120.02, and FW1110.00 through…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-102839",
+    "title": "vutuv is a social network featuring profiles of individuals and organizations",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-102838",
+    "title": "mediasoup is a WebRTC video conferencing system",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-102836",
+    "title": "Pheditor is a single-file editor and file manager written in PHP",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-6054",
+    "title": "IBM Concert 1.0 through 3.0.0 constructs all or part of a code segment using…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-50535",
+    "title": "The Order GLPI plugin allows users to manage order management within GLPI",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-50531",
+    "title": "Escalade GLPI plugin is a ticket escalation process helper for GLPI",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-4941",
+    "title": "IBM Concert 1.0 through 3.0.0 is vulnerable to server-side request forgery…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-48730",
+    "title": "The GLPI Inventory Plugin handles network discovery, inventory, software…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-17364",
+    "title": "IBM API Connect 12.1.0.0 through 12.1.1.4 V12 OnPrem could allow a remote…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-17224",
+    "title": "IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-17127",
+    "title": "IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159017",
+    "title": "A missing authorization check in the MongoDB MCP Server HTTP transport lets one…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158635",
+    "title": "A weakness has been identified in Windmill up to 1.887.0",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158560",
+    "title": "A vulnerability was found in Infisical up to 0.161.0",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158559",
+    "title": "A vulnerability has been found in DefaultFuction Sales-and-Inventory-System up…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158555",
+    "title": "A vulnerability was identified in elunez eladmin up to 2.9",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158426",
+    "title": "Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-157201",
+    "title": "In the N-able MailAssure ProSpamFilter add-on for DirectAdmin from…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-157200",
+    "title": "In the N-able MailAssure ProSpamFilter add-on for cPanel from v3.0.1797600620…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156981",
+    "title": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156980",
+    "title": "Lemonldap::NG::Manager versions from 2.0.0 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156979",
+    "title": "Lemonldap::NG::Handler versions from 2.0.4 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156978",
+    "title": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156977",
+    "title": "Lemonldap::NG::Portal versions from 2.0.4 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156976",
+    "title": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156975",
+    "title": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156974",
+    "title": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156973",
+    "title": "Lemonldap::NG::Common versions from 2.0.7 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156972",
+    "title": "Lemonldap::NG::Portal versions from 2.0.2 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156971",
+    "title": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155830",
+    "title": "homelab-diagram prior to 0.6.1 contains a cross-site scripting vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155829",
+    "title": "homelab-diagram prior to 0.6.1 contains a missing authentication vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154976",
+    "title": "IBM Db2 Developer Extension 1.1.2 is impacted by Stored XSS in IBM Db2…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-150023",
+    "title": "IBM Db2 11.5.0 through 11.5.9 and 12.1.0 through 12.1.6 pureScale server is…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-150022",
+    "title": "IBM API Connect 10.0.8.0 through 10.0.8.14 and 12.1.0.0 through 12.1.1.4 CMS…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-146780",
+    "title": "IBM Db2 12.1.5 through 12.1.6 is vulnerable to a denial of service with a…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-141359",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 IBM ContextForge is vulnerable…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-135680",
+    "title": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-135672",
+    "title": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-133123",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-130570",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-130568",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-130559",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-130558",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-129499",
+    "title": "Lemonldap::NG::Portal versions before 2.16.11, from 2.17.0 before 2.21.7, from…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-129498",
+    "title": "Lemonldap::NG::Portal versions from 2.17.0 before 2.21.7, from 2.22.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128882",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow an authenticated…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128880",
+    "title": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-120759",
+    "title": "An out-of-bounds read in the h5str_render_bin_output() function in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-119151",
+    "title": "A flaw was found in libvirt's SASL authentication handling",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-81752",
+    "title": "ZITADEL 4.0.0 prior to 4.23.0 contains an improper neutralization of wildcards…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-52728",
+    "title": "GenericObject is a plugin for GLPI that lets users define and manage custom…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-50537",
+    "title": "Fields is a GLPI plugin that allows users to add custom fields on GLPI items…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-50533",
+    "title": "TreeView is a GLPI plugin that lets users browse their inventory through a tree…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-159003",
+    "title": "Uptime Kuma is an open source, self-hosted monitoring tool",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158554",
+    "title": "A vulnerability was determined in code-projects Car Rental 1.0",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158553",
+    "title": "A vulnerability was found in Open5GS 2.6.6/2.7.7/2.8.0",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158552",
+    "title": "A vulnerability has been found in Xorux LPAR2RRD up to 8.07",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158551",
+    "title": "A flaw has been found in sentientwaffle feed-read up to 0.0.1",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158119",
+    "title": "A code injection weakness in the query parsing of MongoDB Compass allows…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156982",
+    "title": "Lemonldap::NG::Portal versions from 2.21.0 before 2.21.7, from 2.22.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155945",
+    "title": "A flaw was found in the Cryostat Operator",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155818",
+    "title": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155260",
+    "title": "Affected Tapo robot vacuums contain an uncontrolled resource consumption…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155259",
+    "title": "Affected Tapo robot vacuums contain a NULL pointer dereference vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155258",
+    "title": "Affected Tapo robot vacuums contain an OS command injection vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-153512",
+    "title": "A Cross-Site Scripting (XSS) vulnerability has been discovered in Redactror JS…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-129497",
+    "title": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-128861",
+    "title": "A flaw was found in spice",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158996",
+    "title": "U-Boot 2020.10 through 2027.01-rc5 contains an invalid pointer free…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158995",
+    "title": "U-Boot through 2027.01-rc5 contains a heap-based buffer overflow in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158994",
+    "title": "U-Boot 2021.01-rc1 through 2027.01-rc5 contains a heap-based buffer overflow in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158993",
+    "title": "KMC through 3.2.4 contains an out-of-bounds write vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158992",
+    "title": "KMC through 3.2.4 contains a heap buffer overflow vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158991",
+    "title": "PriceBuddy 1.0.50 before 1.1.2 contains a server-side request forgery…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158990",
+    "title": "Forgejo before 15.0.14, 16.0.0 through 16.0.7, and 17.0.0 before 17.0.4…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158989",
+    "title": "GNU LibreDWG 0.12 before 0.15 contains a heap use-after-free vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158988",
+    "title": "Wiki.js 3.0.0 before 3.7.0 contains an incorrect authorization vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158987",
+    "title": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158986",
+    "title": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158985",
+    "title": "AnQiCMS 3.5.2 before 3.8.1 contains a weak password recovery vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158984",
+    "title": "ntfy 2.20.0 before 2.35.0 contains an authorization bypass vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158983",
+    "title": "Webmin through 2.680 contains an incorrect authorization vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158982",
+    "title": "django-allauth 65.10.0 before 65.23.3 contains an insufficient session…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158981",
+    "title": "Apollo apollo-portal 3.0.0 through 3.1.0 contains an incorrect authorization…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158641",
+    "title": "A flaw was found in insights-core due to an incomplete fix for CVE-2026-85041",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158550",
+    "title": "A vulnerability was detected in Renan Bastos image-to-base64 up to 2.2.0",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158549",
+    "title": "A security vulnerability has been detected in Hippyll StaffManagementSystem up…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158548",
+    "title": "A weakness has been identified in Hippyll StaffManagementSystem up to…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158545",
+    "title": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-156610",
+    "title": "SolDevelo Worklogs 1.6.9-jira11 for Jira Data Center allows an authenticated…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-153826",
+    "title": "apiDoc through version 1.2.0 loads its configuration file with an unguarded…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-102753",
+    "title": "Tcpreplay is a suite of pcap tools for *NIX and Windows",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-102749",
+    "title": "Tcpreplay is a suite of pcap tools for *NIX and Windows",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-102614",
+    "title": "Tcpreplay is a suite of pcap tools for *NIX and Windows",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158974",
+    "title": "Coraza WAF before 3.9.0 contains an expected behavior violation vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158961",
+    "title": "Pinry before 2.1.17 contains a stored cross-site scripting vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158960",
+    "title": "Pinry before 2.1.17 contains a stored cross-site scripting vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158959",
+    "title": "Goploy before 1.20.1 contains an incorrect authorization vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158958",
+    "title": "HolyArrs before 1.3.19 contains an improper case sensitivity handling…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158957",
+    "title": "HolyArrs before 1.3.19 contains an allow-list bypass vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158956",
+    "title": "HolyArrs before 1.3.20 contains a server-side request forgery vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158955",
+    "title": "HolyArrs before 1.3.20 contains an improper privilege management vulnerability…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158954",
+    "title": "Violentmonkey 2.35.1 before 2.50.7 contains an incorrect authorization…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158953",
+    "title": "protoc-gen-validate before 1.3.4 contains a code injection vulnerability in its…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158952",
+    "title": "Bufbuild protoc-gen-validate before 1.3.4 contains a code injection…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158951",
+    "title": "Odysseus through 1.0.3 contains an incorrect authorization vulnerability in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158950",
+    "title": "smallvec 1.15.0 before 1.16.7 with the impl_bincode feature contains an…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158949",
+    "title": "daily_stock_analysis before 3.14.2 contains a path traversal vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158948",
+    "title": "Rowboat before 0.7.0 contains an incomplete denylist vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158947",
+    "title": "CocoIndex 1.0.0-alpha.7 before 1.0.4 contains an sql injection vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158946",
+    "title": "RuView wifi-densepose-sensing-server before 0.3.1 contains an origin validation…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158945",
+    "title": "9router before 0.4.30 contains an origin validation error in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158944",
+    "title": "Mercury Agent before 1.1.11 contains an OS command injection vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158943",
+    "title": "agentmemory before 0.9.18 contains an origin validation error in the viewer…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158942",
+    "title": "wterm (@wterm/dom) before 0.1.9 contains a command injection vulnerability in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158941",
+    "title": "Janus WebRTC Server before 0.16.6 and 1.0.0 before 1.4.6 contains a heap-based…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158940",
+    "title": "Gravitee API Management before 4.8.33, 4.9.0 before 4.9.37, 4.10.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158939",
+    "title": "Gravitee API Management through 4.8.37, 4.9.0 before 4.9.38, 4.10.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158938",
+    "title": "Gravitee API Management 4.12.0 before 4.12.24 contains an authorization bypass…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158937",
+    "title": "Gravitee API Management through 4.9.42, 4.10.0 before 4.10.45, 4.11.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158936",
+    "title": "Gravitee API Management 4.9.0 before 4.9.38, 4.10.0 before 4.10.34, 4.11.0…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158935",
+    "title": "Gravitee API Management before 4.13.0 contains an authentication bypass…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158934",
+    "title": "Gravitee API Management 4.8.0 before 4.8.6, 4.9.0 before 4.9.38, 4.10.0 before…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158933",
+    "title": "Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158922",
+    "title": "A flaw was found in Keycloak",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158544",
+    "title": "A vulnerability was determined in TOTOLINK A950RG 4.1.2cu.5268_B20221104",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158543",
+    "title": "A vulnerability was found in TOTOLINK X6000R 9.4.0cu.1360_B20241207",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158540",
+    "title": "A vulnerability was found in Tenda AC8 02.03.01.90_multi",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158539",
+    "title": "A vulnerability has been found in D-Link DIR-823X 250416",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158196",
+    "title": "Source review identified potential cross-tenant node-network manipulation in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158195",
+    "title": "Source review identified potential cross-namespace restore access in the VM…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158191",
+    "title": "Source review identified a potential authorization concern in the PeerPod API…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155574",
+    "title": "Joomla Extension - yootheme.com - Server-side request forgery in builder image…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155573",
+    "title": "Joomla Extension - yootheme.com - Disclosure of access-restricted article…",
+    "product": null
+  },
+  {
+    "id": "CVE-2025-71506",
+    "title": "AI Hedge Fund before 2.1.0, including v2026.5.9 through v2026.7.10, contains a…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-78390",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-19497",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-19495",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-18850",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-18837",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-18820",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-17415",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-17205",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-16995",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-16994",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-16820",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-16698",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158924",
+    "title": "A command injection vulnerability, MTLVULN-1694, has been identified in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158923",
+    "title": "A command injection vulnerability, MTLVULN-1667, has been identified in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158921",
+    "title": "A command injection vulnerability, MTLVULN-1666, has been identified in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158912",
+    "title": "A command injection vulnerability, MTLVULN-1631, has been identified in the…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158908",
+    "title": "A flaw was found in GNU Emacs Gnus",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158769",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158538",
+    "title": "A flaw has been found in Intelbras iMX C, iM4 C, iM5 SC, iME 360 C and iM7+ FC…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158537",
+    "title": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946)",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158321",
+    "title": "Mealie is a self-hosted recipe manager and meal planner",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-158317",
+    "title": "Karakeep is a self-hostable bookmarking app",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-155572",
+    "title": "Joomla Extension - yootheme.com - Improper access check when saving builder…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154990",
+    "title": "Joomla Extension - storejextensions.org - Multiple reflected and stored XSS in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154989",
+    "title": "Joomla Extension - storejextensions.org - Unauthenticated SQL injection in…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-154967",
+    "title": "Joomla Extension - yootheme.com - Unauthenticated remote code execution via…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-152362",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-151656",
+    "title": "A flaw was found in rsyslog",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-144143",
+    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-13296",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-13274",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-13261",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-13259",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-13255",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-13254",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-13195",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-12146",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-12140",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-12132",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-12125",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-12096",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-12006",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-125351",
+    "title": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-11935",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
+    "id": "CVE-2026-11924",
+    "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify…",
+    "product": null
+  },
+  {
     "id": "CVE-2026-19180",
     "title": "Missing authentication for critical function vulnerability in XONA CSG",
     "product": null
@@ -1356,8 +3911,8 @@
   },
   {
     "id": "CVE-2026-144980",
-    "title": "Movable Type contains an observable discrepancy vulnerability, which may allow…",
-    "product": null
+    "title": "Movable Type의 관찰 가능한 불일치 취약점으로 원격 비인증 공격자가 민감한 정보를 획득할 수 있습니다",
+    "product": "Movable Type"
   },
   {
     "id": "CVE-2026-141520",
@@ -10841,13 +13396,13 @@
   },
   {
     "id": "CVE-2026-156442",
-    "title": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade…",
-    "product": null
+    "title": "인증된 사용자가 네트워크를 통해 기밀성과 무결성을 저하시킬 수 있는 취약점이며, 2026년 12월 실제 악용이 확인됐다",
+    "product": "Catdv Server"
   },
   {
     "id": "CVE-2026-156441",
-    "title": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user…",
-    "product": null
+    "title": "계정 생성 제한이 미흡해 원격 공격자가 관리자 계정 등을 만들고 애플리케이션에 인증된 접근을 얻을 수 있습니다",
+    "product": "Catdv Server"
   },
   {
     "id": "CVE-2026-156353",
@@ -18202,22 +20757,22 @@
   {
     "id": "CVE-2026-155245",
     "title": "Use after free in Paint in Google Chrome prior to 159.0.8154.112 allowed a…",
-    "product": null
+    "product": "Chrome"
   },
   {
     "id": "CVE-2026-155244",
     "title": "Incorrect authorization in Downloads in Google Chrome prior to 159.0.8154.112…",
-    "product": null
+    "product": "Chrome"
   },
   {
     "id": "CVE-2026-155243",
     "title": "Use after free in XML in Google Chrome prior to 159.0.8154.112 allowed a remote…",
-    "product": null
+    "product": "Chrome"
   },
   {
     "id": "CVE-2026-155242",
     "title": "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a…",
-    "product": null
+    "product": "Chrome"
   },
   {
     "id": "CVE-2026-152654",
@@ -27167,22 +29722,22 @@
   {
     "id": "CVE-2026-153315",
     "title": "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a…",
-    "product": null
+    "product": "Chrome"
   },
   {
     "id": "CVE-2026-153314",
     "title": "Use after free in MediaCapture in Google Chrome prior to 159.0.8154.107 allowed…",
-    "product": null
+    "product": "Chrome"
   },
   {
     "id": "CVE-2026-153313",
     "title": "Incorrect authorization in Media in Google Chrome prior to 159.0.8154.107…",
-    "product": null
+    "product": "Chrome"
   },
   {
     "id": "CVE-2026-153312",
     "title": "Information leak in Loader in Google Chrome prior to 159.0.8154.107 allowed a…",
-    "product": null
+    "product": "Chrome"
   },
   {
     "id": "CVE-2026-153311",
@@ -29877,12 +32432,12 @@
   {
     "id": "CVE-2026-145712",
     "title": "Out-of-bounds read in Windows Distributed File System (DFS) allows an…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-145711",
     "title": "Relative path traversal in Windows Admin Center allows an authorized attacker…",
-    "product": null
+    "product": "Windows Admin Center"
   },
   {
     "id": "CVE-2026-143981",
@@ -32712,22 +35267,22 @@
   {
     "id": "CVE-2026-86982",
     "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-86980",
     "title": "The issue was addressed with improved memory handling",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-65387",
     "title": "An out-of-bounds read issue existed that led to the disclosure of kernel memory",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-65386",
     "title": "A permissions issue was addressed with additional restrictions",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-22057",
@@ -33292,7 +35847,7 @@
   {
     "id": "CVE-2026-132557",
     "title": "An integer overflow was addressed with improved input validation",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-132556",
@@ -33532,7 +36087,7 @@
   {
     "id": "CVE-2026-132484",
     "title": "An authorization issue was addressed with improved state management",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-132483",
@@ -33552,7 +36107,7 @@
   {
     "id": "CVE-2026-132474",
     "title": "A configuration issue was addressed with additional restrictions",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-132473",
@@ -33567,82 +36122,82 @@
   {
     "id": "CVE-2026-132470",
     "title": "A memory initialization issue was addressed with improved memory handling",
-    "product": null
+    "product": "Homeview Software"
   },
   {
     "id": "CVE-2026-132467",
     "title": "A heap buffer overflow was addressed with improved bounds checking",
-    "product": null
+    "product": "Homeview Software"
   },
   {
     "id": "CVE-2026-132466",
     "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-132465",
     "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "product": null
+    "product": "Homeview Software"
   },
   {
     "id": "CVE-2026-132464",
     "title": "This issue was addressed with additional entitlement checks",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-132463",
     "title": "A double free issue was addressed with improved memory management",
-    "product": null
+    "product": "Homeview Software"
   },
   {
     "id": "CVE-2026-132460",
     "title": "An integer underflow was addressed with improved memory handling",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-132459",
     "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-132458",
     "title": "An authorization issue was addressed with improved entitlement checks",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-132457",
     "title": "The issue was addressed with improved memory handling",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-132456",
     "title": "A logging issue was addressed with improved data redaction",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-132454",
     "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-132453",
     "title": "This issue was addressed with improved validation of symlinks",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-132452",
     "title": "A logic issue was addressed with improved checks",
-    "product": null
+    "product": "Safari"
   },
   {
     "id": "CVE-2026-132450",
     "title": "An authorization issue was addressed with improved state management",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-132448",
     "title": "This issue was addressed with improved checks to prevent unauthorized actions",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-132447",
@@ -33772,7 +36327,7 @@
   {
     "id": "CVE-2026-132412",
     "title": "A memory initialization issue was addressed with improved memory handling",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-132411",
@@ -33837,7 +36392,7 @@
   {
     "id": "CVE-2026-132387",
     "title": "The issue was addressed with improved data deletion",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-132386",
@@ -34162,7 +36717,7 @@
   {
     "id": "CVE-2026-114027",
     "title": "A logic issue was addressed with improved state management",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-114018",
@@ -34232,7 +36787,7 @@
   {
     "id": "CVE-2026-113998",
     "title": "An out-of-bounds read was addressed with improved bounds checking",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-113996",
@@ -34262,7 +36817,7 @@
   {
     "id": "CVE-2026-113980",
     "title": "A race condition was addressed with additional validation",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-113977",
@@ -34367,12 +36922,12 @@
   {
     "id": "CVE-2026-113911",
     "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-113894",
     "title": "A permissions issue was addressed with additional restrictions",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-113893",
@@ -34427,7 +36982,7 @@
   {
     "id": "CVE-2026-112702",
     "title": "A type confusion issue was addressed with improved checks",
-    "product": null
+    "product": "Safari"
   },
   {
     "id": "CVE-2026-112694",
@@ -34452,62 +37007,62 @@
   {
     "id": "CVE-2026-112663",
     "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112661",
     "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112657",
     "title": "A memory initialization issue was addressed with improved memory handling",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112650",
     "title": "An out-of-bounds write issue was addressed with improved input validation",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112649",
     "title": "An out-of-bounds write issue was addressed with improved input validation",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112648",
     "title": "An uninitialized memory issue was addressed with improved memory initialization",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112645",
     "title": "An out-of-bounds write issue was addressed with improved input validation",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112644",
     "title": "An out-of-bounds write issue was addressed with improved input validation",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112641",
     "title": "An out-of-bounds write issue was addressed with improved memory handling",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112636",
     "title": "An out-of-bounds read was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112635",
     "title": "An authorization issue was addressed with improved state management",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112631",
     "title": "An out-of-bounds read was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112597",
@@ -34552,152 +37107,152 @@
   {
     "id": "CVE-2026-112584",
     "title": "A memory initialization issue was addressed with improved memory handling",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112583",
     "title": "The issue was addressed with improved memory handling",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112581",
     "title": "A use-after-free issue was addressed with improved memory management",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112580",
     "title": "A denial-of-service issue was addressed with improved input validation",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112579",
     "title": "An injection issue was addressed with improved input validation",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112578",
     "title": "A permissions issue was addressed with additional restrictions",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112574",
     "title": "An authorization issue was addressed with improved state management",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112573",
     "title": "A privacy issue was addressed with improved handling of user preferences",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112564",
     "title": "An authorization issue was addressed with improved state management",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112549",
     "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112528",
     "title": "An out-of-bounds read was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112527",
     "title": "An out-of-bounds read was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112509",
     "title": "A memory initialization issue was addressed with improved memory handling",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112490",
     "title": "The issue was addressed with improved memory handling",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112489",
     "title": "A race condition was addressed with improved locking",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112463",
     "title": "The issue was addressed with improved memory handling",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112460",
     "title": "This issue was addressed with additional entitlement checks",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112458",
     "title": "A path handling issue was addressed with improved validation",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112452",
     "title": "An out-of-bounds read was addressed with improved input validation",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112450",
     "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112448",
     "title": "This issue was addressed with improved data protection",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112445",
     "title": "A permissions issue was addressed with additional restrictions",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112439",
     "title": "This issue was addressed with improved checks",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112436",
     "title": "A permissions issue was addressed with additional sandbox restrictions",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112435",
     "title": "An integer overflow was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112431",
     "title": "An authorization issue was addressed with improved state management",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112422",
     "title": "An out-of-bounds write was addressed with improved input validation",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112420",
     "title": "A logic issue was addressed with improved path validation",
-    "product": null
+    "product": "macOS"
   },
   {
     "id": "CVE-2026-112419",
     "title": "An out-of-bounds read was addressed with improved bounds checking",
-    "product": null
+    "product": "iOS·iPadOS"
   },
   {
     "id": "CVE-2026-112411",
     "title": "A memory initialization issue was addressed with improved memory handling",
-    "product": null
+    "product": "Homeview Software"
   },
   {
     "id": "CVE-2026-79062",
@@ -40822,7 +43377,7 @@
   {
     "id": "CVE-2026-139933",
     "title": "Improper verification of cryptographic signature in Microsoft Teams SDK allows…",
-    "product": null
+    "product": "Teams Software Development Kit"
   },
   {
     "id": "CVE-2026-137676",
@@ -49395,11 +51950,6 @@
     "product": "Chrome"
   },
   {
-    "id": "CVE-2026-147873",
-    "title": "Uninitialized resource in WebXR in Google Chrome prior to 159.0.8154.58 allowed…",
-    "product": "Chrome"
-  },
-  {
     "id": "CVE-2026-147872",
     "title": "Incorrect authorization in DevTools in Google Chrome prior to 159.0.8154.58…",
     "product": "Chrome"
@@ -53702,12 +56252,12 @@
   {
     "id": "CVE-2026-145330",
     "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-145329",
     "title": "Out-of-bounds read in Windows Fast FAT Driver allows an unauthorized attacker…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-145328",
@@ -53717,12 +56267,12 @@
   {
     "id": "CVE-2026-145327",
     "title": "Out-of-bounds read in Windows Fax and Scan Service allows an unauthorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-145326",
     "title": "Improper authorization in Windows Error Reporting allows an authorized attacker…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-145325",
@@ -54117,62 +56667,62 @@
   {
     "id": "CVE-2026-144367",
     "title": "Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-144366",
     "title": "Use after free in Windows Hyper-V allows an authorized attacker to disclose…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-144365",
     "title": "Use of uninitialized resource in Windows Hyper-V allows an authorized attacker…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-144364",
     "title": "Use of uninitialized resource in Windows Remote Desktop Services allows an…",
-    "product": null
+    "product": "Windows App"
   },
   {
     "id": "CVE-2026-144363",
     "title": "Heap-based buffer overflow in VBScript allows an unauthorized attacker to…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-144362",
     "title": "Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to…",
-    "product": null
+    "product": "Visual Studio 2022"
   },
   {
     "id": "CVE-2026-144361",
     "title": "Use after free in Visual Studio allows an authorized attacker to elevate…",
-    "product": null
+    "product": "Visual Studio 2017"
   },
   {
     "id": "CVE-2026-144360",
     "title": "Double free in Visual Studio allows an authorized attacker to elevate…",
-    "product": null
+    "product": "Visual Studio 2017"
   },
   {
     "id": "CVE-2026-144359",
     "title": "Relative path traversal in Visual Studio allows an authorized attacker to…",
-    "product": null
+    "product": "Visual Studio 2022"
   },
   {
     "id": "CVE-2026-144358",
     "title": "Incorrect authorization in SQL Server allows an authorized attacker to disclose…",
-    "product": null
+    "product": "SQL Server 2025"
   },
   {
     "id": "CVE-2026-144357",
     "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to…",
-    "product": null
+    "product": "SQL Server 2025"
   },
   {
     "id": "CVE-2026-144356",
     "title": "Use of uninitialized resource in SQL Server allows an authorized attacker to…",
-    "product": null
+    "product": "Microsoft SQL Server"
   },
   {
     "id": "CVE-2026-144355",
@@ -55287,17 +57837,17 @@
   {
     "id": "CVE-2026-135309",
     "title": "Out-of-bounds read in Windows Fax and Scan Service allows an unauthorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-135308",
     "title": "Heap-based buffer overflow in Windows Kernel allows an authorized attacker to…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-135307",
     "title": "Out-of-bounds read in Windows Work Folders allows an authorized attacker to…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-135306",
@@ -55507,22 +58057,22 @@
   {
     "id": "CVE-2026-134107",
     "title": "Use after free in SQL Server allows an authorized attacker to execute code over…",
-    "product": null
+    "product": "Microsoft SQL Server"
   },
   {
     "id": "CVE-2026-134105",
     "title": "Deserialization of untrusted data in SQL Server allows an authorized attacker…",
-    "product": null
+    "product": "Microsoft SQL Server"
   },
   {
     "id": "CVE-2026-134104",
     "title": "Use of uninitialized resource in SQL Server allows an authorized attacker to…",
-    "product": null
+    "product": "SQL Server 2019"
   },
   {
     "id": "CVE-2026-134103",
     "title": "Heap-based buffer overflow in SQL Server allows an authorized attacker to…",
-    "product": null
+    "product": "Microsoft SQL Server"
   },
   {
     "id": "CVE-2026-134102",
@@ -55992,32 +58542,32 @@
   {
     "id": "CVE-2026-132563",
     "title": "Use after free in Windows Quality of Service (QoS) Packet Scheduler allows an…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-131683",
     "title": "Use after free in Windows Print Spooler Components allows an authorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-131682",
     "title": "Improper input validation in Windows PowerShell allows an authorized attacker…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-131681",
     "title": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-131679",
     "title": "Improper access control in Windows Print Spooler Components allows an…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-131677",
     "title": "Buffer over-read in Windows WLAN Auto Config Service allows an authorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-131676",
@@ -56027,17 +58577,17 @@
   {
     "id": "CVE-2026-131675",
     "title": "Heap-based buffer overflow in Windows USB Driver allows an authorized attacker…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-131674",
     "title": "Access of resource using incompatible type ('type confusion') in Windows…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-131673",
     "title": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-131672",
@@ -57352,7 +59902,7 @@
   {
     "id": "CVE-2026-128163",
     "title": "Time-of-check time-of-use (toctou) race condition in Windows Encrypting File…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-128160",
@@ -57392,7 +59942,7 @@
   {
     "id": "CVE-2026-128149",
     "title": "Heap-based buffer overflow in Windows Storage Spaces Controller allows an…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-128145",
@@ -57402,17 +59952,17 @@
   {
     "id": "CVE-2026-128142",
     "title": "Heap-based buffer overflow in Windows Internet Information Services allows an…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-128008",
     "title": "Out-of-bounds read in Windows Internet Information Services allows an…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-128007",
     "title": "Use of uninitialized resource in Windows SMB Client allows an unauthorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-128005",
@@ -57437,42 +59987,42 @@
   {
     "id": "CVE-2026-127994",
     "title": "Incorrect default permissions in Windows Event Logging Service allows an…",
-    "product": null
+    "product": "Defender for Endpoint Edr Sensor"
   },
   {
     "id": "CVE-2026-127993",
     "title": "Use after free in Internet Explorer allows an authorized attacker to elevate…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127992",
     "title": "Out-of-bounds write in Windows Fax and Scan Service allows an authorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127991",
     "title": "Use after free in Windows Kernel allows an authorized attacker to elevate…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127990",
     "title": "Use after free in Windows Kernel allows an authorized attacker to elevate…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127989",
     "title": "Use after free in Windows Device Association Service allows an authorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127986",
     "title": "Incorrect type conversion or cast in Windows Management Instrumentation allows…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127984",
     "title": "Access of resource using incompatible type ('type confusion') in Windows Remote…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127983",
@@ -57527,82 +60077,82 @@
   {
     "id": "CVE-2026-127964",
     "title": "Heap-based buffer overflow in Windows Private Character Editor allows an…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127963",
     "title": "Out-of-bounds write in Windows Failover Cluster allows an authorized attacker…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127962",
     "title": "Concurrent execution using shared resource with improper synchronization ('race…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127961",
     "title": "Heap-based buffer overflow in Windows SMB Client allows an unauthorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127956",
     "title": "Use after free in Windows TCP/IP allows an authorized attacker to elevate…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127954",
     "title": "Untrusted pointer dereference in Windows NTFS allows an unauthorized attacker…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127953",
     "title": "Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127952",
     "title": "Improper authorization in Windows Connected User Experiences and Telemetry…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127951",
     "title": "Improper authorization in Windows Process State Manager allows an authorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127950",
     "title": "Heap-based buffer overflow in Windows NTFS allows an authorized attacker to…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127949",
     "title": "Heap-based buffer overflow in Windows Fax Service allows an authorized attacker…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127945",
     "title": "Uncontrolled resource consumption in Windows Hyper-V allows an authorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127942",
     "title": "Out-of-bounds read in Microsoft Windows Search Component allows an authorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127939",
     "title": "Release of invalid pointer or reference in Windows Kernel allows an authorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127936",
     "title": "Untrusted pointer dereference in Windows NTFS allows an authorized attacker to…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127931",
     "title": "Concurrent execution using shared resource with improper synchronization ('race…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-127237",
@@ -57612,22 +60162,22 @@
   {
     "id": "CVE-2026-126532",
     "title": "Null pointer dereference in Windows Overlay Filter allows an authorized…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-126531",
     "title": "Incorrect permission assignment for critical resource in Windows Projected File…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-126530",
     "title": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-126529",
     "title": "Missing authentication for critical function in Windows Web Threat Defense User…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-126528",
@@ -57897,7 +60447,7 @@
   {
     "id": "CVE-2026-125547",
     "title": "Heap-based buffer overflow in Windows Management Instrumentation allows an…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-125546",
@@ -57922,12 +60472,12 @@
   {
     "id": "CVE-2026-125539",
     "title": "Use of uninitialized resource in Windows Cloud Files Mini Filter Driver allows…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-125537",
     "title": "Out-of-bounds read in Windows HTTP.sys allows an authorized attacker to…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-125534",
@@ -58112,7 +60662,7 @@
   {
     "id": "CVE-2026-125464",
     "title": "Heap-based buffer overflow in Windows Performance Counters allows an…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-125462",
@@ -60047,7 +62597,7 @@
   {
     "id": "CVE-2026-118284",
     "title": "Use after free in Windows Hyper-V allows an authorized attacker to execute code…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-118281",
@@ -60067,7 +62617,7 @@
   {
     "id": "CVE-2026-118121",
     "title": "Use after free in Windows Hyper-V allows an authorized attacker to elevate…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-116713",
@@ -60077,12 +62627,12 @@
   {
     "id": "CVE-2026-116711",
     "title": "Use after free in Windows Hyper-V allows an authorized attacker to execute code…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-116709",
     "title": "Use after free in Windows Hyper-V allows an authorized attacker to execute code…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-110173",
@@ -60127,7 +62677,7 @@
   {
     "id": "CVE-2026-103566",
     "title": "Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to…",
-    "product": null
+    "product": "Windows"
   },
   {
     "id": "CVE-2026-102681",
@@ -87582,7 +90132,7 @@
   {
     "id": "CVE-2026-125615",
     "title": "Movable Type contains an OS command injection vulnerability",
-    "product": null
+    "product": "Movable Type"
   },
   {
     "id": "CVE-2026-115838",
@@ -119712,12 +122262,12 @@
   {
     "id": "CVE-2026-133062",
     "title": "A flaw was found in Moodle's external database enrolment plugin",
-    "product": null
+    "product": "Moodle"
   },
   {
     "id": "CVE-2026-133061",
     "title": "A flaw was found in Moodle",
-    "product": null
+    "product": "Moodle"
   },
   {
     "id": "CVE-2026-133060",
@@ -119727,7 +122277,7 @@
   {
     "id": "CVE-2026-133059",
     "title": "A flaw was found in Moodle",
-    "product": null
+    "product": "Moodle"
   },
   {
     "id": "CVE-2026-132151",
@@ -168235,11 +170785,6 @@
     "product": "Chrome"
   },
   {
-    "id": "CVE-2026-121239",
-    "title": "Information leak in Core in Google Chrome prior to 157.0.8103.38 allowed a…",
-    "product": "Chrome"
-  },
-  {
     "id": "CVE-2026-121238",
     "title": "Use after free in Source in Google Chrome prior to 157.0.8103.38 allowed a…",
     "product": "Chrome"
@@ -169057,11 +171602,6 @@
   {
     "id": "CVE-2026-121060",
     "title": "Incorrect authorization in FileSystem in Google Chrome prior to 157.0.8103.38…",
-    "product": "Chrome"
-  },
-  {
-    "id": "CVE-2026-121059",
-    "title": "Information leak in Core in Google Chrome prior to 157.0.8103.38 allowed a…",
     "product": "Chrome"
   },
   {
@@ -195227,7 +197767,7 @@
   {
     "id": "CVE-2026-114648",
     "title": "The MongoDB C# Driver does not neutralize dot and dollar characters in…",
-    "product": null
+    "product": "C# Driver"
   },
   {
     "id": "CVE-2026-114647",
@@ -219112,7 +221652,7 @@
   {
     "id": "CVE-2026-103223",
     "title": "In Eclipse Vert.x versions [4.0.0, 4.5.34] or [5.0.0,5.0.12] or [5.1.0,5.1.9]…",
-    "product": "Vert.x"
+    "product": "Vertx-Pg-Client"
   },
   {
     "id": "CVE-2026-102477",
@@ -219147,7 +221687,7 @@
   {
     "id": "CVE-2026-102461",
     "title": "In Eclipse Vert.x versions [4.0.0, 4.5.34] or [5.0.0,5.0.12] or [5.1.0,5.1.9]…",
-    "product": "Vert.x"
+    "product": "Vert.x JSON Schema"
   },
   {
     "id": "CVE-2026-101290",
@@ -220432,7 +222972,7 @@
   {
     "id": "CVE-2026-102460",
     "title": "In Eclipse Vert.x versions [4.0.0, 4.5.34] or [5.0.0,5.0.12] or [5.1.0,5.1.9]…",
-    "product": "Vert.x"
+    "product": "Vert.x-Web"
   },
   {
     "id": "CVE-2026-102354",
@@ -292617,11 +295157,6 @@
   {
     "id": "CVE-2026-89997",
     "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ndm: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2026-89996",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ndma-buf…",
     "product": null
   },
   {
@@ -628362,2721 +630897,6 @@
   {
     "id": "CVE-2025-2154",
     "title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68749",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": "Linux Kernel"
-  },
-  {
-    "id": "CVE-2025-68748",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68747",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68746",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nspi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68745",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68744",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Free…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68743",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmshv: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68742",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68741",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68740",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nima…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68739",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nPM…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68738",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68737",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68736",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nlandlock…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68735",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68608",
-    "title": "Missing Authorization vulnerability in DeluxeThemes Userpro userpro allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68606",
-    "title": "Exposure of Sensitive System Information to an Unauthorized Control Sphere…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68605",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68603",
-    "title": "Missing Authorization vulnerability in Marketing Fire Editorial Calendar…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68602",
-    "title": "URL Redirection to Untrusted Site ('Open Redirect') vulnerability in Scott…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68601",
-    "title": "Cross-Site Request Forgery (CSRF) vulnerability in Rustaurius Five Star…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68600",
-    "title": "Server-Side Request Forgery (SSRF) vulnerability in Yannick Lefebvre Link…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68599",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68598",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68597",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68596",
-    "title": "Missing Authorization vulnerability in Bit Apps Bit Assist bit-assist allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68595",
-    "title": "Missing Authorization vulnerability in Trustindex Widgets for Social Photo Feed…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68594",
-    "title": "Missing Authorization vulnerability in Opinion Stage Poll, Survey & Quiz Maker…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68593",
-    "title": "Missing Authorization vulnerability in Liton Arefin WP Adminify adminify allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68592",
-    "title": "Missing Authorization vulnerability in Liton Arefin WP Adminify adminify allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68591",
-    "title": "Missing Authorization vulnerability in Mitchell Bennis Simple File List…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68590",
-    "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68589",
-    "title": "Missing Authorization vulnerability in WP Socio WP Telegram Widget and Join…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68588",
-    "title": "Missing Authorization vulnerability in totalsoft TS Poll poll-wp allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68587",
-    "title": "Missing Authorization vulnerability in Bob Watu Quiz watu allows Exploiting…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68586",
-    "title": "Missing Authorization vulnerability in Gora Tech Cooked cooked allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68585",
-    "title": "Missing Authorization vulnerability in Ben Balter WP Document Revisions…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68584",
-    "title": "Cross-Site Request Forgery (CSRF) vulnerability in Constantin Boiangiu…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68583",
-    "title": "Cross-Site Request Forgery (CSRF) vulnerability in Tikweb Management Fast User…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68582",
-    "title": "Missing Authorization vulnerability in Funnelforms Funnelforms Free…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68581",
-    "title": "Missing Authorization vulnerability in YITHEMES YITH Slider for page builders…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68580",
-    "title": "Cross-Site Request Forgery (CSRF) vulnerability in pluginsware Advanced…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68579",
-    "title": "Missing Authorization vulnerability in FolioVision FV Simpler SEO…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68578",
-    "title": "Missing Authorization vulnerability in Addonify Addonify addonify-quick-view…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68577",
-    "title": "Missing Authorization vulnerability in Virusdie Virusdie virusdie allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68576",
-    "title": "Exposure of Sensitive System Information to an Unauthorized Control Sphere…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68575",
-    "title": "Missing Authorization vulnerability in Wappointment team Wappointment…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68574",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68573",
-    "title": "Cross-Site Request Forgery (CSRF) vulnerability in Alessandro Piconi Simple…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68572",
-    "title": "Missing Authorization vulnerability in Spider Themes BBP Core bbp-core allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68571",
-    "title": "Missing Authorization vulnerability in SALESmanago SALESmanago & Leadoo…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68570",
-    "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68569",
-    "title": "Missing Authorization vulnerability in codepeople WP Time Slots Booking Form…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68568",
-    "title": "Missing Authorization vulnerability in Claspo Popup Builders Claspo – Popups…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68567",
-    "title": "Cross-Site Request Forgery (CSRF) vulnerability in wphocus My auctions allegro…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68566",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68565",
-    "title": "Missing Authorization vulnerability in JayBee Twitch Player…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68563",
-    "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68540",
-    "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68537",
-    "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68535",
-    "title": "Missing Authorization vulnerability in sunshinephotocart Sunshine Photo Cart…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68533",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": "Wc Builder"
-  },
-  {
-    "id": "CVE-2025-68532",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68530",
-    "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68529",
-    "title": "Cross-Site Request Forgery (CSRF) vulnerability in Rhys Wynne WP Email Capture…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68528",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68527",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68525",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68523",
-    "title": "Missing Authorization vulnerability in Spiffy Plugins Spiffy Calendar…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68522",
-    "title": "Missing Authorization vulnerability in wpstream WpStream wpstream allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68521",
-    "title": "Missing Authorization vulnerability in wpstream WpStream wpstream allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68519",
-    "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68517",
-    "title": "Missing Authorization vulnerability in Essekia Tablesome tablesome allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68516",
-    "title": "Insertion of Sensitive Information Into Sent Data vulnerability in Essekia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68513",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68512",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68511",
-    "title": "Missing Authorization vulnerability in Jegstudio Gutenverse Form…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68509",
-    "title": "URL Redirection to Untrusted Site ('Open Redirect') vulnerability in Jeff Starr…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68508",
-    "title": "Missing Authorization vulnerability in Brave Brave brave-popup-builder allows…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68506",
-    "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68505",
-    "title": "Missing Authorization vulnerability in icc0rz H5P h5p allows Exploiting…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68500",
-    "title": "Server-Side Request Forgery (SSRF) vulnerability in bdthemes Prime Slider…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68497",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68496",
-    "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68494",
-    "title": "Exposure of Sensitive System Information to an Unauthorized Control Sphere…",
-    "product": "Premium Addons for Elementor"
-  },
-  {
-    "id": "CVE-2025-68038",
-    "title": "Deserialization of Untrusted Data vulnerability in Icegram Icegram Express Pro…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67909",
-    "title": "Authorization Bypass Through User-Controlled Key vulnerability in WP Swings…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67633",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67632",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67631",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67630",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67629",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67628",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67627",
-    "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67625",
-    "title": "Cross-Site Request Forgery (CSRF) vulnerability in tmtraderunner Trade Runner…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67623",
-    "title": "Server-Side Request Forgery (SSRF) vulnerability in 6Storage 6Storage Rentals…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67622",
-    "title": "Cross-Site Request Forgery (CSRF) vulnerability in titopandub Evergreen Post…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-67621",
-    "title": "Exposure of Sensitive System Information to an Unauthorized Control Sphere…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54160",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfirmware…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54159",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nusb: mtu3…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54158",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54157",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbinder…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54156",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsfc: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54155",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: core…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54154",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54153",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: turn…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54152",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncan…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54151",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nf2fs: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54150",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amd…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54149",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: dsa…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54148",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5e…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54147",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54146",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nx86/kexec…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54145",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: drop…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54144",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54143",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54142",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ngtp: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54141",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54140",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnilfs2…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54139",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54138",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/msm…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54137",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54136",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nserial…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54135",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54134",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nautofs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54133",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnfp: clean…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54132",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nerofs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54131",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54130",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54129",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54128",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs: drop…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54127",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/jfs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54126",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54125",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/ntfs3…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54124",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nf2fs: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54123",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmd/raid10…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54122",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54121",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54120",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54119",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ninotify…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54118",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nserial…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54117",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54116",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54115",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\npcmcia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54114",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: nsh…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54113",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nrcu: dump…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54112",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nkcm: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54111",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\npinctrl…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54110",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nusb…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54109",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54108",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54107",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54106",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54105",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncan…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54104",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmtd…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54102",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54101",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ndriver…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54100",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54099",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54098",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54097",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nregulator…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54096",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsoundwire…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54095",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54094",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54093",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54092",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: s390…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54091",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54090",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nixgbe: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54089",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54088",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54087",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nubi: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54086",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Add…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54085",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54084",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54083",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nphy…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54081",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen: speed…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54080",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54079",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\npower…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54078",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54077",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/ntfs3…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54076",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54075",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nASoC…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54074",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5e…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54073",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ntpm: Add…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54072",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA: pcm…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54071",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54070",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nigb: clean…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54069",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54068",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nf2fs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54067",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54066",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54065",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: dsa…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54064",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nipmi:ssif…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54063",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/ntfs3…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54062",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54060",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\niommufd…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54059",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsoc…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54058",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfirmware…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54057",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\niommu/amd…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54056",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nkheaders…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54055",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54053",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54052",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54051",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: do…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54050",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nubifs: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54049",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nrpmsg…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54048",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54047",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54046",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54045",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\naudit: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54044",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nspmi: Add…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54043",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\niommufd…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-40679",
-    "title": "Missing Authorization vulnerability in Jewel Theme Master Addons for Elementor…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-36525",
-    "title": "Improper Neutralization of Special Elements used in an SQL Command ('SQL…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-32120",
-    "title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-28619",
-    "title": "Missing Authorization vulnerability in bnayawpguy Resoto allows Exploiting…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50783",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: use…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50782",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50781",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\namdgpu/pm…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50780",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50779",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\norangefs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50778",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfortify…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50777",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: phy…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50776",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nclk: st…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50775",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/hns…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50774",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50773",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50772",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetdevsim…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50771",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nrcu: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50770",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nocfs2: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50769",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmmc…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50768",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50767",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfbdev…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50766",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs: set…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50765",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nRISC-V…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50764",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv6/sit…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50763",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50762",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/ntfs3…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50761",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nx86/xen…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50760",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50759",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50758",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nstaging…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50757",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50756",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvme-pci…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50755",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nudf: Avoid…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50754",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\napparmor…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50753",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nf2fs: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50752",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmd/raid5…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50751",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nconfigfs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50750",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50749",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nacct: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50748",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nipc…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50747",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nhfs: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50746",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nerofs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50745",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nstaging…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50744",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50743",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nerofs: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50742",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmisc…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50741",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50740",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50739",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/ntfs3…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50738",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50737",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/ntfs3…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50736",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/siw…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50735",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50734",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmem…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50733",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nusb…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50732",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nstaging…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50731",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50730",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\next4…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50729",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50728",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ns390/lcs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50727",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50726",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50725",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50724",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nregulator…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50723",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbnxt_en…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50722",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50721",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50720",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nx86/apic…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50719",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50718",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50717",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmet-tcp…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50716",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50715",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmd/raid1…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50714",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50713",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nclk…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50712",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ndevlink…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68734",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nisdn…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68733",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmack: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68732",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpu…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68731",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68730",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68729",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68728",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs3: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68727",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs3: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68726",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68725",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Do…",
-    "product": "Linux Kernel"
-  },
-  {
-    "id": "CVE-2025-68724",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68380",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68379",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/rxe…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68378",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68377",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nns…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68376",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncoresight…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68375",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nperf/x86…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68374",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmd: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68373",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmd: avoid…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68372",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnbd: defer…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68371",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68370",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncoresight…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68369",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs3…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68368",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmd: init…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68367",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68366",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnbd: defer…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68365",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/ntfs3…",
-    "product": "Linux Kernel"
-  },
-  {
-    "id": "CVE-2025-68364",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nocfs2…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68363",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Check…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68362",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68361",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nerofs…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68360",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68359",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68358",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs: fix…",
-    "product": "Linux Kernel"
-  },
-  {
-    "id": "CVE-2025-68357",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\niomap…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68356",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ngfs2…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68355",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68354",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nregulator…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68353",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68352",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nspi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68351",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nexfat: fix…",
-    "product": "Linux Kernel"
-  },
-  {
-    "id": "CVE-2025-68350",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nexfat: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68349",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68348",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nblock: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68347",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68346",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68345",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA: hda…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68344",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54042",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54041",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nio_uring…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54040",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nice: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54039",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ncan…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54038",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54037",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nice…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54036",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54035",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54034",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\niommufd…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54033",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: fix a…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54032",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54031",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nvdpa: Add…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54030",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54028",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/rxe…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54027",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\niio: core…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54026",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nopp: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54025",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: rsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54024",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54023",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54022",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54021",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: set…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54020",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54019",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsched/psi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54018",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54017",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54016",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54015",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54014",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54013",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54012",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54011",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54010",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nACPICA…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54009",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ni2c…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54008",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54007",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nvmci_host…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54006",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\naf_unix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54005",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbinder…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54004",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nudplite…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54003",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/core…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54002",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54001",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nstaging…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-54000",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: hns3…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53999",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5e…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53998",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nhwrng…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53997",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nthermal…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53996",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nx86/sev…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53995",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: ipv4…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53994",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nionic…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53993",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nPCI/DOE…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53992",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53991",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53990",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nSMB3: Add…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53989",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\narm64: mm…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53988",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/ntfs3…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53987",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nping: Fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53986",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmips…",
-    "product": null
-  },
-  {
-    "id": "CVE-2023-53867",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nceph: fix…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50711",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50710",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nice: set…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50709",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50708",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nHSI…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50707",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50706",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50705",
-    "title": "In the Linux kernel, the following vulnerability has been resolved…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50704",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nUSB…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50703",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsoc: qcom…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50702",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nvdpa_sim…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50701",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50700",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50699",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nselinux…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50698",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nASoC…",
-    "product": null
-  },
-  {
-    "id": "CVE-2022-50697",
-    "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nmrp…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-64641",
-    "title": "Mattermost versions 11.1.x <= 11.1.0, 11.0.x <= 11.0.5, 10.12.x <= 10.12.3…",
-    "product": "Mattermost Server"
-  },
-  {
-    "id": "CVE-2025-13767",
-    "title": "Mattermost versions 11.1.x <= 11.1.0, 11.0.x <= 11.0.5, 10.12.x <= 10.12.3…",
-    "product": "Mattermost Server"
-  },
-  {
-    "id": "CVE-2025-57840",
-    "title": "ADB(Android Debug Bridge) is affected by type privilege bypass, successful…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13407",
-    "title": "The Gravity Forms WordPress plugin before 2.9.23.1 does not properly prevent…",
-    "product": null
-  },
-  {
-    "id": "CVE-2024-58335",
-    "title": "OpenXRechnungToolbox through 2024-10-05-3.0.0 before 6c50e89 allows XXE because…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-66445",
-    "title": "Authorization bypass vulnerability in Hitachi Infrastructure Analytics Advisor…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-66444",
-    "title": "Cross-site Scripting vulnerability in Hitachi Infrastructure Analytics Advisor…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13773",
-    "title": "The Print Invoice & Delivery Notes for WooCommerce plugin for WordPress is…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-15053",
-    "title": "A flaw has been found in code-projects Student Information System 1.0",
-    "product": "Student Information System"
-  },
-  {
-    "id": "CVE-2025-15052",
-    "title": "A vulnerability was detected in code-projects Student Information System 1.0",
-    "product": "Student Information System"
-  },
-  {
-    "id": "CVE-2025-15050",
-    "title": "A security vulnerability has been detected in code-projects Student File…",
-    "product": "Student File Management System"
-  },
-  {
-    "id": "CVE-2025-68696",
-    "title": "httparty is an API tool",
-    "product": "Httparty"
-  },
-  {
-    "id": "CVE-2025-68669",
-    "title": "5ire is a cross-platform desktop artificial intelligence assistant and model…",
-    "product": "5IRE"
-  },
-  {
-    "id": "CVE-2025-68667",
-    "title": "Conduit is a chat server powered by Matrix",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-68665",
-    "title": "LangChain is a framework for building LLM-powered applications",
-    "product": "Langchain.js"
-  },
-  {
-    "id": "CVE-2025-68664",
-    "title": "LangChain is a framework for building agents and LLM-powered applications",
-    "product": "Langchain Core"
-  },
-  {
-    "id": "CVE-2025-68617",
-    "title": "FluidSynth is a software synthesizer based on the SoundFont 2 specifications",
-    "product": "Fluidsynth"
-  },
-  {
-    "id": "CVE-2025-15049",
-    "title": "A vulnerability was identified in code-projects Online Farm System 1.0",
-    "product": "Online Farm System"
-  },
-  {
-    "id": "CVE-2025-15048",
-    "title": "A vulnerability was determined in Tenda WH450 1.0.0.18",
-    "product": "WH450 Firmware"
-  },
-  {
-    "id": "CVE-2025-66213",
-    "title": "Coolify is an open-source and self-hostable tool for managing servers…",
-    "product": "Coolify"
-  },
-  {
-    "id": "CVE-2025-66212",
-    "title": "Coolify is an open-source and self-hostable tool for managing servers…",
-    "product": "Coolify"
-  },
-  {
-    "id": "CVE-2025-66211",
-    "title": "Coolify is an open-source and self-hostable tool for managing servers…",
-    "product": "Coolify"
-  },
-  {
-    "id": "CVE-2025-66210",
-    "title": "Coolify is an open-source and self-hostable tool for managing servers…",
-    "product": "Coolify"
-  },
-  {
-    "id": "CVE-2025-66209",
-    "title": "Coolify is an open-source and self-hostable tool for managing servers…",
-    "product": "Coolify"
-  },
-  {
-    "id": "CVE-2025-15047",
-    "title": "A vulnerability was found in Tenda WH450 1.0.0.18",
-    "product": "WH450 Firmware"
-  },
-  {
-    "id": "CVE-2025-15046",
-    "title": "A vulnerability has been found in Tenda WH450 1.0.0.18",
-    "product": "WH450 Firmware"
-  },
-  {
-    "id": "CVE-2025-14501",
-    "title": "Sante PACS Server HTTP Content-Length Header Handling NULL Pointer Dereference…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-14500",
-    "title": "IceWarp14 X-File-Operation Command Injection Remote Code Execution Vulnerability",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-14499",
-    "title": "IceWarp gmaps Cross-Site Scripting Authentication Bypass Vulnerability",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-14498",
-    "title": "TradingView Desktop Electron Uncontrolled Search Path Local Privilege…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-14497",
-    "title": "RealDefense SUPERAntiSpyware Exposed Dangerous Function Local Privilege…",
-    "product": "Superantispyware"
-  },
-  {
-    "id": "CVE-2025-14496",
-    "title": "RealDefense SUPERAntiSpyware Exposed Dangerous Function Local Privilege…",
-    "product": "Superantispyware"
-  },
-  {
-    "id": "CVE-2025-14495",
-    "title": "RealDefense SUPERAntiSpyware Exposed Dangerous Function Local Privilege…",
-    "product": "Superantispyware"
-  },
-  {
-    "id": "CVE-2025-14494",
-    "title": "RealDefense SUPERAntiSpyware Exposed Dangerous Function Local Privilege…",
-    "product": "Superantispyware"
-  },
-  {
-    "id": "CVE-2025-14493",
-    "title": "RealDefense SUPERAntiSpyware Exposed Dangerous Function Local Privilege…",
-    "product": "Superantispyware"
-  },
-  {
-    "id": "CVE-2025-14492",
-    "title": "RealDefense SUPERAntiSpyware Exposed Dangerous Function Local Privilege…",
-    "product": "Superantispyware"
-  },
-  {
-    "id": "CVE-2025-14491",
-    "title": "RealDefense SUPERAntiSpyware Exposed Dangerous Function Local Privilege…",
-    "product": "Superantispyware"
-  },
-  {
-    "id": "CVE-2025-14490",
-    "title": "RealDefense SUPERAntiSpyware Exposed Dangerous Function Local Privilege…",
-    "product": "Superantispyware"
-  },
-  {
-    "id": "CVE-2025-14489",
-    "title": "RealDefense SUPERAntiSpyware Exposed Dangerous Function Local Privilege…",
-    "product": "Superantispyware"
-  },
-  {
-    "id": "CVE-2025-14488",
-    "title": "RealDefense SUPERAntiSpyware Exposed Dangerous Function Local Privilege…",
-    "product": "Superantispyware"
-  },
-  {
-    "id": "CVE-2025-14425",
-    "title": "GIMP JP2 File Parsing Heap-based Buffer Overflow Remote Code Execution…",
-    "product": "Gimp"
-  },
-  {
-    "id": "CVE-2025-14424",
-    "title": "GIMP XCF File Parsing Use-After-Free Remote Code Execution Vulnerability",
-    "product": "Gimp"
-  },
-  {
-    "id": "CVE-2025-14423",
-    "title": "GIMP LBM File Parsing Stack-based Buffer Overflow Remote Code Execution…",
-    "product": "Gimp"
-  },
-  {
-    "id": "CVE-2025-14422",
-    "title": "GIMP PNM File Parsing Integer Overflow Remote Code Execution Vulnerability",
-    "product": "Gimp"
-  },
-  {
-    "id": "CVE-2025-14421",
-    "title": "pdfforge PDF Architect PDF File Parsing Out-Of-Bounds Read Information…",
-    "product": "PDF Architect"
-  },
-  {
-    "id": "CVE-2025-14420",
-    "title": "pdfforge PDF Architect CBZ File Parsing Directory Traversal Remote Code…",
-    "product": "PDF Architect"
-  },
-  {
-    "id": "CVE-2025-14419",
-    "title": "pdfforge PDF Architect PDF File Parsing Memory Corruption Remote Code Execution…",
-    "product": "PDF Architect"
-  },
-  {
-    "id": "CVE-2025-14418",
-    "title": "pdfforge PDF Architect XLS File Insufficient UI Warning Remote Code Execution…",
-    "product": "PDF Architect"
-  },
-  {
-    "id": "CVE-2025-14417",
-    "title": "pdfforge PDF Architect Launch Insufficient UI Warning Remote Code Execution…",
-    "product": "PDF Architect"
-  },
-  {
-    "id": "CVE-2025-14416",
-    "title": "pdfforge PDF Architect DOC File Insufficient UI Warning Remote Code Execution…",
-    "product": "PDF Architect"
-  },
-  {
-    "id": "CVE-2025-14415",
-    "title": "Soda PDF Desktop Launch Insufficient UI Warning Remote Code Execution…",
-    "product": "Soda PDF"
-  },
-  {
-    "id": "CVE-2025-14414",
-    "title": "Soda PDF Desktop Word File Insufficient UI Warning Remote Code Execution…",
-    "product": "Soda PDF Desktop"
-  },
-  {
-    "id": "CVE-2025-14413",
-    "title": "Soda PDF Desktop CBZ File Parsing Directory Traversal Remote Code Execution…",
-    "product": "Soda PDF Desktop"
-  },
-  {
-    "id": "CVE-2025-14412",
-    "title": "Soda PDF Desktop XLS File Insufficient UI Warning Remote Code Execution…",
-    "product": "Soda PDF"
-  },
-  {
-    "id": "CVE-2025-14411",
-    "title": "Soda PDF Desktop PDF File Parsing Out-Of-Bounds Read Information Disclosure…",
-    "product": "Soda PDF"
-  },
-  {
-    "id": "CVE-2025-14410",
-    "title": "Soda PDF Desktop PDF File Parsing Out-Of-Bounds Read Information Disclosure…",
-    "product": "Soda PDF"
-  },
-  {
-    "id": "CVE-2025-14409",
-    "title": "Soda PDF Desktop PDF File Parsing Out-Of-Bounds Write Remote Code Execution…",
-    "product": "Soda PDF"
-  },
-  {
-    "id": "CVE-2025-14408",
-    "title": "Soda PDF Desktop PDF File Parsing Out-Of-Bounds Read Information Disclosure…",
-    "product": "Soda PDF"
-  },
-  {
-    "id": "CVE-2025-14407",
-    "title": "Soda PDF Desktop PDF File Parsing Memory Corruption Information Disclosure…",
-    "product": "Soda PDF"
-  },
-  {
-    "id": "CVE-2025-14406",
-    "title": "Soda PDF Desktop Uncontrolled Search Path Element Local Privilege Escalation…",
-    "product": "Soda PDF"
-  },
-  {
-    "id": "CVE-2025-14405",
-    "title": "PDFsam Enhanced Uncontrolled Search Path Element Local Privilege Escalation…",
-    "product": "Enhanced"
-  },
-  {
-    "id": "CVE-2025-14404",
-    "title": "PDFsam Enhanced XLS File Insufficient UI Warning Remote Code Execution…",
-    "product": "Enhanced"
-  },
-  {
-    "id": "CVE-2025-14403",
-    "title": "PDFsam Enhanced Launch Insufficient UI Warning Remote Code Execution…",
-    "product": "Enhanced"
-  },
-  {
-    "id": "CVE-2025-14402",
-    "title": "PDFsam Enhanced DOC File Insufficient UI Warning Remote Code Execution…",
-    "product": "Enhanced"
-  },
-  {
-    "id": "CVE-2025-14401",
-    "title": "PDFsam Enhanced App Out-Of-Bounds Read Remote Code Execution Vulnerability",
-    "product": "Enhanced"
-  },
-  {
-    "id": "CVE-2025-13716",
-    "title": "Tencent MimicMotion create_pipeline Deserialization of Untrusted Data Remote…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13715",
-    "title": "Tencent FaceDetection-DSFD resnet Deserialization of Untrusted Data Remote Code…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13714",
-    "title": "Tencent MedicalNet generate_model Deserialization of Untrusted Data Remote Code…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13713",
-    "title": "Tencent Hunyuan3D-1 load_pretrained Deserialization of Untrusted Data Remote…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13712",
-    "title": "Tencent HunyuanDiT merge Deserialization of Untrusted Data Remote Code…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13711",
-    "title": "Tencent TFace eval Deserialization of Untrusted Data Remote Code Execution…",
-    "product": "Tface"
-  },
-  {
-    "id": "CVE-2025-13710",
-    "title": "Tencent HunyuanVideo load_vae Deserialization of Untrusted Data Remote Code…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13709",
-    "title": "Tencent TFace restore_checkpoint Deserialization of Untrusted Data Remote Code…",
-    "product": "Tface"
-  },
-  {
-    "id": "CVE-2025-13708",
-    "title": "Tencent NeuralNLP-NeuralClassifier _load_checkpoint Deserialization of…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13707",
-    "title": "Tencent HunyuanDiT model_resume Deserialization of Untrusted Data Remote Code…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13706",
-    "title": "Tencent PatrickStar merge_checkpoint Deserialization of Untrusted Data Remote…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13703",
-    "title": "VIPRE Advanced Security Incorrect Permission Assignment Local Privilege…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13700",
-    "title": "DreamFactory saveZipFile Command Injection Remote Code Execution Vulnerability",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13699",
-    "title": "MariaDB mariadb-dump Utility Directory Traversal Remote Code Execution…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-13698",
-    "title": "Deciso OPNsense diag_backup.php filename Directory Traversal Arbitrary File…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-12840",
-    "title": "Academy Software Foundation OpenEXR EXR File Parsing Heap-based Buffer Overflow…",
-    "product": "Openexr"
-  },
-  {
-    "id": "CVE-2025-12839",
-    "title": "Academy Software Foundation OpenEXR EXR File Parsing Heap-based Buffer Overflow…",
-    "product": "Openexr"
-  },
-  {
-    "id": "CVE-2025-12838",
-    "title": "MSP360 Free Backup Link Following Local Privilege Escalation Vulnerability",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-12495",
-    "title": "Academy Software Foundation OpenEXR EXR File Parsing Heap-based Buffer Overflow…",
-    "product": "Openexr"
-  },
-  {
-    "id": "CVE-2025-12491",
-    "title": "Senstar Symphony FetchStoredLicense Information Disclosure Vulnerability",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-15045",
-    "title": "A flaw has been found in Tenda WH450 1.0.0.18",
-    "product": "WH450 Firmware"
-  },
-  {
-    "id": "CVE-2025-15044",
-    "title": "A vulnerability was detected in Tenda WH450 1.0.0.18",
-    "product": "WH450 Firmware"
-  },
-  {
-    "id": "CVE-2025-14936",
-    "title": "NSF Unidata NetCDF-C Attribute Name Stack-based Buffer Overflow Remote Code…",
-    "product": "Netcdf"
-  },
-  {
-    "id": "CVE-2025-14935",
-    "title": "NSF Unidata NetCDF-C Dimension Name Heap-based Buffer Overflow Remote Code…",
-    "product": "Netcdf"
-  },
-  {
-    "id": "CVE-2025-14934",
-    "title": "NSF Unidata NetCDF-C Variable Name Stack-based Buffer Overflow Remote Code…",
-    "product": "Netcdf"
-  },
-  {
-    "id": "CVE-2025-14933",
-    "title": "NSF Unidata NetCDF-C NC Variable Integer Overflow Remote Code Execution…",
-    "product": "Netcdf"
-  },
-  {
-    "id": "CVE-2025-14932",
-    "title": "NSF Unidata NetCDF-C Time Unit Stack-based Buffer Overflow Remote Code…",
-    "product": "Netcdf"
-  },
-  {
-    "id": "CVE-2025-14931",
-    "title": "Hugging Face smolagents Remote Python Executor Deserialization of Untrusted…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-14930",
-    "title": "Hugging Face Transformers GLM4 Deserialization of Untrusted Data Remote Code…",
-    "product": "Transformers"
-  },
-  {
-    "id": "CVE-2025-14929",
-    "title": "Hugging Face Transformers X-CLIP Checkpoint Conversion Deserialization of…",
-    "product": "Transformers"
-  },
-  {
-    "id": "CVE-2025-14928",
-    "title": "Hugging Face Transformers HuBERT convert_config Code Injection Remote Code…",
-    "product": "Transformers"
-  },
-  {
-    "id": "CVE-2025-14927",
-    "title": "Hugging Face Transformers SEW-D convert_config Code Injection Remote Code…",
-    "product": "Transformers"
-  },
-  {
-    "id": "CVE-2025-14926",
-    "title": "Hugging Face Transformers SEW convert_config Code Injection Remote Code…",
-    "product": "Transformers"
-  },
-  {
-    "id": "CVE-2025-14925",
-    "title": "Hugging Face Accelerate Deserialization of Untrusted Data Remote Code Execution…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-14924",
-    "title": "Hugging Face Transformers megatron_gpt2 Deserialization of Untrusted Data…",
-    "product": "Transformers"
-  },
-  {
-    "id": "CVE-2025-14922",
-    "title": "Hugging Face Diffusers CogView4 Deserialization of Untrusted Data Remote Code…",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-14921",
-    "title": "Hugging Face Transformers Transformer-XL Model Deserialization of Untrusted…",
-    "product": "Transformers"
-  },
-  {
-    "id": "CVE-2025-14920",
-    "title": "Hugging Face Transformers Perceiver Model Deserialization of Untrusted Data…",
-    "product": "Transformers"
-  },
-  {
-    "id": "CVE-2025-11419",
-    "title": "A flaw was found in Keycloak",
-    "product": null
-  },
-  {
-    "id": "CVE-2025-65354",
-    "title": "Improper input handling in /Grocery/search_products_itname.php inPuneethReddyHC…",
-    "product": "Event Management"
-  },
-  {
-    "id": "CVE-2023-53982",
-    "title": "PMB 7.4.6 contains a SQL injection vulnerability in the id parameter of the…",
-    "product": "Pmb"
-  },
-  {
-    "id": "CVE-2021-47739",
-    "title": "Epic Games Easy Anti-Cheat 4.0 contains an unquoted service path vulnerability…",
-    "product": null
-  },
-  {
-    "id": "CVE-2021-47738",
-    "title": "CSZ CMS 1.2.7 contains a persistent cross-site scripting vulnerability that…",
-    "product": "Csz CMS"
-  },
-  {
-    "id": "CVE-2021-47737",
-    "title": "CSZ CMS 1.2.7 contains an HTML injection vulnerability that allows…",
-    "product": "Csz CMS"
-  },
-  {
-    "id": "CVE-2021-47736",
-    "title": "CMSimple_XH 1.7.4 contains an authenticated remote code execution vulnerability…",
-    "product": "Cmsimple Xh"
-  },
-  {
-    "id": "CVE-2021-47735",
-    "title": "CMSimple 5.4 contains an authenticated remote code execution vulnerability that…",
-    "product": "Cmsimple"
-  },
-  {
-    "id": "CVE-2021-47734",
-    "title": "CMSimple 5.4 contains an authenticated local file inclusion vulnerability that…",
-    "product": "Cmsimple"
-  },
-  {
-    "id": "CVE-2021-47733",
-    "title": "CMSimple 5.4 contains a cross-site scripting vulnerability that allows…",
-    "product": "Cmsimple"
-  },
-  {
-    "id": "CVE-2021-47732",
-    "title": "CMSimple 5.2 contains a stored cross-site scripting vulnerability in the…",
-    "product": "Cmsimple"
-  },
-  {
-    "id": "CVE-2021-47722",
-    "title": "Zucchetti Axess CLOKI Access Control 1.64 contains a cross-site request forgery…",
-    "product": null
-  },
-  {
-    "id": "CVE-2021-47721",
-    "title": "Orangescrum 1.8.0 contains a privilege escalation vulnerability that allows…",
-    "product": "Orangescrum"
-  },
-  {
-    "id": "CVE-2021-47720",
-    "title": "Orangescrum 1.8.0 contains an authenticated SQL injection vulnerability that…",
-    "product": "Orangescrum"
-  },
-  {
-    "id": "CVE-2021-47716",
-    "title": "Orangescrum 1.8.0 contains multiple cross-site scripting vulnerabilities that…",
-    "product": "Orangescrum"
-  },
-  {
-    "id": "CVE-2025-25364",
-    "title": "A command injection vulnerability in the me.connectify.SMJobBlessHelper XPC…",
-    "product": "Speedify"
-  },
-  {
-    "id": "CVE-2025-51511",
-    "title": "Cadmium CMS v.0.4.9 has a background arbitrary file upload vulnerability in…",
-    "product": "Cadmium CMS"
-  },
-  {
-    "id": "CVE-2025-65713",
-    "title": "Home Assistant Core before v2025.8.0 is vulnerable to Directory Traversal",
-    "product": "Home-Assistant"
-  },
-  {
-    "id": "CVE-2025-65410",
-    "title": "A stack overflow in the src/main.c component of GNU Unrtf v0.21.10 allows…",
-    "product": "Unrtf"
-  },
-  {
-    "id": "CVE-2025-33224",
-    "title": "NVIDIA Isaac Launchable contains a vulnerability where an attacker could cause…",
-    "product": "Isaac Launchable"
-  },
-  {
-    "id": "CVE-2025-33223",
-    "title": "NVIDIA Isaac Launchable contains a vulnerability where an attacker could cause…",
-    "product": "Isaac Launchable"
-  },
-  {
-    "id": "CVE-2025-33222",
-    "title": "NVIDIA Isaac Launchable contains a vulnerability where an attacker could…",
-    "product": "Isaac Launchable"
-  },
-  {
-    "id": "CVE-2025-29229",
-    "title": "linksys E5600 V1.1.0.26 is vulnerable to command injection in the function…",
-    "product": "E5600 Firmware"
-  },
-  {
-    "id": "CVE-2025-29228",
-    "title": "Linksys E5600 V1.1.0.26 is vulnerable to command injection in the…",
-    "product": "E5600 Firmware"
-  },
-  {
-    "id": "CVE-2024-57521",
-    "title": "SQL Injection vulnerability in RuoYi v.4.7.9 and before allows a remote…",
-    "product": "Ruoyi"
-  },
-  {
-    "id": "CVE-2025-67111",
-    "title": "An integer overflow in the RTPS protocol implementation of OpenDDS DDS before…",
-    "product": "Opendds"
-  },
-  {
-    "id": "CVE-2025-67109",
-    "title": "Improper verification of the time certificate in Eclipse Cyclone DDS before…",
-    "product": "Cyclone Data Distribution Service"
-  },
-  {
-    "id": "CVE-2025-67108",
-    "title": "eProsima Fast-DDS v3.3 was discovered to contain improper validation for ticket…",
-    "product": "Fast Dds"
-  },
-  {
-    "id": "CVE-2025-65865",
-    "title": "An integer overflow in eProsima Fast-DDS v3.3 allows attackers to cause a…",
-    "product": "Fast Dds"
-  },
-  {
-    "id": "CVE-2025-50526",
-    "title": "Netgear EX8000 V1.0.0.126 was discovered to contain a command injection…",
-    "product": "EX8000 Firmware"
-  },
-  {
-    "id": "CVE-2025-45493",
-    "title": "Netgear EX8000 V1.0.0.126 is vulnerable to Command Injection via the iface…",
-    "product": "EX8000 Firmware"
-  },
-  {
-    "id": "CVE-2024-9684",
-    "title": "FreyrSCADA/IEC-60870-5-104 server v21.06.008 allows remote attackers to cause a…",
     "product": null
   }
 ]
