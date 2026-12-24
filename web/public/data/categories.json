@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 317,
-      "count_30d": 1203,
+      "count_7d": 319,
+      "count_30d": 1205,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 444,
-      "count_30d": 1712,
+      "count_7d": 451,
+      "count_30d": 1719,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 603,
-      "count_30d": 2395,
+      "count_7d": 624,
+      "count_30d": 2416,
       "kev_count": 36,
       "top": [
         {
@@ -2191,8 +2191,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 1140,
-      "count_30d": 4806,
+      "count_7d": 1156,
+      "count_30d": 4822,
       "kev_count": 292,
       "top": [
         {
@@ -2931,8 +2931,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 181,
-      "count_30d": 880,
+      "count_7d": 182,
+      "count_30d": 881,
       "kev_count": 29,
       "top": [
         {
@@ -3647,8 +3647,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 496,
-      "count_30d": 3190,
+      "count_7d": 498,
+      "count_30d": 3192,
       "kev_count": 469,
       "top": [
         {
@@ -4393,8 +4393,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 370,
-      "count_30d": 1374,
+      "count_7d": 373,
+      "count_30d": 1377,
       "kev_count": 14,
       "top": [
         {
@@ -5088,8 +5088,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 246,
-      "count_30d": 967,
+      "count_7d": 247,
+      "count_30d": 968,
       "kev_count": 168,
       "top": [
         {
@@ -5809,8 +5809,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 169,
-      "count_30d": 773,
+      "count_7d": 174,
+      "count_30d": 778,
       "kev_count": 36,
       "top": [
         {
@@ -6132,6 +6132,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-159263",
+          "title": "LacusCore, the capture engine used by Lacus and Lookyloo, includes an…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-24T17:19:33.613+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-155390",
           "title": "Fireshare facilitates self-hosted media and link sharing",
           "score": 9,
@@ -6439,42 +6473,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-143980",
-          "title": "MistServer before 3.13.1 contains a server-side request forgery vulnerability…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -1.5
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-16T05:20:40.933+09:00",
-          "poc_count": 0,
-          "epss": 0.0093,
-          "epss_percentile": 0.62,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-17127",
-          "title": "IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated…",
+          "id": "CVE-2026-159262",
+          "title": "The ProxySettings Pydantic model in lookyloo-models accepted a user-supplied…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
@@ -6482,20 +6482,20 @@
             "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.5,
+            "cvss": 8.7,
             "decay": 0.0
           },
-          "why_now": "CVSS 8.5, 최근 공개",
+          "why_now": "CVSS 8.7, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-24T05:19:41.07+09:00",
+          "published_at": "2026-12-24T17:19:33.41+09:00",
           "poc_count": 0,
           "epss": null,
           "epss_percentile": null,
-          "cvss": 8.5,
-          "cvss_version": "3.1",
+          "cvss": 8.7,
+          "cvss_version": "4.0",
           "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
@@ -6511,8 +6511,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 536,
-      "count_30d": 2610,
+      "count_7d": 541,
+      "count_30d": 2615,
       "kev_count": 246,
       "top": [
         {
@@ -8122,14 +8122,16 @@
           "cvss": 9.6,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": null,
+          "primary_product": "Chrome",
           "product_family": "browser",
           "attack_types": [
             "memory"
           ],
           "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "159.0.8154.112"
+          ],
+          "patch_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html"
         },
         {
           "id": "CVE-2026-153297",
@@ -9459,8 +9461,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 635,
-      "count_30d": 2568,
+      "count_7d": 665,
+      "count_30d": 2598,
       "kev_count": 27,
       "top": [
         {
