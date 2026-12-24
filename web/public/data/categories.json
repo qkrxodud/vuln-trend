@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 222,
-      "count_30d": 1141,
+      "count_7d": 224,
+      "count_30d": 1143,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 320,
-      "count_30d": 1650,
+      "count_7d": 325,
+      "count_30d": 1655,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 455,
-      "count_30d": 2193,
+      "count_7d": 456,
+      "count_30d": 2194,
       "kev_count": 36,
       "top": [
         {
@@ -1949,6 +1949,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-159568",
+          "title": "Argo CD from 1.2.0 before 3.4.19, 3.5.x before 3.5.13, and 3.6.x before 3.6.7…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-25T06:18:06.773+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-157299",
           "title": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains a reflected…",
           "score": 9,
@@ -2151,48 +2185,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-151203",
-          "title": "Summary\n\nAnyone who can get a Livebook user to open a notebook and execute a…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.9,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 8.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-21T06:13:05.613+09:00",
-          "poc_count": 0,
-          "epss": 0.0053,
-          "epss_percentile": 0.46,
-          "cvss": 8.9,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 867,
-      "count_30d": 4639,
+      "count_7d": 882,
+      "count_30d": 4654,
       "kev_count": 292,
       "top": [
         {
@@ -2931,8 +2931,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 143,
-      "count_30d": 847,
+      "count_7d": 148,
+      "count_30d": 852,
       "kev_count": 29,
       "top": [
         {
@@ -3647,8 +3647,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 363,
-      "count_30d": 3166,
+      "count_7d": 366,
+      "count_30d": 3169,
       "kev_count": 469,
       "top": [
         {
@@ -4392,8 +4392,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 279,
-      "count_30d": 1346,
+      "count_7d": 288,
+      "count_30d": 1354,
       "kev_count": 14,
       "top": [
         {
@@ -5087,8 +5087,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 184,
-      "count_30d": 941,
+      "count_7d": 189,
+      "count_30d": 946,
       "kev_count": 168,
       "top": [
         {
@@ -5808,8 +5808,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 127,
-      "count_30d": 736,
+      "count_7d": 129,
+      "count_30d": 738,
       "kev_count": 36,
       "top": [
         {
@@ -6510,8 +6510,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 417,
-      "count_30d": 2548,
+      "count_7d": 434,
+      "count_30d": 2565,
       "kev_count": 246,
       "top": [
         {
@@ -7273,7 +7273,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 553,
-      "count_30d": 4014,
+      "count_30d": 4051,
       "kev_count": 289,
       "top": [
         {
