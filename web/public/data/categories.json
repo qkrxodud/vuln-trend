@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 220,
-      "count_30d": 1139,
+      "count_7d": 222,
+      "count_30d": 1141,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 316,
-      "count_30d": 1646,
+      "count_7d": 320,
+      "count_30d": 1650,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 452,
-      "count_30d": 2190,
+      "count_7d": 455,
+      "count_30d": 2193,
       "kev_count": 36,
       "top": [
         {
@@ -2191,8 +2191,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 859,
-      "count_30d": 4631,
+      "count_7d": 867,
+      "count_30d": 4639,
       "kev_count": 292,
       "top": [
         {
@@ -3647,8 +3647,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 359,
-      "count_30d": 3162,
+      "count_7d": 363,
+      "count_30d": 3166,
       "kev_count": 469,
       "top": [
         {
@@ -4392,8 +4392,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 274,
-      "count_30d": 1341,
+      "count_7d": 279,
+      "count_30d": 1346,
       "kev_count": 14,
       "top": [
         {
@@ -6510,8 +6510,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 415,
-      "count_30d": 2546,
+      "count_7d": 417,
+      "count_30d": 2548,
       "kev_count": 246,
       "top": [
         {
@@ -7273,7 +7273,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 553,
-      "count_30d": 3903,
+      "count_30d": 4014,
       "kev_count": 289,
       "top": [
         {
@@ -7784,6 +7784,44 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-145393",
+          "title": "A validation issue was addressed with improved input sanitization",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.9
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:53.537+09:00",
+          "poc_count": 0,
+          "epss": 0.015,
+          "epss_percentile": 0.75,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "macOS",
+          "product_family": "os",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "15.8.4",
+            "26.7.4",
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150143"
+        },
+        {
           "id": "CVE-2026-132473",
           "title": "A path handling issue was addressed with improved validation",
           "score": 8,
@@ -7815,6 +7853,44 @@
           ],
           "summary_what": null,
           "fix_versions": [
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "id": "CVE-2026-132533",
+          "title": "A stack overflow was addressed with improved input validation",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.9
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:37.23+09:00",
+          "poc_count": 0,
+          "epss": 0.012,
+          "epss_percentile": 0.68,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "macOS",
+          "product_family": "os",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "15.8.4",
+            "26.7.4",
             "27.3"
           ],
           "patch_url": "https://support.apple.com/en-us/150143"
@@ -7852,8 +7928,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-145989",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb…",
+          "id": "CVE-2026-145390",
+          "title": "An integer overflow was addressed with improved input validation",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -7861,95 +7937,37 @@
             "epss": 0.3,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -1.5
+            "cvss": 9.8,
+            "decay": -1.9
           },
-          "why_now": "CVSS 9.1, 최근 공개",
+          "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-17T01:19:11.617+09:00",
+          "published_at": "2026-12-15T07:18:53.213+09:00",
           "poc_count": 0,
           "epss": 0.011,
-          "epss_percentile": 0.67,
-          "cvss": 9.1,
+          "epss_percentile": 0.66,
+          "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": null,
+          "primary_product": "macOS",
           "product_family": "os",
-          "attack_types": [],
+          "attack_types": [
+            "memory"
+          ],
           "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "15.8.4",
+            "26.7.4",
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150143"
         },
         {
-          "id": "CVE-2026-146310",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-22T23:19:37.8+09:00",
-          "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-146304",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-22T23:19:37.173+09:00",
-          "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-145952",
-          "title": "In the Linux kernel, the following vulnerability has been resolved…",
+          "id": "CVE-2026-145389",
+          "title": "An out-of-bounds write issue was addressed with improved bounds checking",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -7957,27 +7975,33 @@
             "epss": 0.3,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -1.5
+            "cvss": 9.8,
+            "decay": -1.9
           },
-          "why_now": "CVSS 9.1, 최근 공개",
+          "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-17T01:19:06.31+09:00",
+          "published_at": "2026-12-15T07:18:53.103+09:00",
           "poc_count": 0,
-          "epss": 0.0097,
-          "epss_percentile": 0.63,
-          "cvss": 9.1,
+          "epss": 0.011,
+          "epss_percentile": 0.66,
+          "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": null,
+          "primary_product": "macOS",
           "product_family": "os",
-          "attack_types": [],
+          "attack_types": [
+            "memory"
+          ],
           "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "15.8.4",
+            "26.7.4",
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150143"
         }
       ]
     },
@@ -9460,8 +9484,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 476,
-      "count_30d": 2502,
+      "count_7d": 478,
+      "count_30d": 2504,
       "kev_count": 27,
       "top": [
         {
@@ -10219,7 +10243,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 98,
+      "count_30d": 101,
       "kev_count": 172,
       "top": [
         {
@@ -13136,7 +13160,7 @@
       "key": "mobile",
       "label": "모바일",
       "count_7d": 1,
-      "count_30d": 125,
+      "count_30d": 133,
       "kev_count": 102,
       "top": [
         {
@@ -13356,6 +13380,43 @@
           "patch_url": "https://support.apple.com/en-us/149227"
         },
         {
+          "id": "CVE-2026-113925",
+          "title": "A type confusion issue was addressed with improved checks",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.9
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:10.687+09:00",
+          "poc_count": 0,
+          "epss": 0.0061,
+          "epss_percentile": 0.50,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150141"
+        },
+        {
           "id": "CVE-2026-112564",
           "title": "An authorization issue was addressed with improved state management",
           "score": 8,
@@ -13428,6 +13489,80 @@
             "27.3"
           ],
           "patch_url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "id": "CVE-2026-112667",
+          "title": "A buffer overflow issue was addressed with improved memory handling",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.7
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:07.11+09:00",
+          "poc_count": 0,
+          "epss": 0.0051,
+          "epss_percentile": 0.44,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.2",
+            "27.2"
+          ],
+          "patch_url": "https://support.apple.com/en-us/149227"
+        },
+        {
+          "id": "CVE-2026-112664",
+          "title": "An out-of-bounds write issue was addressed with improved bounds checking",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -1.7
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:06.92+09:00",
+          "poc_count": 0,
+          "epss": 0.0052,
+          "epss_percentile": 0.45,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.2",
+            "27.2"
+          ],
+          "patch_url": "https://support.apple.com/en-us/149227"
         },
         {
           "id": "CVE-2026-112661",
@@ -13761,115 +13896,6 @@
             "27.3"
           ],
           "patch_url": "https://support.apple.com/en-us/150141"
-        },
-        {
-          "id": "CVE-2026-147105",
-          "title": "Same-origin policy bypass in the Reader Mode component in Firefox for Android",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -2.8
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T23:19:07.61+09:00",
-          "poc_count": 0,
-          "epss": 0.0031,
-          "epss_percentile": 0.25,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Firefox Mobile",
-          "product_family": "mobile",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "162.0"
-          ],
-          "patch_url": "https://www.mozilla.org/security/advisories/mfsa2026-136/"
-        },
-        {
-          "id": "CVE-2026-132471",
-          "title": "A denial-of-service issue was addressed with improved input validation",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -1.5
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:33.003+09:00",
-          "poc_count": 0,
-          "epss": 0.0066,
-          "epss_percentile": 0.53,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "iOS·iPadOS",
-          "product_family": "mobile",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "27.3"
-          ],
-          "patch_url": "https://support.apple.com/en-us/150141"
-        },
-        {
-          "id": "CVE-2026-112573",
-          "title": "A privacy issue was addressed with improved handling of user preferences",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:01.977+09:00",
-          "poc_count": 0,
-          "epss": 0.0051,
-          "epss_percentile": 0.45,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "iOS·iPadOS",
-          "product_family": "mobile",
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "26.7.4",
-            "27.2"
-          ],
-          "patch_url": "https://support.apple.com/en-us/149230"
         }
       ]
     },
