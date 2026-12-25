@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 235,
-      "count_30d": 1154,
+      "count_7d": 212,
+      "count_30d": 1116,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 340,
-      "count_30d": 1670,
+      "count_7d": 312,
+      "count_30d": 1594,
       "kev_count": 326,
       "top": [
         {
@@ -1489,7 +1489,7 @@
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
       "count_7d": 485,
-      "count_30d": 2223,
+      "count_30d": 2139,
       "kev_count": 36,
       "top": [
         {
@@ -2190,8 +2190,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 930,
-      "count_30d": 4702,
+      "count_7d": 868,
+      "count_30d": 4545,
       "kev_count": 292,
       "top": [
         {
@@ -2930,8 +2930,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 154,
-      "count_30d": 858,
+      "count_7d": 147,
+      "count_30d": 833,
       "kev_count": 29,
       "top": [
         {
@@ -3643,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 378,
-      "count_30d": 3181,
+      "count_7d": 363,
+      "count_30d": 3138,
       "kev_count": 469,
       "top": [
         {
@@ -4388,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 297,
-      "count_30d": 1363,
+      "count_7d": 275,
+      "count_30d": 1312,
       "kev_count": 14,
       "top": [
         {
@@ -5083,8 +5083,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 196,
-      "count_30d": 953,
+      "count_7d": 184,
+      "count_30d": 934,
       "kev_count": 168,
       "top": [
         {
@@ -5804,8 +5804,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 137,
-      "count_30d": 746,
+      "count_7d": 132,
+      "count_30d": 731,
       "kev_count": 36,
       "top": [
         {
@@ -6195,6 +6195,108 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-157153",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in LeadConnector LeadConnector…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-25T23:19:03.34+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-152531",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Noptin Newsletter Team…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-25T23:19:01.047+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-152469",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-25T23:19:00.48+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-150905",
           "title": "Cross-Site Request Forgery (CSRF) vulnerability in ThimPress Thim Elementor Kit…",
           "score": 9,
@@ -6398,116 +6500,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-148811",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Apselo Authorsy authorsy…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-23T22:18:11.55+09:00",
-          "poc_count": 0,
-          "epss": 0.0019,
-          "epss_percentile": 0.08,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-157289",
-          "title": "mcp-memory-service before 12.6.0 contains a cross-site request forgery…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-22T23:20:20.58+09:00",
-          "poc_count": 0,
-          "epss": 0.0046,
-          "epss_percentile": 0.41,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-157297",
-          "title": "Axigen Mail Server before 10.6.43 and 10.7.6 contains a cross-site request…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-22T23:20:22.17+09:00",
-          "poc_count": 0,
-          "epss": 0.0043,
-          "epss_percentile": 0.38,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 459,
-      "count_30d": 2590,
+      "count_7d": 425,
+      "count_30d": 2518,
       "kev_count": 246,
       "top": [
         {
@@ -7269,7 +7269,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 553,
-      "count_30d": 4051,
+      "count_30d": 4044,
       "kev_count": 289,
       "top": [
         {
@@ -9482,8 +9482,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 519,
-      "count_30d": 2545,
+      "count_7d": 544,
+      "count_30d": 2394,
       "kev_count": 27,
       "top": [
         {
@@ -10168,8 +10168,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-150905",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in ThimPress Thim Elementor Kit…",
+          "id": "CVE-2026-157153",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in LeadConnector LeadConnector…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
@@ -10185,7 +10185,7 @@
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-25T22:18:10.443+09:00",
+          "published_at": "2026-12-25T23:19:03.34+09:00",
           "poc_count": 0,
           "epss": null,
           "epss_percentile": null,
@@ -10202,34 +10202,34 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-158760",
-          "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP…",
+          "id": "CVE-2026-152531",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Noptin Newsletter Team…",
           "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.3,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 8.8,
-            "decay": -0.3
+            "decay": 0.0
           },
           "why_now": "CVSS 8.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-23T23:19:44.01+09:00",
+          "published_at": "2026-12-25T23:19:01.047+09:00",
           "poc_count": 0,
-          "epss": 0.0084,
-          "epss_percentile": 0.59,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 8.8,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
           "product_family": "web_cms",
           "attack_types": [
-            "rce"
+            "request_forgery"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -10971,7 +10971,7 @@
       "key": "dev",
       "label": "개발 라이브러리·도구",
       "count_7d": 0,
-      "count_30d": 74,
+      "count_30d": 61,
       "kev_count": 76,
       "top": [
         {
@@ -11739,7 +11739,7 @@
       "key": "cloud",
       "label": "클라우드·가상화",
       "count_7d": 0,
-      "count_30d": 1,
+      "count_30d": 0,
       "kev_count": 20,
       "top": [
         {
@@ -12453,8 +12453,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 24,
-      "count_30d": 164,
+      "count_7d": 17,
+      "count_30d": 159,
       "kev_count": 143,
       "top": [
         {
