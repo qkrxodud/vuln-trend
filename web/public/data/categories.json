@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 470,
-      "count_30d": 2208,
+      "count_7d": 482,
+      "count_30d": 2220,
       "kev_count": 36,
       "top": [
         {
@@ -1949,6 +1949,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-159700",
+          "title": "TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-25T20:18:03.483+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-159568",
           "title": "Argo CD from 1.2.0 before 3.4.19, 3.5.x before 3.5.13, and 3.6.x before 3.6.7…",
           "score": 9,
@@ -2151,48 +2185,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-158621",
-          "title": "This vulnerability exists in the UX4G context alert component due to improper…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-25T16:18:31.483+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 8.6,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 909,
-      "count_30d": 4681,
+      "count_7d": 925,
+      "count_30d": 4697,
       "kev_count": 292,
       "top": [
         {
@@ -2931,8 +2931,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 153,
-      "count_30d": 857,
+      "count_7d": 154,
+      "count_30d": 858,
       "kev_count": 29,
       "top": [
         {
@@ -3645,8 +3645,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 373,
-      "count_30d": 3176,
+      "count_7d": 376,
+      "count_30d": 3179,
       "kev_count": 469,
       "top": [
         {
@@ -4390,8 +4390,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 293,
-      "count_30d": 1359,
+      "count_7d": 296,
+      "count_30d": 1362,
       "kev_count": 14,
       "top": [
         {
@@ -5806,8 +5806,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 135,
-      "count_30d": 744,
+      "count_7d": 136,
+      "count_30d": 745,
       "kev_count": 36,
       "top": [
         {
@@ -6508,8 +6508,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 447,
-      "count_30d": 2578,
+      "count_7d": 458,
+      "count_30d": 2589,
       "kev_count": 246,
       "top": [
         {
@@ -9482,8 +9482,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 494,
-      "count_30d": 2520,
+      "count_7d": 511,
+      "count_30d": 2537,
       "kev_count": 27,
       "top": [
         {
