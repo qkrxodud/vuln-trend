@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 229,
-      "count_30d": 1148,
+      "count_7d": 235,
+      "count_30d": 1154,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 331,
-      "count_30d": 1661,
+      "count_7d": 339,
+      "count_30d": 1669,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 461,
-      "count_30d": 2199,
+      "count_7d": 465,
+      "count_30d": 2203,
       "kev_count": 36,
       "top": [
         {
@@ -2191,8 +2191,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 886,
-      "count_30d": 4658,
+      "count_7d": 905,
+      "count_30d": 4677,
       "kev_count": 292,
       "top": [
         {
@@ -2931,8 +2931,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 150,
-      "count_30d": 854,
+      "count_7d": 151,
+      "count_30d": 855,
       "kev_count": 29,
       "top": [
         {
@@ -3538,6 +3538,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-159645",
+          "title": "Huginn before 2026.12.25 contains an improper removal of sensitive information…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-25T12:18:15.717+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.0,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-149327",
           "title": "Joomla Extension - hikashop.com - Payment notification bypass through debug…",
           "score": 8,
@@ -3605,48 +3639,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-130877",
-          "title": "A flaw was found in external-secrets-operator",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -2.3
-          },
-          "why_now": "CVSS 9.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-13T04:19:44.563+09:00",
-          "poc_count": 0,
-          "epss": 0.010,
-          "epss_percentile": 0.64,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 368,
-      "count_30d": 3171,
+      "count_7d": 371,
+      "count_30d": 3174,
       "kev_count": 469,
       "top": [
         {
@@ -4390,8 +4390,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 289,
-      "count_30d": 1355,
+      "count_7d": 290,
+      "count_30d": 1356,
       "kev_count": 14,
       "top": [
         {
@@ -5085,8 +5085,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 189,
-      "count_30d": 946,
+      "count_7d": 195,
+      "count_30d": 952,
       "kev_count": 168,
       "top": [
         {
@@ -5806,8 +5806,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 130,
-      "count_30d": 739,
+      "count_7d": 132,
+      "count_30d": 741,
       "kev_count": 36,
       "top": [
         {
@@ -6508,8 +6508,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 437,
-      "count_30d": 2568,
+      "count_7d": 439,
+      "count_30d": 2570,
       "kev_count": 246,
       "top": [
         {
