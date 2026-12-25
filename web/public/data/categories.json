@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 224,
-      "count_30d": 1143,
+      "count_7d": 229,
+      "count_30d": 1148,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 325,
-      "count_30d": 1655,
+      "count_7d": 331,
+      "count_30d": 1661,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 456,
-      "count_30d": 2194,
+      "count_7d": 461,
+      "count_30d": 2199,
       "kev_count": 36,
       "top": [
         {
@@ -2191,8 +2191,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 882,
-      "count_30d": 4654,
+      "count_7d": 886,
+      "count_30d": 4658,
       "kev_count": 292,
       "top": [
         {
@@ -2931,8 +2931,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 148,
-      "count_30d": 852,
+      "count_7d": 150,
+      "count_30d": 854,
       "kev_count": 29,
       "top": [
         {
@@ -3047,6 +3047,40 @@
             "auth",
             "info",
             "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-159612",
+          "title": "An information exposure weakness in the Ops Manager public administrative…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-25T09:21:07.753+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -3605,50 +3639,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-155500",
-          "title": "In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-21T18:49:43.6+09:00",
-          "poc_count": 0,
-          "epss": 0.0047,
-          "epss_percentile": 0.41,
-          "cvss": 8.2,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info",
-            "path",
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 366,
-      "count_30d": 3169,
+      "count_7d": 368,
+      "count_30d": 3171,
       "kev_count": 469,
       "top": [
         {
@@ -4392,8 +4390,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 288,
-      "count_30d": 1354,
+      "count_7d": 289,
+      "count_30d": 1355,
       "kev_count": 14,
       "top": [
         {
@@ -5808,8 +5806,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 129,
-      "count_30d": 738,
+      "count_7d": 130,
+      "count_30d": 739,
       "kev_count": 36,
       "top": [
         {
@@ -6510,8 +6508,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 434,
-      "count_30d": 2565,
+      "count_7d": 437,
+      "count_30d": 2568,
       "kev_count": 246,
       "top": [
         {
