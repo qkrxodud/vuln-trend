@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 212,
-      "count_30d": 1116,
+      "count_7d": 216,
+      "count_30d": 1120,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 312,
-      "count_30d": 1594,
+      "count_7d": 317,
+      "count_30d": 1599,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 485,
-      "count_30d": 2139,
+      "count_7d": 487,
+      "count_30d": 2141,
       "kev_count": 36,
       "top": [
         {
@@ -1698,6 +1698,40 @@
           "epss": 0.0084,
           "epss_percentile": 0.59,
           "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-111796",
+          "title": "SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-26T10:18:00.84+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.9,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -2150,48 +2184,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-157299",
-          "title": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains a reflected…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-22T23:20:22.557+09:00",
-          "poc_count": 0,
-          "epss": 0.0087,
-          "epss_percentile": 0.60,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 868,
-      "count_30d": 4545,
+      "count_7d": 880,
+      "count_30d": 4557,
       "kev_count": 292,
       "top": [
         {
@@ -2930,8 +2930,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 147,
-      "count_30d": 833,
+      "count_7d": 148,
+      "count_30d": 834,
       "kev_count": 29,
       "top": [
         {
@@ -3643,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 363,
-      "count_30d": 3138,
+      "count_7d": 366,
+      "count_30d": 3141,
       "kev_count": 469,
       "top": [
         {
@@ -4388,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 275,
-      "count_30d": 1312,
+      "count_7d": 285,
+      "count_30d": 1322,
       "kev_count": 14,
       "top": [
         {
@@ -5804,8 +5804,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 132,
-      "count_30d": 731,
+      "count_7d": 133,
+      "count_30d": 732,
       "kev_count": 36,
       "top": [
         {
@@ -6506,8 +6506,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 425,
-      "count_30d": 2518,
+      "count_7d": 431,
+      "count_30d": 2524,
       "kev_count": 246,
       "top": [
         {
@@ -9482,8 +9482,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 544,
-      "count_30d": 2394,
+      "count_7d": 546,
+      "count_30d": 2396,
       "kev_count": 27,
       "top": [
         {
