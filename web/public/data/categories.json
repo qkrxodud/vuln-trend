@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 236,
-      "count_30d": 1115,
+      "count_7d": 202,
+      "count_30d": 1112,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 344,
-      "count_30d": 1583,
+      "count_7d": 298,
+      "count_30d": 1580,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 525,
-      "count_30d": 2079,
+      "count_7d": 450,
+      "count_30d": 2054,
       "kev_count": 36,
       "top": [
         {
@@ -2190,8 +2190,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 990,
-      "count_30d": 4532,
+      "count_7d": 824,
+      "count_30d": 4518,
       "kev_count": 292,
       "top": [
         {
@@ -2930,8 +2930,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 158,
-      "count_30d": 822,
+      "count_7d": 103,
+      "count_30d": 816,
       "kev_count": 29,
       "top": [
         {
@@ -3643,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 370,
-      "count_30d": 3119,
+      "count_7d": 297,
+      "count_30d": 3104,
       "kev_count": 469,
       "top": [
         {
@@ -4388,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 308,
-      "count_30d": 1307,
+      "count_7d": 259,
+      "count_30d": 1301,
       "kev_count": 14,
       "top": [
         {
@@ -5010,6 +5010,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-160574",
+          "title": "Seroval before 1.5.6 contains an uncontrolled recursion vulnerability in…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-27T23:19:50.26+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-132813",
           "title": "In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling…",
           "score": 8,
@@ -5042,48 +5076,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-159543",
-          "title": "A vulnerability was determined in D-Link DIR-1260 4.0.1",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-25T18:18:00.707+09:00",
-          "poc_count": 0,
-          "epss": 0.0089,
-          "epss_percentile": 0.61,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 207,
-      "count_30d": 916,
+      "count_7d": 171,
+      "count_30d": 914,
       "kev_count": 168,
       "top": [
         {
@@ -5803,8 +5803,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 152,
-      "count_30d": 742,
+      "count_7d": 131,
+      "count_30d": 729,
       "kev_count": 36,
       "top": [
         {
@@ -6504,8 +6504,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 502,
-      "count_30d": 2536,
+      "count_7d": 406,
+      "count_30d": 2521,
       "kev_count": 246,
       "top": [
         {
@@ -9484,8 +9484,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 636,
-      "count_30d": 2354,
+      "count_7d": 532,
+      "count_30d": 2323,
       "kev_count": 27,
       "top": [
         {
@@ -12456,7 +12456,7 @@
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
       "count_7d": 17,
-      "count_30d": 159,
+      "count_30d": 156,
       "kev_count": 143,
       "top": [
         {
