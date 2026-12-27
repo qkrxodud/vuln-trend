@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 202,
-      "count_30d": 1112,
+      "count_7d": 206,
+      "count_30d": 1116,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 298,
-      "count_30d": 1580,
+      "count_7d": 304,
+      "count_30d": 1586,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 450,
-      "count_30d": 2054,
+      "count_7d": 490,
+      "count_30d": 2094,
       "kev_count": 36,
       "top": [
         {
@@ -2190,8 +2190,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 824,
-      "count_30d": 4518,
+      "count_7d": 846,
+      "count_30d": 4540,
       "kev_count": 292,
       "top": [
         {
@@ -2930,8 +2930,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 103,
-      "count_30d": 816,
+      "count_7d": 109,
+      "count_30d": 822,
       "kev_count": 29,
       "top": [
         {
@@ -3643,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 297,
-      "count_30d": 3104,
+      "count_7d": 300,
+      "count_30d": 3107,
       "kev_count": 469,
       "top": [
         {
@@ -4282,6 +4282,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-160242",
+          "title": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-28T03:19:23.96+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.6,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-158540",
           "title": "A vulnerability was found in Tenda AC8 02.03.01.90_multi",
           "score": 10,
@@ -4338,40 +4372,6 @@
           "epss": 0.0092,
           "epss_percentile": 0.62,
           "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-128955",
-          "title": "Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-24T23:19:33.94+09:00",
-          "poc_count": 0,
-          "epss": 0.0068,
-          "epss_percentile": 0.53,
-          "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -5082,8 +5082,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 171,
-      "count_30d": 914,
+      "count_7d": 174,
+      "count_30d": 917,
       "kev_count": 168,
       "top": [
         {
@@ -5803,8 +5803,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 131,
-      "count_30d": 729,
+      "count_7d": 134,
+      "count_30d": 732,
       "kev_count": 36,
       "top": [
         {
@@ -6504,8 +6504,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 406,
-      "count_30d": 2521,
+      "count_7d": 411,
+      "count_30d": 2526,
       "kev_count": 246,
       "top": [
         {
@@ -9484,8 +9484,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 532,
-      "count_30d": 2323,
+      "count_7d": 590,
+      "count_30d": 2381,
       "kev_count": 27,
       "top": [
         {
