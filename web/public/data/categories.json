@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 206,
-      "count_30d": 1116,
+      "count_7d": 211,
+      "count_30d": 1121,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 304,
-      "count_30d": 1586,
+      "count_7d": 307,
+      "count_30d": 1589,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 490,
-      "count_30d": 2094,
+      "count_7d": 492,
+      "count_30d": 2096,
       "kev_count": 36,
       "top": [
         {
@@ -2190,8 +2190,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 846,
-      "count_30d": 4540,
+      "count_7d": 856,
+      "count_30d": 4550,
       "kev_count": 292,
       "top": [
         {
@@ -2930,8 +2930,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 109,
-      "count_30d": 822,
+      "count_7d": 111,
+      "count_30d": 824,
       "kev_count": 29,
       "top": [
         {
@@ -3643,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 300,
-      "count_30d": 3107,
+      "count_7d": 301,
+      "count_30d": 3108,
       "kev_count": 469,
       "top": [
         {
@@ -4388,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 259,
-      "count_30d": 1301,
+      "count_7d": 263,
+      "count_30d": 1305,
       "kev_count": 14,
       "top": [
         {
@@ -5010,6 +5010,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-133125",
+          "title": "An out-of-memory condition in component sshd-core of Apache MINA SSHD, versions…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-28T05:19:36.667+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-160574",
           "title": "Seroval before 1.5.6 contains an uncontrolled recursion vulnerability in…",
           "score": 8,
@@ -5042,48 +5076,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-132813",
-          "title": "In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-26T05:18:17.813+09:00",
-          "poc_count": 0,
-          "epss": 0.0067,
-          "epss_percentile": 0.53,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 174,
-      "count_30d": 917,
+      "count_7d": 175,
+      "count_30d": 918,
       "kev_count": 168,
       "top": [
         {
@@ -5593,6 +5593,40 @@
           "patch_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-175"
         },
         {
+          "id": "CVE-2026-160310",
+          "title": "A vulnerability was determined in Easypanel up to 2.32.0",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-28T06:18:01.777+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-159562",
           "title": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets…",
           "score": 10,
@@ -5753,40 +5787,6 @@
           "epss": 0.0086,
           "epss_percentile": 0.60,
           "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-121278",
-          "title": "Adobe Experience Manager is affected by an Improper Limitation of a Pathname to…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -1.0
-          },
-          "why_now": "CVSS 9.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-23T03:19:26.053+09:00",
-          "poc_count": 0,
-          "epss": 0.015,
-          "epss_percentile": 0.75,
-          "cvss": 9.9,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -6504,8 +6504,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 411,
-      "count_30d": 2526,
+      "count_7d": 426,
+      "count_30d": 2541,
       "kev_count": 246,
       "top": [
         {
@@ -9484,8 +9484,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 590,
-      "count_30d": 2381,
+      "count_7d": 594,
+      "count_30d": 2385,
       "kev_count": 27,
       "top": [
         {
