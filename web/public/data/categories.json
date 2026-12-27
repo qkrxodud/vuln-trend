@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 230,
-      "count_30d": 1109,
+      "count_7d": 233,
+      "count_30d": 1112,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 329,
-      "count_30d": 1568,
+      "count_7d": 342,
+      "count_30d": 1581,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 510,
-      "count_30d": 2064,
+      "count_7d": 524,
+      "count_30d": 2078,
       "kev_count": 36,
       "top": [
         {
@@ -2190,8 +2190,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 938,
-      "count_30d": 4480,
+      "count_7d": 987,
+      "count_30d": 4529,
       "kev_count": 292,
       "top": [
         {
@@ -2930,8 +2930,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 153,
-      "count_30d": 817,
+      "count_7d": 158,
+      "count_30d": 822,
       "kev_count": 29,
       "top": [
         {
@@ -3643,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 368,
-      "count_30d": 3117,
+      "count_7d": 370,
+      "count_30d": 3119,
       "kev_count": 469,
       "top": [
         {
@@ -4388,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 293,
-      "count_30d": 1292,
+      "count_7d": 306,
+      "count_30d": 1305,
       "kev_count": 14,
       "top": [
         {
@@ -5083,8 +5083,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 190,
-      "count_30d": 899,
+      "count_7d": 206,
+      "count_30d": 915,
       "kev_count": 168,
       "top": [
         {
@@ -5804,8 +5804,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 145,
-      "count_30d": 735,
+      "count_7d": 152,
+      "count_30d": 742,
       "kev_count": 36,
       "top": [
         {
@@ -6229,6 +6229,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-152549",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-27T17:18:31.05+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-159325",
           "title": "Cross-Site Request Forgery (CSRF) vulnerability in BdThemes Smart Admin…",
           "score": 9,
@@ -6465,48 +6499,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-158825",
-          "title": "TanStack devtools-vite through 0.8.8 contains a cross-site request forgery…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-24T00:18:52.093+09:00",
-          "poc_count": 0,
-          "epss": 0.0039,
-          "epss_percentile": 0.34,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 455,
-      "count_30d": 2489,
+      "count_7d": 496,
+      "count_30d": 2530,
       "kev_count": 246,
       "top": [
         {
@@ -9485,8 +9485,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 576,
-      "count_30d": 2294,
+      "count_7d": 635,
+      "count_30d": 2353,
       "kev_count": 27,
       "top": [
         {
@@ -10244,7 +10244,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 101,
+      "count_30d": 104,
       "kev_count": 172,
       "top": [
         {
@@ -13161,7 +13161,7 @@
       "key": "mobile",
       "label": "모바일",
       "count_7d": 1,
-      "count_30d": 133,
+      "count_30d": 138,
       "kev_count": 102,
       "top": [
         {
