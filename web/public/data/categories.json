@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 221,
-      "count_30d": 1131,
+      "count_7d": 223,
+      "count_30d": 1133,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 318,
-      "count_30d": 1600,
+      "count_7d": 323,
+      "count_30d": 1605,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 499,
-      "count_30d": 2103,
+      "count_7d": 501,
+      "count_30d": 2105,
       "kev_count": 36,
       "top": [
         {
@@ -2190,8 +2190,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 887,
-      "count_30d": 4581,
+      "count_7d": 898,
+      "count_30d": 4592,
       "kev_count": 292,
       "top": [
         {
@@ -2930,8 +2930,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 115,
-      "count_30d": 828,
+      "count_7d": 117,
+      "count_30d": 830,
       "kev_count": 29,
       "top": [
         {
@@ -3151,6 +3151,40 @@
           "attack_types": [
             "info",
             "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-157205",
+          "title": "Exposure of information through directory listing vulnerability in thinkm MiAPS…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-28T14:19:38.357+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -3603,48 +3637,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-159579",
-          "title": "Argo CD 2.4.0 and later 2.x versions, 3.x before 3.3.19, 3.4.x before 3.4.13…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.7,
-            "decay": -0.4
-          },
-          "why_now": "CVSS 7.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-25T06:18:08.827+09:00",
-          "poc_count": 0,
-          "epss": 0.0044,
-          "epss_percentile": 0.39,
-          "cvss": 7.7,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 305,
-      "count_30d": 3112,
+      "count_7d": 310,
+      "count_30d": 3117,
       "kev_count": 469,
       "top": [
         {
@@ -4388,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 280,
-      "count_30d": 1322,
+      "count_7d": 281,
+      "count_30d": 1323,
       "kev_count": 14,
       "top": [
         {
@@ -5082,8 +5082,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 181,
-      "count_30d": 924,
+      "count_7d": 184,
+      "count_30d": 927,
       "kev_count": 168,
       "top": [
         {
@@ -5803,8 +5803,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 135,
-      "count_30d": 733,
+      "count_7d": 138,
+      "count_30d": 736,
       "kev_count": 36,
       "top": [
         {
@@ -6504,8 +6504,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 447,
-      "count_30d": 2562,
+      "count_7d": 455,
+      "count_30d": 2570,
       "kev_count": 246,
       "top": [
         {
