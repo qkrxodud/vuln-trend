@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 226,
-      "count_30d": 1136,
+      "count_7d": 166,
+      "count_30d": 1124,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 326,
-      "count_30d": 1608,
+      "count_7d": 231,
+      "count_30d": 1583,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 511,
-      "count_30d": 2115,
+      "count_7d": 371,
+      "count_30d": 2114,
       "kev_count": 36,
       "top": [
         {
@@ -2190,8 +2190,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 924,
-      "count_30d": 4618,
+      "count_7d": 690,
+      "count_30d": 4602,
       "kev_count": 292,
       "top": [
         {
@@ -2930,8 +2930,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 117,
-      "count_30d": 830,
+      "count_7d": 79,
+      "count_30d": 828,
       "kev_count": 29,
       "top": [
         {
@@ -3643,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 317,
-      "count_30d": 3124,
+      "count_7d": 192,
+      "count_30d": 3105,
       "kev_count": 469,
       "top": [
         {
@@ -4388,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 290,
-      "count_30d": 1332,
+      "count_7d": 237,
+      "count_30d": 1327,
       "kev_count": 14,
       "top": [
         {
@@ -5082,8 +5082,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 187,
-      "count_30d": 930,
+      "count_7d": 152,
+      "count_30d": 927,
       "kev_count": 168,
       "top": [
         {
@@ -5803,7 +5803,7 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 140,
+      "count_7d": 109,
       "count_30d": 738,
       "kev_count": 36,
       "top": [
@@ -6432,6 +6432,41 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-160766",
+          "title": "XWiki Platform is a generic wiki platform",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-28T23:19:42.393+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.3,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "injection",
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-159262",
           "title": "The ProxySettings Pydantic model in lookyloo-models accepted a user-supplied…",
           "score": 8,
@@ -6464,48 +6499,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-128897",
-          "title": "Server-Side request forgery (SSRF) vulnerability in Secomea GateManager allows…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -2.0
-          },
-          "why_now": "CVSS 10.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T23:18:01.98+09:00",
-          "poc_count": 0,
-          "epss": 0.0074,
-          "epss_percentile": 0.56,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 472,
-      "count_30d": 2587,
+      "count_7d": 368,
+      "count_30d": 2570,
       "kev_count": 246,
       "top": [
         {
@@ -7266,8 +7267,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 553,
-      "count_30d": 4045,
+      "count_7d": 5,
+      "count_30d": 4061,
       "kev_count": 289,
       "top": [
         {
@@ -9482,8 +9483,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 623,
-      "count_30d": 2414,
+      "count_7d": 446,
+      "count_30d": 2413,
       "kev_count": 27,
       "top": [
         {
@@ -12453,7 +12454,7 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 17,
+      "count_7d": 0,
       "count_30d": 156,
       "kev_count": 143,
       "top": [
@@ -13157,7 +13158,7 @@
     {
       "key": "mobile",
       "label": "모바일",
-      "count_7d": 1,
+      "count_7d": 0,
       "count_30d": 144,
       "kev_count": 102,
       "top": [
