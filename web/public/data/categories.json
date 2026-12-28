@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 215,
-      "count_30d": 1125,
+      "count_7d": 221,
+      "count_30d": 1131,
       "kev_count": 342,
       "top": [
         {
@@ -744,8 +744,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 311,
-      "count_30d": 1593,
+      "count_7d": 318,
+      "count_30d": 1600,
       "kev_count": 326,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 492,
-      "count_30d": 2096,
+      "count_7d": 499,
+      "count_30d": 2103,
       "kev_count": 36,
       "top": [
         {
@@ -2016,6 +2016,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-145753",
+          "title": "Pexip Infinity before 42.1 is affected by improper neutralization of input when…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-28T11:19:18.483+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.3,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-156044",
           "title": "AVideo before 29.11.0 contains a cross-site scripting vulnerability where…",
           "score": 8,
@@ -2150,48 +2184,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-157296",
-          "title": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains a stored…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.9
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-22T23:20:21.97+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.66,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 862,
-      "count_30d": 4556,
+      "count_7d": 887,
+      "count_30d": 4581,
       "kev_count": 292,
       "top": [
         {
@@ -2930,8 +2930,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 111,
-      "count_30d": 824,
+      "count_7d": 115,
+      "count_30d": 828,
       "kev_count": 29,
       "top": [
         {
@@ -3643,8 +3643,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 301,
-      "count_30d": 3108,
+      "count_7d": 305,
+      "count_30d": 3112,
       "kev_count": 469,
       "top": [
         {
@@ -4282,6 +4282,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-138599",
+          "title": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-28T11:19:18.32+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-160242",
           "title": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05",
           "score": 10,
@@ -4348,48 +4382,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-159194",
-          "title": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -0.7
-          },
-          "why_now": "CVSS 9.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-24T10:18:07.42+09:00",
-          "poc_count": 0,
-          "epss": 0.0092,
-          "epss_percentile": 0.62,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 267,
-      "count_30d": 1309,
+      "count_7d": 280,
+      "count_30d": 1322,
       "kev_count": 14,
       "top": [
         {
@@ -5010,8 +5010,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-145759",
-          "title": "HAProxy before 3.4.8 allows a remote unauthenticated attacker to cause a denial…",
+          "id": "CVE-2026-160684",
+          "title": "Magic before 24.5.19 contains an infinite loop vulnerability in the [yield]…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -5027,7 +5027,7 @@
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-28T08:18:02.33+09:00",
+          "published_at": "2026-12-28T11:19:26.29+09:00",
           "poc_count": 0,
           "epss": null,
           "epss_percentile": null,
@@ -5044,8 +5044,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-145758",
-          "title": "HAProxy before 3.4.8 allows a remote unauthenticated attacker to cause a denial…",
+          "id": "CVE-2026-160682",
+          "title": "Magic before 24.5.19 contains an allocation of resources without limits…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -5061,7 +5061,7 @@
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-28T08:18:02.137+09:00",
+          "published_at": "2026-12-28T11:19:25.943+09:00",
           "poc_count": 0,
           "epss": null,
           "epss_percentile": null,
@@ -5082,8 +5082,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 175,
-      "count_30d": 918,
+      "count_7d": 181,
+      "count_30d": 924,
       "kev_count": 168,
       "top": [
         {
@@ -5803,8 +5803,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 134,
-      "count_30d": 732,
+      "count_7d": 135,
+      "count_30d": 733,
       "kev_count": 36,
       "top": [
         {
@@ -6504,8 +6504,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 428,
-      "count_30d": 2543,
+      "count_7d": 447,
+      "count_30d": 2562,
       "kev_count": 246,
       "top": [
         {
