@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 178,
-      "count_30d": 1136,
+      "count_7d": 180,
+      "count_30d": 1138,
       "kev_count": 343,
       "top": [
         {
@@ -114,8 +114,13 @@
             "injection"
           ],
           "summary_what": "원격 비인증 공격자가 임의의 Perl 코드를 실행할 수 있는 코드 삽입 취약점입니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "2.21",
+            "8.8.9",
+            "9.0.13",
+            "9.3.3"
+          ],
+          "patch_url": "https://movabletype.org/news/2026/12/mt-933-released.html"
         },
         {
           "id": "CVE-2026-138442",
@@ -741,8 +746,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 250,
-      "count_30d": 1602,
+      "count_7d": 254,
+      "count_30d": 1606,
       "kev_count": 327,
       "top": [
         {
@@ -852,8 +857,13 @@
             "injection"
           ],
           "summary_what": "원격 비인증 공격자가 임의의 Perl 코드를 실행할 수 있는 코드 삽입 취약점입니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "2.21",
+            "8.8.9",
+            "9.0.13",
+            "9.3.3"
+          ],
+          "patch_url": "https://movabletype.org/news/2026/12/mt-933-released.html"
         },
         {
           "id": "CVE-2026-156442",
@@ -1483,8 +1493,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 395,
-      "count_30d": 2138,
+      "count_7d": 398,
+      "count_30d": 2141,
       "kev_count": 36,
       "top": [
         {
@@ -2185,8 +2195,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 789,
-      "count_30d": 4701,
+      "count_7d": 792,
+      "count_30d": 4704,
       "kev_count": 294,
       "top": [
         {
@@ -2370,8 +2380,10 @@
             "auth"
           ],
           "summary_what": "인증 우회 취약점으로 원격 비인증 공격자가 관리 인터페이스를 통해 설정을 읽거나 보안 관련 설정을 변경할 수 있으며, SSH에 접근할 수 있는 장비에서는 운영체제를 장악할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "12.4.3-03670"
+          ],
+          "patch_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
         },
         {
           "id": "CVE-2026-155261",
@@ -2405,8 +2417,10 @@
             "request_forgery"
           ],
           "summary_what": "인증되지 않은 원격 공격자가 취약한 RTE Web을 통해 접근 가능한 임의 주소로 WebSocket TCP 연결을 만들어 내부 네트워크와 호스트를 탐색할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "10.3.1.5"
+          ],
+          "patch_url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
         },
         {
           "id": "CVE-2026-156441",
@@ -2922,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 100,
-      "count_30d": 849,
+      "count_7d": 101,
+      "count_30d": 850,
       "kev_count": 29,
       "top": [
         {
@@ -3633,8 +3647,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 206,
-      "count_30d": 3119,
+      "count_7d": 218,
+      "count_30d": 3131,
       "kev_count": 469,
       "top": [
         {
@@ -4378,8 +4392,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 251,
-      "count_30d": 1341,
+      "count_7d": 261,
+      "count_30d": 1351,
       "kev_count": 14,
       "top": [
         {
@@ -5829,8 +5843,10 @@
             "request_forgery"
           ],
           "summary_what": "인증되지 않은 원격 공격자가 취약한 RTE Web을 통해 접근 가능한 임의 주소로 WebSocket TCP 연결을 만들어 내부 네트워크와 호스트를 탐색할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "10.3.1.5"
+          ],
+          "patch_url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
         },
         {
           "id": "CVE-2025-54249",
@@ -6495,8 +6511,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 401,
-      "count_30d": 2603,
+      "count_7d": 430,
+      "count_30d": 2632,
       "kev_count": 246,
       "top": [
         {
@@ -7258,7 +7274,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 5,
-      "count_30d": 4079,
+      "count_30d": 4087,
       "kev_count": 289,
       "top": [
         {
@@ -8755,8 +8771,10 @@
             "auth"
           ],
           "summary_what": "인증 우회 취약점으로 원격 비인증 공격자가 관리 인터페이스를 통해 설정을 읽거나 보안 관련 설정을 변경할 수 있으며, SSH에 접근할 수 있는 장비에서는 운영체제를 장악할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "12.4.3-03670"
+          ],
+          "patch_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
         },
         {
           "id": "CVE-2026-131524",
@@ -10228,7 +10246,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 104,
+      "count_30d": 105,
       "kev_count": 172,
       "top": [
         {
@@ -10958,7 +10976,7 @@
       "key": "dev",
       "label": "개발 라이브러리·도구",
       "count_7d": 0,
-      "count_30d": 60,
+      "count_30d": 61,
       "kev_count": 76,
       "top": [
         {
@@ -12440,8 +12458,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 0,
-      "count_30d": 156,
+      "count_7d": 12,
+      "count_30d": 168,
       "kev_count": 143,
       "top": [
         {
@@ -12694,6 +12712,40 @@
             "9.4.0.029"
           ],
           "patch_url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
+        },
+        {
+          "id": "CVE-2026-120029",
+          "title": "The k_pipe_init() system call verifier z_vrfy_k_pipe_init() in kernel/pipe.c…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T05:19:09.31+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-144285",
@@ -12968,6 +13020,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-120030",
+          "title": "On arm64, private_map() in arch/arm64/core/mmu.c builds a memory domain's…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T05:19:09.49+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "ics_iot",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-91031",
           "title": "The affected product is vulnerable to command injection as root through a…",
           "score": 8,
@@ -13069,75 +13155,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-149936",
-          "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -1.9
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T11:17:46.273+09:00",
-          "poc_count": 0,
-          "epss": 0.0099,
-          "epss_percentile": 0.64,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-147761",
-          "title": "The Tozed ZLT X300 5G CPE router contains an OS command injection vulnerability…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -2.0
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T07:18:07.467+09:00",
-          "poc_count": 0,
-          "epss": 0.020,
-          "epss_percentile": 0.82,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "ics_iot",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
@@ -13145,7 +13162,7 @@
       "key": "mobile",
       "label": "모바일",
       "count_7d": 0,
-      "count_30d": 152,
+      "count_30d": 156,
       "kev_count": 102,
       "top": [
         {

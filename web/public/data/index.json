@@ -379,8 +379,13 @@
       "injection"
     ],
     "summary_what": "원격 비인증 공격자가 임의의 Perl 코드를 실행할 수 있는 코드 삽입 취약점입니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "2.21",
+      "8.8.9",
+      "9.0.13",
+      "9.3.3"
+    ],
+    "patch_url": "https://movabletype.org/news/2026/12/mt-933-released.html"
   },
   {
     "id": "CVE-2026-152654",
@@ -413,8 +418,10 @@
       "auth"
     ],
     "summary_what": "인증 우회 취약점으로 원격 비인증 공격자가 관리 인터페이스를 통해 설정을 읽거나 보안 관련 설정을 변경할 수 있으며, SSH에 접근할 수 있는 장비에서는 운영체제를 장악할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "12.4.3-03670"
+    ],
+    "patch_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
   },
   {
     "id": "CVE-2026-105519",
@@ -492,8 +499,10 @@
       "request_forgery"
     ],
     "summary_what": "인증되지 않은 원격 공격자가 취약한 RTE Web을 통해 접근 가능한 임의 주소로 WebSocket TCP 연결을 만들어 내부 네트워크와 호스트를 탐색할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "10.3.1.5"
+    ],
+    "patch_url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
   },
   {
     "id": "CVE-2026-156441",
