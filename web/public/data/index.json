@@ -348,6 +348,75 @@
     "patch_url": "https://github.com/argoproj/argo-cd/commit/256d90178b11b04bc8174d08d7b663a2a7b1771b"
   },
   {
+    "id": "CVE-2026-139968",
+    "title": "원격 비인증 공격자가 임의의 Perl 코드를 실행할 수 있는 코드 삽입 취약점입니다",
+    "score": 61,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.7,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-31",
+    "kev_added_at": "2026-12-28",
+    "published_at": "2026-12-23T15:18:08.57+09:00",
+    "poc_count": 0,
+    "epss": 0.022,
+    "epss_percentile": 0.83,
+    "cvss": 9.8,
+    "cvss_version": "3.0",
+    "severity": "CRITICAL",
+    "primary_product": "Movable Type",
+    "product_family": null,
+    "attack_types": [
+      "rce",
+      "injection"
+    ],
+    "summary_what": "원격 비인증 공격자가 임의의 Perl 코드를 실행할 수 있는 코드 삽입 취약점입니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
+    "id": "CVE-2026-152654",
+    "title": "인증 우회 취약점으로 원격 비인증 공격자가 관리 인터페이스를 통해 설정을 읽거나 보안 관련 설정을 변경할 수 있으며, SSH에 접근할 수 있는…",
+    "score": 60,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.6,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 9.8,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-31",
+    "kev_added_at": "2026-12-28",
+    "published_at": "2026-12-18T05:18:28.637+09:00",
+    "poc_count": 0,
+    "epss": 0.020,
+    "epss_percentile": 0.81,
+    "cvss": 9.8,
+    "cvss_version": "3.1",
+    "severity": "CRITICAL",
+    "primary_product": "SonicWall SMA 1000",
+    "product_family": "network",
+    "attack_types": [
+      "auth"
+    ],
+    "summary_what": "인증 우회 취약점으로 원격 비인증 공격자가 관리 인터페이스를 통해 설정을 읽거나 보안 관련 설정을 변경할 수 있으며, SSH에 접근할 수 있는 장비에서는 운영체제를 장악할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
+  },
+  {
     "id": "CVE-2026-105519",
     "title": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해…",
     "score": 59,
@@ -390,6 +459,41 @@
       "10.0.26100.33922"
     ],
     "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+  },
+  {
+    "id": "CVE-2026-155261",
+    "title": "Rocket Terminal Emulator Web Edition (RTE Web) versions 10.1.4 and 10.2.0 allow…",
+    "score": 57,
+    "score_breakdown": {
+      "kev": 50.0,
+      "ransomware": 0.0,
+      "epss": 0.2,
+      "news": 0.0,
+      "poc": 0.0,
+      "cvss": 7.2,
+      "decay": 0.0
+    },
+    "why_now": "CISA 악용 목록 등재",
+    "is_kev": true,
+    "kev_ransomware": false,
+    "kev_due_date": "2026-12-31",
+    "kev_added_at": "2026-12-28",
+    "published_at": "2026-12-19T02:18:19.86+09:00",
+    "poc_count": 0,
+    "epss": 0.0058,
+    "epss_percentile": 0.49,
+    "cvss": 7.2,
+    "cvss_version": "3.1",
+    "severity": "HIGH",
+    "primary_product": "Rocket Terminal Emulator",
+    "product_family": null,
+    "attack_types": [
+      "auth",
+      "request_forgery"
+    ],
+    "summary_what": "인증되지 않은 원격 공격자가 취약한 RTE Web을 통해 접근 가능한 임의 주소로 WebSocket TCP 연결을 만들어 내부 네트워크와 호스트를 탐색할 수 있습니다.",
+    "fix_versions": [],
+    "patch_url": null
   },
   {
     "id": "CVE-2026-156441",
@@ -3564,118 +3668,5 @@
       "r81.20"
     ],
     "patch_url": "https://support.checkpoint.com/results/sk/sk1000362"
-  },
-  {
-    "id": "CVE-2026-97229",
-    "title": "정규식 검증 미흡으로 인증되지 않은 공격자가 조작된 CI/CD 정규식을 이용해 GitLab 서버에서 임의 코드를 실행할 수 있습니다",
-    "score": 21,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 22.9,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 10.0,
-      "decay": -62.2
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-01",
-    "kev_added_at": "2026-10-29",
-    "published_at": "2026-10-13T11:17:00.84+09:00",
-    "poc_count": 0,
-    "epss": 0.76,
-    "epss_percentile": 0.996,
-    "cvss": 10.0,
-    "cvss_version": "3.1",
-    "severity": "CRITICAL",
-    "primary_product": "GitLab",
-    "product_family": "dev",
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": "정규식 검증 미흡으로 인증되지 않은 공격자가 조작된 CI/CD 정규식을 이용해 GitLab 서버에서 임의 코드를 실행할 수 있습니다.",
-    "fix_versions": [
-      "19.2.8",
-      "19.3.5",
-      "19.4.2"
-    ],
-    "patch_url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-4-2-released/"
-  },
-  {
-    "id": "CVE-2026-109619",
-    "title": "요청 메모리가 해제된 뒤에도 초기화되지 않은 전역 상태를 이용해 공격자가 원격 코드 실행을 유발할 수 있습니다",
-    "score": 21,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 30.0,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.1,
-      "decay": -67.5
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-10-29",
-    "kev_added_at": "2026-10-26",
-    "published_at": "2026-10-21T23:17:09.823+09:00",
-    "poc_count": 0,
-    "epss": 1.00,
-    "epss_percentile": 1.000,
-    "cvss": 8.1,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "PHP",
-    "product_family": "dev",
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": "요청 메모리가 해제된 뒤에도 초기화되지 않은 전역 상태를 이용해 공격자가 원격 코드 실행을 유발할 수 있습니다.",
-    "fix_versions": [
-      "8.2.35",
-      "8.3.36",
-      "8.4.27",
-      "8.5.12"
-    ],
-    "patch_url": "https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp"
-  },
-  {
-    "id": "CVE-2026-125350",
-    "title": "XML의 사용 후 해제 취약점으로 원격 공격자가 조작된 HTML 페이지를 통해 샌드박스 내부에서 임의 코드를 실행할 수 있습니다",
-    "score": 20,
-    "score_breakdown": {
-      "kev": 50.0,
-      "ransomware": 0.0,
-      "epss": 1.9,
-      "news": 0.0,
-      "poc": 0.0,
-      "cvss": 8.8,
-      "decay": -40.3
-    },
-    "why_now": "CISA 악용 목록 등재",
-    "is_kev": true,
-    "kev_ransomware": false,
-    "kev_due_date": "2026-11-24",
-    "kev_added_at": "2026-11-10",
-    "published_at": "2026-11-11T03:17:35.237+09:00",
-    "poc_count": 0,
-    "epss": 0.062,
-    "epss_percentile": 0.93,
-    "cvss": 8.8,
-    "cvss_version": "3.1",
-    "severity": "HIGH",
-    "primary_product": "Chrome",
-    "product_family": "browser",
-    "attack_types": [
-      "memory"
-    ],
-    "summary_what": "XML의 사용 후 해제 취약점으로 원격 공격자가 조작된 HTML 페이지를 통해 샌드박스 내부에서 임의 코드를 실행할 수 있습니다.",
-    "fix_versions": [
-      "157.0.8103.50"
-    ],
-    "patch_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html"
   }
 ]
