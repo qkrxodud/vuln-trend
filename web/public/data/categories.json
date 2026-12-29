@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 199,
-      "count_30d": 1157,
+      "count_7d": 143,
+      "count_30d": 1130,
       "kev_count": 343,
       "top": [
         {
@@ -746,8 +746,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 272,
-      "count_30d": 1624,
+      "count_7d": 204,
+      "count_30d": 1579,
       "kev_count": 327,
       "top": [
         {
@@ -1493,8 +1493,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 427,
-      "count_30d": 2170,
+      "count_7d": 273,
+      "count_30d": 2151,
       "kev_count": 36,
       "top": [
         {
@@ -2195,8 +2195,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 881,
-      "count_30d": 4793,
+      "count_7d": 699,
+      "count_30d": 4730,
       "kev_count": 294,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 105,
-      "count_30d": 854,
+      "count_7d": 76,
+      "count_30d": 848,
       "kev_count": 29,
       "top": [
         {
@@ -3647,8 +3647,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 242,
-      "count_30d": 3155,
+      "count_7d": 159,
+      "count_30d": 3114,
       "kev_count": 469,
       "top": [
         {
@@ -4392,8 +4392,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 289,
-      "count_30d": 1379,
+      "count_7d": 199,
+      "count_30d": 1368,
       "kev_count": 14,
       "top": [
         {
@@ -5086,8 +5086,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 180,
-      "count_30d": 955,
+      "count_7d": 119,
+      "count_30d": 947,
       "kev_count": 168,
       "top": [
         {
@@ -5807,8 +5807,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 133,
-      "count_30d": 762,
+      "count_7d": 112,
+      "count_30d": 755,
       "kev_count": 37,
       "top": [
         {
@@ -6269,6 +6269,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-161905",
+          "title": "XWiki Platform is a generic wiki platform",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T23:19:58.3+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.6,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-125869",
           "title": "The Connector for VozCaster WordPress plugin before 1.19.1 does not bind its…",
           "score": 9,
@@ -6472,48 +6506,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-152341",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in ThemeGrill Masteriyo - LMS…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-26T19:17:50.473+09:00",
-          "poc_count": 0,
-          "epss": 0.0017,
-          "epss_percentile": 0.05,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 481,
-      "count_30d": 2683,
+      "count_7d": 396,
+      "count_30d": 2651,
       "kev_count": 246,
       "top": [
         {
@@ -7274,8 +7274,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 182,
-      "count_30d": 4266,
+      "count_7d": 177,
+      "count_30d": 3012,
       "kev_count": 289,
       "top": [
         {
@@ -9488,8 +9488,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 484,
-      "count_30d": 2451,
+      "count_7d": 330,
+      "count_30d": 2440,
       "kev_count": 27,
       "top": [
         {
@@ -10975,7 +10975,7 @@
       "key": "dev",
       "label": "개발 라이브러리·도구",
       "count_7d": 0,
-      "count_30d": 61,
+      "count_30d": 51,
       "kev_count": 76,
       "top": [
         {
@@ -12458,7 +12458,7 @@
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
       "count_7d": 12,
-      "count_30d": 168,
+      "count_30d": 158,
       "kev_count": 143,
       "top": [
         {
@@ -13161,7 +13161,7 @@
       "key": "mobile",
       "label": "모바일",
       "count_7d": 0,
-      "count_30d": 156,
+      "count_30d": 168,
       "kev_count": 102,
       "top": [
         {
@@ -13380,6 +13380,43 @@
           "patch_url": "https://support.apple.com/en-us/150141"
         },
         {
+          "id": "CVE-2026-132508",
+          "title": "A race condition was addressed with improved state handling",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -2.8
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:34.66+09:00",
+          "poc_count": 0,
+          "epss": 0.0082,
+          "epss_percentile": 0.59,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150141"
+        },
+        {
           "id": "CVE-2026-112422",
           "title": "An out-of-bounds write was addressed with improved input validation",
           "score": 7,
@@ -13562,6 +13599,43 @@
             "16.0.20729.20036"
           ],
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141666"
+        },
+        {
+          "id": "CVE-2026-132436",
+          "title": "An out-of-bounds write issue was addressed with improved bounds checking",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -2.5
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:29.81+09:00",
+          "poc_count": 0,
+          "epss": 0.0089,
+          "epss_percentile": 0.61,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150141"
         },
         {
           "id": "CVE-2026-112667",
@@ -13804,80 +13878,6 @@
           "kev_due_date": null,
           "kev_added_at": null,
           "published_at": "2026-12-15T07:18:05.92+09:00",
-          "poc_count": 0,
-          "epss": 0.0047,
-          "epss_percentile": 0.41,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "iOS·iPadOS",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "26.7.2",
-            "27.2"
-          ],
-          "patch_url": "https://support.apple.com/en-us/149227"
-        },
-        {
-          "id": "CVE-2026-112645",
-          "title": "An out-of-bounds write issue was addressed with improved input validation",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -2.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:05.707+09:00",
-          "poc_count": 0,
-          "epss": 0.0047,
-          "epss_percentile": 0.41,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "iOS·iPadOS",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "26.7.2",
-            "27.2"
-          ],
-          "patch_url": "https://support.apple.com/en-us/149227"
-        },
-        {
-          "id": "CVE-2026-112644",
-          "title": "An out-of-bounds write issue was addressed with improved input validation",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -2.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:05.593+09:00",
           "poc_count": 0,
           "epss": 0.0047,
           "epss_percentile": 0.41,
