@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 154,
-      "count_30d": 1141,
+      "count_7d": 163,
+      "count_30d": 1150,
       "kev_count": 345,
       "top": [
         {
@@ -147,7 +147,7 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "Nu.Validator",
+          "primary_product": "The Nu Html Checker",
           "product_family": null,
           "attack_types": [
             "rce",
@@ -155,20 +155,22 @@
             "path"
           ],
           "summary_what": "인증되지 않은 원격 공격자가 악성 스키마를 통해 검사기 서비스 계정 권한으로 명령을 실행하거나 해당 계정이 읽을 수 있는 로컬 파일을 유출할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "26.12.22"
+          ],
+          "patch_url": "https://github.com/validator/validator/commit/cf8fa88594121556003c3cd852aab6e014b925c1"
         },
         {
           "id": "CVE-2026-52728",
           "title": "사용자가 객체 유형을 이름 변경하면 이름에 삽입한 PHP 코드가 서버에서 실행될 수 있는 코드 삽입 취약점입니다",
-          "score": 59,
+          "score": 57,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.9,
+            "cvss": 7.2,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -180,18 +182,20 @@
           "poc_count": 0,
           "epss": 0.0069,
           "epss_percentile": 0.54,
-          "cvss": 8.9,
-          "cvss_version": "4.0",
+          "cvss": 7.2,
+          "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": "GenericObject",
+          "primary_product": "Genericobject",
           "product_family": null,
           "attack_types": [
             "rce",
             "injection"
           ],
           "summary_what": "사용자가 객체 유형을 이름 변경하면 이름에 삽입한 PHP 코드가 서버에서 실행될 수 있는 코드 삽입 취약점입니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "2.14.15"
+          ],
+          "patch_url": "https://github.com/pluginsGLPI/genericobject/commit/0da1bdac3a087d1562863936b8886f4bcaea51c6"
         },
         {
           "id": "CVE-2026-138442",
@@ -741,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 219,
-      "count_30d": 1594,
+      "count_7d": 227,
+      "count_30d": 1602,
       "kev_count": 329,
       "top": [
         {
@@ -885,7 +889,7 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "Nu.Validator",
+          "primary_product": "The Nu Html Checker",
           "product_family": null,
           "attack_types": [
             "rce",
@@ -893,20 +897,22 @@
             "path"
           ],
           "summary_what": "인증되지 않은 원격 공격자가 악성 스키마를 통해 검사기 서비스 계정 권한으로 명령을 실행하거나 해당 계정이 읽을 수 있는 로컬 파일을 유출할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "26.12.22"
+          ],
+          "patch_url": "https://github.com/validator/validator/commit/cf8fa88594121556003c3cd852aab6e014b925c1"
         },
         {
           "id": "CVE-2026-52728",
           "title": "사용자가 객체 유형을 이름 변경하면 이름에 삽입한 PHP 코드가 서버에서 실행될 수 있는 코드 삽입 취약점입니다",
-          "score": 59,
+          "score": 57,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.9,
+            "cvss": 7.2,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -918,18 +924,20 @@
           "poc_count": 0,
           "epss": 0.0069,
           "epss_percentile": 0.54,
-          "cvss": 8.9,
-          "cvss_version": "4.0",
+          "cvss": 7.2,
+          "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": "GenericObject",
+          "primary_product": "Genericobject",
           "product_family": null,
           "attack_types": [
             "rce",
             "injection"
           ],
           "summary_what": "사용자가 객체 유형을 이름 변경하면 이름에 삽입한 PHP 코드가 서버에서 실행될 수 있는 코드 삽입 취약점입니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "2.14.15"
+          ],
+          "patch_url": "https://github.com/pluginsGLPI/genericobject/commit/0da1bdac3a087d1562863936b8886f4bcaea51c6"
         },
         {
           "id": "CVE-2026-156442",
@@ -1486,8 +1494,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 284,
-      "count_30d": 2162,
+      "count_7d": 288,
+      "count_30d": 2166,
       "kev_count": 36,
       "top": [
         {
@@ -2188,8 +2196,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 753,
-      "count_30d": 4784,
+      "count_7d": 773,
+      "count_30d": 4804,
       "kev_count": 294,
       "top": [
         {
@@ -2929,8 +2937,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 79,
-      "count_30d": 851,
+      "count_7d": 82,
+      "count_30d": 854,
       "kev_count": 29,
       "top": [
         {
@@ -3190,6 +3198,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-126505",
+          "title": "The Omada Controller contains a sensitive information exposure vulnerability…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T05:19:09.16+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.3,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-153059",
           "title": "A security issue was discovered in Cluster API Provider Azure (CAPZ) versions…",
           "score": 8,
@@ -3219,6 +3261,41 @@
           "attack_types": [
             "info",
             "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-161295",
+          "title": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T05:19:18.727+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.1,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "auth",
+            "info"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -3566,82 +3643,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-91975",
-          "title": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-21T08:16:05.507+09:00",
-          "poc_count": 0,
-          "epss": 0.0076,
-          "epss_percentile": 0.56,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-159645",
-          "title": "Huginn before 2026.12.25 contains an improper removal of sensitive information…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.0,
-            "decay": -0.7
-          },
-          "why_now": "CVSS 8.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-25T12:18:15.717+09:00",
-          "poc_count": 0,
-          "epss": 0.0026,
-          "epss_percentile": 0.18,
-          "cvss": 8.0,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 165,
-      "count_30d": 3120,
+      "count_7d": 166,
+      "count_30d": 3121,
       "kev_count": 469,
       "top": [
         {
@@ -4241,6 +4250,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-155611",
+          "title": "Template::VMethods versions before 3.107 for Perl allow templates to run Perl…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T07:19:25.697+09:00",
+          "poc_count": 0,
+          "epss": 0.0037,
+          "epss_percentile": 0.31,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-151086",
+          "title": "Heap-based buffer overflow vulnerability in Apache Perl",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-28T22:18:08.37+09:00",
+          "poc_count": 0,
+          "epss": 0.0040,
+          "epss_percentile": 0.36,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-88772",
           "title": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway",
           "score": 10,
@@ -4311,82 +4388,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-146900",
-          "title": "In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -0.6
-          },
-          "why_now": "CVSS 9.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-26T12:18:00.767+09:00",
-          "poc_count": 0,
-          "epss": 0.0050,
-          "epss_percentile": 0.44,
-          "cvss": 9.9,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-159194",
-          "title": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 9.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-24T10:18:07.42+09:00",
-          "poc_count": 0,
-          "epss": 0.012,
-          "epss_percentile": 0.70,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 212,
-      "count_30d": 1381,
+      "count_7d": 217,
+      "count_30d": 1386,
       "kev_count": 14,
       "top": [
         {
@@ -5079,8 +5088,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 129,
-      "count_30d": 957,
+      "count_7d": 131,
+      "count_30d": 959,
       "kev_count": 169,
       "top": [
         {
@@ -5146,7 +5155,7 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "Nu.Validator",
+          "primary_product": "The Nu Html Checker",
           "product_family": null,
           "attack_types": [
             "rce",
@@ -5154,8 +5163,10 @@
             "path"
           ],
           "summary_what": "인증되지 않은 원격 공격자가 악성 스키마를 통해 검사기 서비스 계정 권한으로 명령을 실행하거나 해당 계정이 읽을 수 있는 로컬 파일을 유출할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "26.12.22"
+          ],
+          "patch_url": "https://github.com/validator/validator/commit/cf8fa88594121556003c3cd852aab6e014b925c1"
         },
         {
           "id": "CVE-2026-146868",
@@ -5800,8 +5811,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 116,
-      "count_30d": 759,
+      "count_7d": 118,
+      "count_30d": 761,
       "kev_count": 37,
       "top": [
         {
@@ -6114,6 +6125,40 @@
           "epss": 0.0064,
           "epss_percentile": 0.51,
           "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-128840",
+          "title": "Server-Side request forgery (SSRF) vulnerability in Apache Answer",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-28T20:18:07.097+09:00",
+          "poc_count": 0,
+          "epss": 0.0022,
+          "epss_percentile": 0.11,
+          "cvss": 9.1,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -6465,48 +6510,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-159023",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Xfinitysoft Order Limit for…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-26T18:17:19.173+09:00",
-          "poc_count": 0,
-          "epss": 0.0026,
-          "epss_percentile": 0.17,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 422,
-      "count_30d": 2677,
+      "count_7d": 440,
+      "count_30d": 2695,
       "kev_count": 247,
       "top": [
         {
