@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 180,
-      "count_30d": 1138,
+      "count_7d": 188,
+      "count_30d": 1146,
       "kev_count": 343,
       "top": [
         {
@@ -746,8 +746,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 254,
-      "count_30d": 1606,
+      "count_7d": 261,
+      "count_30d": 1613,
       "kev_count": 327,
       "top": [
         {
@@ -1493,8 +1493,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 398,
-      "count_30d": 2141,
+      "count_7d": 399,
+      "count_30d": 2142,
       "kev_count": 36,
       "top": [
         {
@@ -2195,8 +2195,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 792,
-      "count_30d": 4704,
+      "count_7d": 816,
+      "count_30d": 4728,
       "kev_count": 294,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 101,
-      "count_30d": 850,
+      "count_7d": 102,
+      "count_30d": 851,
       "kev_count": 29,
       "top": [
         {
@@ -3647,8 +3647,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 218,
-      "count_30d": 3131,
+      "count_7d": 226,
+      "count_30d": 3139,
       "kev_count": 469,
       "top": [
         {
@@ -4392,8 +4392,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 261,
-      "count_30d": 1351,
+      "count_7d": 280,
+      "count_30d": 1370,
       "kev_count": 14,
       "top": [
         {
@@ -5086,8 +5086,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 170,
-      "count_30d": 945,
+      "count_7d": 175,
+      "count_30d": 950,
       "kev_count": 168,
       "top": [
         {
@@ -5665,6 +5665,42 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-161211",
+          "title": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T07:19:27.943+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection",
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-124824",
           "title": "The IndyPress WordPress plugin through 1.1.0 does not properly validate the…",
           "score": 10,
@@ -5767,48 +5803,14 @@
             "r81.10"
           ],
           "patch_url": "https://support.checkpoint.com/results/sk/sk1000171"
-        },
-        {
-          "id": "CVE-2026-160556",
-          "title": "omxremote through 0.2.0 contains a path traversal vulnerability in…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-27T23:19:41.893+09:00",
-          "poc_count": 0,
-          "epss": 0.0080,
-          "epss_percentile": 0.58,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 120,
-      "count_30d": 749,
+      "count_7d": 122,
+      "count_30d": 751,
       "kev_count": 37,
       "top": [
         {
@@ -6092,6 +6094,40 @@
             "injection",
             "auth",
             "info",
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-161273",
+          "title": "ArangoDB is a native multi-model database for documents, graphs, and key-values",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T07:19:30.977+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
             "request_forgery"
           ],
           "summary_what": null,
@@ -6471,48 +6507,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-152469",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-25T23:19:00.48+09:00",
-          "poc_count": 0,
-          "epss": 0.0029,
-          "epss_percentile": 0.22,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 430,
-      "count_30d": 2632,
+      "count_7d": 460,
+      "count_30d": 2662,
       "kev_count": 246,
       "top": [
         {
