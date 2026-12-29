@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 143,
-      "count_30d": 1130,
+      "count_7d": 147,
+      "count_30d": 1134,
       "kev_count": 343,
       "top": [
         {
@@ -746,8 +746,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 204,
-      "count_30d": 1579,
+      "count_7d": 211,
+      "count_30d": 1586,
       "kev_count": 327,
       "top": [
         {
@@ -1493,8 +1493,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 273,
-      "count_30d": 2151,
+      "count_7d": 277,
+      "count_30d": 2155,
       "kev_count": 36,
       "top": [
         {
@@ -1809,6 +1809,40 @@
           "severity": "HIGH",
           "primary_product": null,
           "product_family": "web_cms",
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-141967",
+          "title": "Joomla Extension - fabrikar.com - Reflected XSS via unescaped request parameter…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T02:19:08.453+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.6,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
           "attack_types": [
             "xss"
           ],
@@ -2155,48 +2189,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-158622",
-          "title": "This vulnerability exists in the UX4G popover components due to inadequate…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -0.7
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-25T16:18:31.67+09:00",
-          "poc_count": 0,
-          "epss": 0.0045,
-          "epss_percentile": 0.40,
-          "cvss": 8.6,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 699,
-      "count_30d": 4730,
+      "count_7d": 731,
+      "count_30d": 4762,
       "kev_count": 294,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 76,
-      "count_30d": 848,
+      "count_7d": 77,
+      "count_30d": 849,
       "kev_count": 29,
       "top": [
         {
@@ -3506,6 +3506,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-161996",
+          "title": "Taskosaur before 0.1.5 contains a privilege escalation vulnerability that…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T02:19:44.177+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-91975",
           "title": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the…",
           "score": 8,
@@ -3607,48 +3641,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-155706",
-          "title": "A security vulnerability in HPE\n  Integrated Lights-Out 7, Lights-Out 6, and…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.0,
-            "decay": -1.9
-          },
-          "why_now": "CVSS 9.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-19T06:18:20.5+09:00",
-          "poc_count": 0,
-          "epss": 0.0070,
-          "epss_percentile": 0.54,
-          "cvss": 9.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 159,
-      "count_30d": 3114,
+      "count_7d": 165,
+      "count_30d": 3120,
       "kev_count": 469,
       "top": [
         {
@@ -4392,8 +4392,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 199,
-      "count_30d": 1368,
+      "count_7d": 203,
+      "count_30d": 1372,
       "kev_count": 14,
       "top": [
         {
@@ -4434,6 +4434,40 @@
           "patch_url": "http://kb.juniper.net/InfoCenter/index?page=content&id=JSA10718"
         },
         {
+          "id": "CVE-2026-161321",
+          "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.2, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T01:19:59.923+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-107233",
           "title": "Improper Input Validation vulnerability in Apache Mynewt mcumgr device…",
           "score": 9,
@@ -4462,6 +4496,40 @@
           "product_family": null,
           "attack_types": [
             "memory",
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-149377",
+          "title": "JSON::Schema::Validate versions from 0.9.2 before 0.9.3 for Perl allow…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -1.1
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-24T10:18:03.383+09:00",
+          "poc_count": 0,
+          "epss": 0.0034,
+          "epss_percentile": 0.29,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
             "dos"
           ],
           "summary_what": null,
@@ -5012,82 +5080,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-152001",
-          "title": "Veraison Services is a set of attestation verification services based on…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-29T03:19:44.013+09:00",
-          "poc_count": 0,
-          "epss": 0.0076,
-          "epss_percentile": 0.57,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-160889",
-          "title": "Gately before 0.7.7 contains an allocation of resources without limits…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-29T01:20:03.74+09:00",
-          "poc_count": 0,
-          "epss": 0.0082,
-          "epss_percentile": 0.58,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 119,
-      "count_30d": 947,
+      "count_7d": 124,
+      "count_30d": 952,
       "kev_count": 168,
       "top": [
         {
@@ -5807,8 +5807,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 112,
-      "count_30d": 755,
+      "count_7d": 115,
+      "count_30d": 758,
       "kev_count": 37,
       "top": [
         {
@@ -6512,8 +6512,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 396,
-      "count_30d": 2651,
+      "count_7d": 404,
+      "count_30d": 2659,
       "kev_count": 246,
       "top": [
         {
@@ -7274,8 +7274,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 177,
-      "count_30d": 3012,
+      "count_7d": 307,
+      "count_30d": 3143,
       "kev_count": 289,
       "top": [
         {
@@ -8011,7 +8011,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 0,
-      "count_30d": 772,
+      "count_30d": 773,
       "kev_count": 113,
       "top": [
         {
@@ -13161,7 +13161,7 @@
       "key": "mobile",
       "label": "모바일",
       "count_7d": 0,
-      "count_30d": 168,
+      "count_30d": 169,
       "kev_count": 102,
       "top": [
         {
