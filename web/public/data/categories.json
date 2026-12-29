@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 188,
-      "count_30d": 1146,
+      "count_7d": 190,
+      "count_30d": 1148,
       "kev_count": 343,
       "top": [
         {
@@ -746,8 +746,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 261,
-      "count_30d": 1613,
+      "count_7d": 263,
+      "count_30d": 1615,
       "kev_count": 327,
       "top": [
         {
@@ -1493,8 +1493,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 399,
-      "count_30d": 2142,
+      "count_7d": 401,
+      "count_30d": 2144,
       "kev_count": 36,
       "top": [
         {
@@ -2195,8 +2195,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 816,
-      "count_30d": 4728,
+      "count_7d": 836,
+      "count_30d": 4748,
       "kev_count": 294,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 102,
-      "count_30d": 851,
+      "count_7d": 103,
+      "count_30d": 852,
       "kev_count": 29,
       "top": [
         {
@@ -3507,6 +3507,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-161359",
+          "title": "Papercut SMTP 8.0.0 before 8.1.2 contains an information disclosure…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T11:25:35.053+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-161188",
           "title": "Nginx UI is a web user interface for the Nginx web server",
           "score": 8,
@@ -3607,48 +3641,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-137380",
-          "title": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -2.0
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T04:18:15.18+09:00",
-          "poc_count": 0,
-          "epss": 0.0092,
-          "epss_percentile": 0.62,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 226,
-      "count_30d": 3139,
+      "count_7d": 230,
+      "count_30d": 3143,
       "kev_count": 469,
       "top": [
         {
@@ -4392,8 +4392,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 280,
-      "count_30d": 1370,
+      "count_7d": 283,
+      "count_30d": 1373,
       "kev_count": 14,
       "top": [
         {
@@ -5086,8 +5086,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 175,
-      "count_30d": 950,
+      "count_7d": 177,
+      "count_30d": 952,
       "kev_count": 168,
       "top": [
         {
@@ -5809,8 +5809,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 122,
-      "count_30d": 751,
+      "count_7d": 126,
+      "count_30d": 755,
       "kev_count": 37,
       "top": [
         {
@@ -6169,6 +6169,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-161331",
+          "title": "Slidev through 53.5.2 contains a cross-site request forgery vulnerability that…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T11:25:28.837+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-159263",
           "title": "LacusCore, the capture engine used by Lacus and Lookyloo, includes an…",
           "score": 9,
@@ -6407,6 +6441,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-161353",
+          "title": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T11:25:33.77+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-160888",
           "title": "Jarvis Registry before asc0.6.0 contains a server-side request forgery…",
           "score": 9,
@@ -6439,82 +6507,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-157153",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in LeadConnector LeadConnector…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-25T23:19:03.34+09:00",
-          "poc_count": 0,
-          "epss": 0.0029,
-          "epss_percentile": 0.22,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-152531",
-          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Noptin Newsletter Team…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-25T23:19:01.047+09:00",
-          "poc_count": 0,
-          "epss": 0.0029,
-          "epss_percentile": 0.22,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 460,
-      "count_30d": 2662,
+      "count_7d": 470,
+      "count_30d": 2672,
       "kev_count": 246,
       "top": [
         {
@@ -10248,7 +10248,7 @@
       "key": "server",
       "label": "서버·DB·미들웨어",
       "count_7d": 0,
-      "count_30d": 105,
+      "count_30d": 106,
       "kev_count": 172,
       "top": [
         {
