@@ -3,9 +3,9 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 147,
-      "count_30d": 1134,
-      "kev_count": 343,
+      "count_7d": 154,
+      "count_30d": 1141,
+      "kev_count": 345,
       "top": [
         {
           "id": "CVE-2026-125615",
@@ -121,6 +121,77 @@
             "9.3.3"
           ],
           "patch_url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+        },
+        {
+          "id": "CVE-2026-161211",
+          "title": "인증되지 않은 원격 공격자가 악성 스키마를 통해 검사기 서비스 계정 권한으로 명령을 실행하거나 해당 계정이 읽을 수 있는 로컬 파일을 유출할…",
+          "score": 61,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.9,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-29",
+          "published_at": "2026-12-29T07:19:27.943+09:00",
+          "poc_count": 0,
+          "epss": 0.030,
+          "epss_percentile": 0.87,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Nu.Validator",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection",
+            "path"
+          ],
+          "summary_what": "인증되지 않은 원격 공격자가 악성 스키마를 통해 검사기 서비스 계정 권한으로 명령을 실행하거나 해당 계정이 읽을 수 있는 로컬 파일을 유출할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-52728",
+          "title": "사용자가 객체 유형을 이름 변경하면 이름에 삽입한 PHP 코드가 서버에서 실행될 수 있는 코드 삽입 취약점입니다",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.9,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-29",
+          "published_at": "2026-12-24T04:18:30.897+09:00",
+          "poc_count": 0,
+          "epss": 0.0069,
+          "epss_percentile": 0.54,
+          "cvss": 8.9,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": "GenericObject",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "사용자가 객체 유형을 이름 변경하면 이름에 삽입한 PHP 코드가 서버에서 실행될 수 있는 코드 삽입 취약점입니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-138442",
@@ -664,91 +735,15 @@
           "summary_what": "Mitel MiCollab의 AWV 구성 요소에서 매개변수 검증이 부족해 비인증 공격자가 블라인드 명령 주입을 수행하고 시스템 권한으로 임의 명령을 실행할 수 있습니다.",
           "fix_versions": [],
           "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
-        },
-        {
-          "id": "CVE-2026-103406",
-          "title": "특수 요소의 부적절한 중립화 취약점으로 인해 원격 공격자가 조작된 Salt 미니언 ID를 통해 루트 권한으로 임의 명령을 실행할 수 있습니다",
-          "score": 28,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -32.9
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-28",
-          "kev_added_at": "2026-11-25",
-          "published_at": "2026-10-29T02:17:25.83+09:00",
-          "poc_count": 0,
-          "epss": 0.019,
-          "epss_percentile": 0.80,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Session Smart Conductor",
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "특수 요소의 부적절한 중립화 취약점으로 인해 원격 공격자가 조작된 Salt 미니언 ID를 통해 루트 권한으로 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [
-            "7.0.5-14-lts",
-            "7.1.7-15-sts",
-            "7.2.3-8r2"
-          ],
-          "patch_url": "https://supportportal.juniper.net/JSA112183"
-        },
-        {
-          "id": "CVE-2026-111560",
-          "title": "일부 Barracuda 어플라이언스에서 시간대 설정값의 셸 메타문자 처리가 미흡해, 인증된 관리자가 OS 명령을 주입하고 해당 값이 처리될 때…",
-          "score": 25,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 19.9,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.2,
-            "decay": -52.2
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-13",
-          "kev_added_at": "2026-11-10",
-          "published_at": "2026-11-02T22:17:35.19+09:00",
-          "poc_count": 0,
-          "epss": 0.66,
-          "epss_percentile": 0.994,
-          "cvss": 7.2,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Email Security Gateway 300 Firmware",
-          "product_family": "ics_iot",
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "일부 Barracuda 어플라이언스에서 시간대 설정값의 셸 메타문자 처리가 미흡해, 인증된 관리자가 OS 명령을 주입하고 해당 값이 처리될 때 루트 권한으로 실행할 수 있습니다.",
-          "fix_versions": [
-            "9.4.0.029"
-          ],
-          "patch_url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
         }
       ]
     },
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 211,
-      "count_30d": 1586,
-      "kev_count": 327,
+      "count_7d": 219,
+      "count_30d": 1594,
+      "kev_count": 329,
       "top": [
         {
           "id": "CVE-2026-125615",
@@ -864,6 +859,77 @@
             "9.3.3"
           ],
           "patch_url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+        },
+        {
+          "id": "CVE-2026-161211",
+          "title": "인증되지 않은 원격 공격자가 악성 스키마를 통해 검사기 서비스 계정 권한으로 명령을 실행하거나 해당 계정이 읽을 수 있는 로컬 파일을 유출할…",
+          "score": 61,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.9,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-29",
+          "published_at": "2026-12-29T07:19:27.943+09:00",
+          "poc_count": 0,
+          "epss": 0.030,
+          "epss_percentile": 0.87,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Nu.Validator",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection",
+            "path"
+          ],
+          "summary_what": "인증되지 않은 원격 공격자가 악성 스키마를 통해 검사기 서비스 계정 권한으로 명령을 실행하거나 해당 계정이 읽을 수 있는 로컬 파일을 유출할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-52728",
+          "title": "사용자가 객체 유형을 이름 변경하면 이름에 삽입한 PHP 코드가 서버에서 실행될 수 있는 코드 삽입 취약점입니다",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.9,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-29",
+          "published_at": "2026-12-24T04:18:30.897+09:00",
+          "poc_count": 0,
+          "epss": 0.0069,
+          "epss_percentile": 0.54,
+          "cvss": 8.9,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": "GenericObject",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "사용자가 객체 유형을 이름 변경하면 이름에 삽입한 PHP 코드가 서버에서 실행될 수 있는 코드 삽입 취약점입니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-156442",
@@ -1414,87 +1480,14 @@
           "summary_what": "Mitel MiCollab의 AWV 구성 요소에서 매개변수 검증이 부족해 비인증 공격자가 블라인드 명령 주입을 수행하고 시스템 권한으로 임의 명령을 실행할 수 있습니다.",
           "fix_versions": [],
           "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
-        },
-        {
-          "id": "CVE-2026-133303",
-          "title": "매개변수 검증 미흡으로 인증되지 않은 공격자가 사전 배치한 악성 콘텐츠를 이용해 XML 인젝션을 수행하고 시스템 권한으로 임의 명령을 실행할…",
-          "score": 28,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -32.8
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-28",
-          "kev_added_at": "2026-11-25",
-          "published_at": "2026-11-20T02:18:51.67+09:00",
-          "poc_count": 0,
-          "epss": 0.019,
-          "epss_percentile": 0.80,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Micollab",
-          "product_family": null,
-          "attack_types": [
-            "injection"
-          ],
-          "summary_what": "매개변수 검증 미흡으로 인증되지 않은 공격자가 사전 배치한 악성 콘텐츠를 이용해 XML 인젝션을 수행하고 시스템 권한으로 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
-        },
-        {
-          "id": "CVE-2026-103406",
-          "title": "특수 요소의 부적절한 중립화 취약점으로 인해 원격 공격자가 조작된 Salt 미니언 ID를 통해 루트 권한으로 임의 명령을 실행할 수 있습니다",
-          "score": 28,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -32.9
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-28",
-          "kev_added_at": "2026-11-25",
-          "published_at": "2026-10-29T02:17:25.83+09:00",
-          "poc_count": 0,
-          "epss": 0.019,
-          "epss_percentile": 0.80,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Session Smart Conductor",
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "특수 요소의 부적절한 중립화 취약점으로 인해 원격 공격자가 조작된 Salt 미니언 ID를 통해 루트 권한으로 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [
-            "7.0.5-14-lts",
-            "7.1.7-15-sts",
-            "7.2.3-8r2"
-          ],
-          "patch_url": "https://supportportal.juniper.net/JSA112183"
         }
       ]
     },
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 277,
-      "count_30d": 2155,
+      "count_7d": 284,
+      "count_30d": 2162,
       "kev_count": 36,
       "top": [
         {
@@ -2195,8 +2188,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 731,
-      "count_30d": 4762,
+      "count_7d": 753,
+      "count_30d": 4784,
       "kev_count": 294,
       "top": [
         {
@@ -2936,8 +2929,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 77,
-      "count_30d": 849,
+      "count_7d": 79,
+      "count_30d": 851,
       "kev_count": 29,
       "top": [
         {
@@ -3369,6 +3362,41 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-160301",
+          "title": "Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.1,
+            "decay": -0.4
+          },
+          "why_now": "CVSS 8.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-27T01:19:27.297+09:00",
+          "poc_count": 0,
+          "epss": 0.0021,
+          "epss_percentile": 0.10,
+          "cvss": 8.1,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info",
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-161467",
           "title": "The MeetingHub developed by HAMASTAR Technology has a Sensitive Data Exposure…",
           "score": 8,
@@ -3601,41 +3629,6 @@
           "primary_product": null,
           "product_family": null,
           "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-77437",
-          "title": "Kiwi TCMS is an open source test management system",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.5,
-            "decay": -1.3
-          },
-          "why_now": "CVSS 8.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-22T08:19:13.157+09:00",
-          "poc_count": 0,
-          "epss": 0.0050,
-          "epss_percentile": 0.44,
-          "cvss": 8.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "injection",
             "info"
           ],
           "summary_what": null,
@@ -4392,8 +4385,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 203,
-      "count_30d": 1372,
+      "count_7d": 212,
+      "count_30d": 1381,
       "kev_count": 14,
       "top": [
         {
@@ -4565,6 +4558,40 @@
           "product_family": null,
           "attack_types": [
             "memory",
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-118033",
+          "title": "An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": -1.0
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-24T06:18:37.523+09:00",
+          "poc_count": 0,
+          "epss": 0.0034,
+          "epss_percentile": 0.28,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
             "dos"
           ],
           "summary_what": null,
@@ -5046,49 +5073,15 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-130409",
-          "title": "Allocation of Resources Without Limits or Throttling vulnerability in…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -1.2
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-22T23:19:26.973+09:00",
-          "poc_count": 0,
-          "epss": 0.0079,
-          "epss_percentile": 0.58,
-          "cvss": 8.7,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 124,
-      "count_30d": 952,
-      "kev_count": 168,
+      "count_7d": 129,
+      "count_30d": 957,
+      "kev_count": 169,
       "top": [
         {
           "id": "CVE-2026-142383",
@@ -5127,6 +5120,42 @@
             "8.0.6"
           ],
           "patch_url": "https://fortiguard.fortinet.com/psirt/#7607"
+        },
+        {
+          "id": "CVE-2026-161211",
+          "title": "인증되지 않은 원격 공격자가 악성 스키마를 통해 검사기 서비스 계정 권한으로 명령을 실행하거나 해당 계정이 읽을 수 있는 로컬 파일을 유출할…",
+          "score": 61,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.9,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-29",
+          "published_at": "2026-12-29T07:19:27.943+09:00",
+          "poc_count": 0,
+          "epss": 0.030,
+          "epss_percentile": 0.87,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Nu.Validator",
+          "product_family": null,
+          "attack_types": [
+            "rce",
+            "injection",
+            "path"
+          ],
+          "summary_what": "인증되지 않은 원격 공격자가 악성 스키마를 통해 검사기 서비스 계정 권한으로 명령을 실행하거나 해당 계정이 읽을 수 있는 로컬 파일을 유출할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-146868",
@@ -5556,42 +5585,6 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-161211",
-          "title": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance",
-          "score": 11,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.9,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-29T07:19:27.943+09:00",
-          "poc_count": 0,
-          "epss": 0.030,
-          "epss_percentile": 0.87,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection",
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2025-61624",
           "title": "An Improper Limitation of a Pathname to a Restricted Directory ('Path…",
           "score": 10,
@@ -5697,6 +5690,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-162078",
+          "title": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T04:25:56.797+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-124824",
           "title": "The IndyPress WordPress plugin through 1.1.0 does not properly validate the…",
           "score": 10,
@@ -5767,48 +5794,14 @@
             "8.0.2"
           ],
           "patch_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-175"
-        },
-        {
-          "id": "CVE-2026-160960",
-          "title": "TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-29T02:25:13.593+09:00",
-          "poc_count": 0,
-          "epss": 0.0065,
-          "epss_percentile": 0.52,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 115,
-      "count_30d": 758,
+      "count_7d": 116,
+      "count_30d": 759,
       "kev_count": 37,
       "top": [
         {
@@ -6512,10 +6505,46 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 404,
-      "count_30d": 2659,
-      "kev_count": 246,
+      "count_7d": 422,
+      "count_30d": 2677,
+      "kev_count": 247,
       "top": [
+        {
+          "id": "CVE-2020-15175",
+          "title": "이미지 전송 기능의 매개변수를 악용해 .htaccess 파일을 삭제하고, 파일 디렉터리의 민감한 정보를 열람하거나 관리자 세션 토큰으로 인증할…",
+          "score": 80,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 21.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-01",
+          "kev_added_at": "2026-12-29",
+          "published_at": "2020-10-08T04:15:12.627+09:00",
+          "poc_count": 0,
+          "epss": 0.70,
+          "epss_percentile": 0.995,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Glpi",
+          "product_family": null,
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": "이미지 전송 기능의 매개변수를 악용해 .htaccess 파일을 삭제하고, 파일 디렉터리의 민감한 정보를 열람하거나 관리자 세션 토큰으로 인증할 수 있습니다.",
+          "fix_versions": [
+            "9.5.2"
+          ],
+          "patch_url": "https://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65"
+        },
         {
           "id": "CVE-2026-105519",
           "title": "Microsoft Internet Information Services의 경로 동등성 처리 오류로 인해 인증되지 않은 공격자가 네트워크를 통해…",
@@ -7230,42 +7259,6 @@
             "8.2.2-8015"
           ],
           "patch_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014"
-        },
-        {
-          "id": "CVE-2026-111793",
-          "title": "Openwave Webtop Media Transcoder가 관리자가 정한 파일 형식 제한을 적용하지 않아, 인증된 사용자가 Webmail…",
-          "score": 18,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 4.3,
-            "decay": -37.1
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-24",
-          "kev_added_at": "2026-11-10",
-          "published_at": "2026-10-17T04:17:05.68+09:00",
-          "poc_count": 0,
-          "epss": 0.014,
-          "epss_percentile": 0.73,
-          "cvss": 4.3,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "Webtop Media Transcoder",
-          "product_family": null,
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": "Openwave Webtop Media Transcoder가 관리자가 정한 파일 형식 제한을 적용하지 않아, 인증된 사용자가 Webmail 경험을 우회해 의도하지 않은 문서 형식을 처리·변환할 수 있습니다.",
-          "fix_versions": [
-            "1.1.22.0"
-          ],
-          "patch_url": null
         }
       ]
     }
@@ -9488,8 +9481,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 330,
-      "count_30d": 2440,
+      "count_7d": 331,
+      "count_30d": 2441,
       "kev_count": 27,
       "top": [
         {
