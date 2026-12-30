@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 163,
-      "count_30d": 1150,
+      "count_7d": 171,
+      "count_30d": 1158,
       "kev_count": 345,
       "top": [
         {
@@ -745,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 227,
-      "count_30d": 1602,
+      "count_7d": 236,
+      "count_30d": 1611,
       "kev_count": 329,
       "top": [
         {
@@ -1494,8 +1494,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 288,
-      "count_30d": 2166,
+      "count_7d": 291,
+      "count_30d": 2169,
       "kev_count": 36,
       "top": [
         {
@@ -2196,8 +2196,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 773,
-      "count_30d": 4804,
+      "count_7d": 794,
+      "count_30d": 4825,
       "kev_count": 294,
       "top": [
         {
@@ -2937,8 +2937,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 82,
-      "count_30d": 854,
+      "count_7d": 83,
+      "count_30d": 855,
       "kev_count": 29,
       "top": [
         {
@@ -3649,8 +3649,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 166,
-      "count_30d": 3121,
+      "count_7d": 167,
+      "count_30d": 3122,
       "kev_count": 469,
       "top": [
         {
@@ -4284,6 +4284,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-155555",
+          "title": "Template::Stash::XS versions before 3.107 for Perl read freed memory when a…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T07:19:23.487+09:00",
+          "poc_count": 0,
+          "epss": 0.0031,
+          "epss_percentile": 0.24,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-151086",
           "title": "Heap-based buffer overflow vulnerability in Apache Perl",
           "score": 10,
@@ -4318,66 +4352,28 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-88772",
-          "title": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway",
+          "id": "CVE-2026-155693",
+          "title": "In proxygen prior to v2026.12.28.00, a use-after-free vulnerability existed in…",
           "score": 10,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 24.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.1,
-            "decay": -72.6
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-30",
-          "kev_added_at": "2026-09-27",
-          "published_at": "2026-09-28T02:16:56.39+09:00",
-          "poc_count": 0,
-          "epss": 0.81,
-          "epss_percentile": 0.997,
-          "cvss": 8.1,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Citrix NetScaler ADC·Gateway",
-          "product_family": "network",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "13.1-64.23",
-            "13.1.37.279",
-            "14.1-73.37"
-          ],
-          "patch_url": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697096&articleTitle=Citrix_NetScaler_ADC_and_Citrix_NetScaler_Gateway_Security_Bulletin_for_CVE_2026_88771_CVE_2026_88772_CVE_2026_88773_CVE_2026_88774_CVE_2026_88775_CVE_2026_88776_CVE_2026_88777_and_CVE_2026_88778"
-        },
-        {
-          "id": "CVE-2026-160242",
-          "title": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05",
-          "score": 9,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.1,
+            "epss": 0.0,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.6,
-            "decay": -0.3
+            "cvss": 9.8,
+            "decay": 0.0
           },
-          "why_now": "CVSS 9.6, 최근 공개",
+          "why_now": "CVSS 9.8, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-28T03:19:23.96+09:00",
+          "published_at": "2026-12-29T21:19:04.793+09:00",
           "poc_count": 0,
-          "epss": 0.0043,
-          "epss_percentile": 0.39,
-          "cvss": 9.6,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
@@ -4394,8 +4390,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 217,
-      "count_30d": 1386,
+      "count_7d": 233,
+      "count_30d": 1402,
       "kev_count": 14,
       "top": [
         {
@@ -5088,8 +5084,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 131,
-      "count_30d": 959,
+      "count_7d": 132,
+      "count_30d": 960,
       "kev_count": 169,
       "top": [
         {
@@ -5811,8 +5807,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 118,
-      "count_30d": 761,
+      "count_7d": 119,
+      "count_30d": 762,
       "kev_count": 37,
       "top": [
         {
@@ -6516,8 +6512,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 440,
-      "count_30d": 2695,
+      "count_7d": 454,
+      "count_30d": 2709,
       "kev_count": 247,
       "top": [
         {
