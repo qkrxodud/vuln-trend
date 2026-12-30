@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 168,
-      "count_30d": 1158,
+      "count_7d": 175,
+      "count_30d": 1165,
       "kev_count": 347,
       "top": [
         {
@@ -739,8 +739,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 218,
-      "count_30d": 1576,
+      "count_7d": 230,
+      "count_30d": 1588,
       "kev_count": 330,
       "top": [
         {
@@ -1488,8 +1488,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 272,
-      "count_30d": 2185,
+      "count_7d": 276,
+      "count_30d": 2189,
       "kev_count": 36,
       "top": [
         {
@@ -1948,6 +1948,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-162589",
+          "title": "SOGo before 5.12.15 contains a cross-site scripting vulnerability that allows…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-31T01:19:26.887+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.1,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-158278",
           "title": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting…",
           "score": 8,
@@ -2150,48 +2184,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-158623",
-          "title": "This vulnerability exists in the UX4G Search, Dropdown and Combobox components…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -0.9
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-25T16:18:31.947+09:00",
-          "poc_count": 0,
-          "epss": 0.0045,
-          "epss_percentile": 0.40,
-          "cvss": 8.6,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 684,
-      "count_30d": 4773,
+      "count_7d": 702,
+      "count_30d": 4791,
       "kev_count": 297,
       "top": [
         {
@@ -2923,8 +2923,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 76,
-      "count_30d": 838,
+      "count_7d": 80,
+      "count_30d": 842,
       "kev_count": 29,
       "top": [
         {
@@ -3635,8 +3635,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 135,
-      "count_30d": 3116,
+      "count_7d": 140,
+      "count_30d": 3121,
       "kev_count": 469,
       "top": [
         {
@@ -4270,6 +4270,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-162178",
+          "title": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-31T01:19:16.393+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-162177",
           "title": "A vulnerability was detected in Mercury MNVR816 3.0.1.0.6",
           "score": 10,
@@ -4336,48 +4370,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-155611",
-          "title": "Template::VMethods versions before 3.107 for Perl allow templates to run Perl…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-29T07:19:25.697+09:00",
-          "poc_count": 0,
-          "epss": 0.010,
-          "epss_percentile": 0.65,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 220,
-      "count_30d": 1401,
+      "count_7d": 224,
+      "count_30d": 1405,
       "kev_count": 14,
       "top": [
         {
@@ -5070,8 +5070,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 120,
-      "count_30d": 954,
+      "count_7d": 124,
+      "count_30d": 958,
       "kev_count": 170,
       "top": [
         {
@@ -6493,8 +6493,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 439,
-      "count_30d": 2693,
+      "count_7d": 451,
+      "count_30d": 2705,
       "kev_count": 248,
       "top": [
         {
@@ -7961,7 +7961,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 0,
-      "count_30d": 773,
+      "count_30d": 774,
       "kev_count": 113,
       "top": [
         {
@@ -9440,8 +9440,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 391,
-      "count_30d": 2525,
+      "count_7d": 393,
+      "count_30d": 2527,
       "kev_count": 27,
       "top": [
         {
