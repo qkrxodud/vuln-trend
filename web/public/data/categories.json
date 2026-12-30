@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 175,
-      "count_30d": 1165,
+      "count_7d": 177,
+      "count_30d": 1167,
       "kev_count": 347,
       "top": [
         {
@@ -121,6 +121,43 @@
           "patch_url": "https://github.com/validator/validator/commit/cf8fa88594121556003c3cd852aab6e014b925c1"
         },
         {
+          "id": "CVE-2026-160619",
+          "title": "일부 상황에서 신뢰할 수 없는 데이터를 역직렬화해, 네트워크 접근과 민감한 위치에 조작된 파일을 쓸 수 있는 비인증 공격자가 애플리케이션 서버…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-29T09:18:45.793+09:00",
+          "poc_count": 0,
+          "epss": 0.015,
+          "epss_percentile": 0.75,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "PaperCut NG·MF",
+          "product_family": "server",
+          "attack_types": [
+            "rce"
+          ],
+          "summary_what": "일부 상황에서 신뢰할 수 없는 데이터를 역직렬화해, 네트워크 접근과 민감한 위치에 조작된 파일을 쓸 수 있는 비인증 공격자가 애플리케이션 서버 권한으로 임의 코드를 실행할 수 있습니다.",
+          "fix_versions": [
+            "25.0.15",
+            "26.0.8"
+          ],
+          "patch_url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        },
+        {
           "id": "CVE-2026-139968",
           "title": "원격 비인증 공격자가 임의의 Perl 코드를 실행할 수 있는 코드 삽입 취약점입니다",
           "score": 60,
@@ -161,40 +198,6 @@
           "patch_url": "https://movabletype.org/news/2026/12/mt-933-released.html"
         },
         {
-          "id": "CVE-2026-160619",
-          "title": "일부 상황에서 신뢰할 수 없는 데이터를 역직렬화해, 네트워크 접근과 민감한 위치에 조작된 파일을 쓸 수 있는 비인증 공격자가 애플리케이션 서버…",
-          "score": 60,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.2,
-            "decay": 0.0
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2027-01-02",
-          "kev_added_at": "2026-12-30",
-          "published_at": "2026-12-29T09:18:45.793+09:00",
-          "poc_count": 0,
-          "epss": 0.015,
-          "epss_percentile": 0.75,
-          "cvss": 9.2,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": "MF",
-          "product_family": null,
-          "attack_types": [
-            "rce"
-          ],
-          "summary_what": "일부 상황에서 신뢰할 수 없는 데이터를 역직렬화해, 네트워크 접근과 민감한 위치에 조작된 파일을 쓸 수 있는 비인증 공격자가 애플리케이션 서버 권한으로 임의 코드를 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2026-149566",
           "title": "인증된 명령 삽입 취약점으로, 네트워크 접근과 관리자 권한이 있는 공격자가 vCenter에서 임의 명령을 실행할 수 있습니다",
           "score": 58,
@@ -226,8 +229,11 @@
             "injection"
           ],
           "summary_what": "인증된 명령 삽입 취약점으로, 네트워크 접근과 관리자 권한이 있는 공격자가 vCenter에서 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "9.0.2.0400",
+            "9.1.2.0100"
+          ],
+          "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
         },
         {
           "id": "CVE-2026-52728",
@@ -739,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 230,
-      "count_30d": 1588,
+      "count_7d": 232,
+      "count_30d": 1590,
       "kev_count": 330,
       "top": [
         {
@@ -928,8 +934,11 @@
             "injection"
           ],
           "summary_what": "인증된 명령 삽입 취약점으로, 네트워크 접근과 관리자 권한이 있는 공격자가 vCenter에서 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "9.0.2.0400",
+            "9.1.2.0100"
+          ],
+          "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
         },
         {
           "id": "CVE-2026-52728",
@@ -1488,8 +1497,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 276,
-      "count_30d": 2189,
+      "count_7d": 278,
+      "count_30d": 2191,
       "kev_count": 36,
       "top": [
         {
@@ -2190,8 +2199,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 702,
-      "count_30d": 4791,
+      "count_7d": 721,
+      "count_30d": 4810,
       "kev_count": 297,
       "top": [
         {
@@ -2270,6 +2279,77 @@
           "patch_url": "https://github.com/vercel/next.js/commit/52a078da3884efe6501613c7834a3d02a91676d2"
         },
         {
+          "id": "CVE-2026-107101",
+          "title": "호스트 헤더 인젝션을 통한 인증 우회 취약점으로, 공격자가 보호된 정보를 얻을 수 있습니다",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 10.0,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-15T05:18:33.38+09:00",
+          "poc_count": 0,
+          "epss": 0.0081,
+          "epss_percentile": 0.58,
+          "cvss": 10.0,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Endpoint Security Hx Server",
+          "product_family": null,
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "호스트 헤더 인젝션을 통한 인증 우회 취약점으로, 공격자가 보호된 정보를 얻을 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-94182",
+          "title": "PaperCut NG/MF의 XML-RPC 시스템에 약한 인증 취약점이 있어, 공격자가 유효한 토큰을 얻어 제한된 기능을 악용할 수 있습니다",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-10T14:20:13.563+09:00",
+          "poc_count": 0,
+          "epss": 0.0076,
+          "epss_percentile": 0.57,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "PaperCut NG·MF",
+          "product_family": "server",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "PaperCut NG/MF의 XML-RPC 시스템에 약한 인증 취약점이 있어, 공격자가 유효한 토큰을 얻어 제한된 기능을 악용할 수 있습니다.",
+          "fix_versions": [
+            "25.0.14",
+            "26.0.7"
+          ],
+          "patch_url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+        },
+        {
           "id": "CVE-2026-123903",
           "title": "VMware Directory Service의 인증 우회 취약점으로 공격자가 인증을 우회할 수 있으며, 심각도는 CVSSv3 최고 9.8입니다",
           "score": 60,
@@ -2307,40 +2387,6 @@
           "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
         },
         {
-          "id": "CVE-2026-94182",
-          "title": "PaperCut NG/MF의 XML-RPC 시스템에 약한 인증 취약점이 있어, 공격자가 유효한 토큰을 얻어 제한된 기능을 악용할 수 있습니다",
-          "score": 60,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": 0.0
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2027-01-02",
-          "kev_added_at": "2026-12-30",
-          "published_at": "2026-12-10T14:20:13.563+09:00",
-          "poc_count": 0,
-          "epss": 0.0076,
-          "epss_percentile": 0.57,
-          "cvss": 9.3,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": "PaperCut NG/MF",
-          "product_family": null,
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "PaperCut NG/MF의 XML-RPC 시스템에 약한 인증 취약점이 있어, 공격자가 유효한 토큰을 얻어 제한된 기능을 악용할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
           "id": "CVE-2026-107105",
           "title": "인증되지 않은 원격 공격자가 권한 통제를 우회해 보안 콘텐츠 업데이트 디렉터리에 임의 파일을 제한 없이 업로드할 수 있습니다",
           "score": 59,
@@ -2350,7 +2396,7 @@
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.2,
+            "cvss": 9.1,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -2362,49 +2408,15 @@
           "poc_count": 0,
           "epss": 0.0080,
           "epss_percentile": 0.58,
-          "cvss": 9.2,
-          "cvss_version": "4.0",
+          "cvss": 9.1,
+          "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "Trellix HX Console",
+          "primary_product": "Endpoint Security Hx Server",
           "product_family": null,
           "attack_types": [
             "auth"
           ],
           "summary_what": "인증되지 않은 원격 공격자가 권한 통제를 우회해 보안 콘텐츠 업데이트 디렉터리에 임의 파일을 제한 없이 업로드할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-107101",
-          "title": "호스트 헤더 인젝션을 통한 인증 우회 취약점으로, 공격자가 보호된 정보를 얻을 수 있습니다",
-          "score": 59,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.2,
-            "decay": 0.0
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2027-01-02",
-          "kev_added_at": "2026-12-30",
-          "published_at": "2026-12-15T05:18:33.38+09:00",
-          "poc_count": 0,
-          "epss": 0.0081,
-          "epss_percentile": 0.58,
-          "cvss": 9.2,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": "Trellix HX Console",
-          "product_family": null,
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "호스트 헤더 인젝션을 통한 인증 우회 취약점으로, 공격자가 보호된 정보를 얻을 수 있습니다.",
           "fix_versions": [],
           "patch_url": null
         },
@@ -2923,8 +2935,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 80,
-      "count_30d": 842,
+      "count_7d": 84,
+      "count_30d": 846,
       "kev_count": 29,
       "top": [
         {
@@ -3528,6 +3540,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-160276",
+          "title": "Mojo::UserAgent versions before 9.56 for Perl send cookies for HTTPS sites to…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T10:18:07.523+09:00",
+          "poc_count": 0,
+          "epss": 0.0018,
+          "epss_percentile": 0.07,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "info"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-161188",
           "title": "Nginx UI is a web user interface for the Nginx web server",
           "score": 8,
@@ -3595,48 +3641,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-94237",
-          "title": "The Square Gateway for GiveWP by WPExperts WordPress plugin before 1.3.3 does…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-28T15:18:24.68+09:00",
-          "poc_count": 0,
-          "epss": 0.0046,
-          "epss_percentile": 0.41,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "info"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 140,
-      "count_30d": 3121,
+      "count_7d": 151,
+      "count_30d": 3132,
       "kev_count": 469,
       "top": [
         {
@@ -4376,8 +4388,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 224,
-      "count_30d": 1405,
+      "count_7d": 229,
+      "count_30d": 1410,
       "kev_count": 14,
       "top": [
         {
@@ -4418,6 +4430,40 @@
           "patch_url": "http://kb.juniper.net/InfoCenter/index?page=content&id=JSA10718"
         },
         {
+          "id": "CVE-2026-160443",
+          "title": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T10:18:12.783+09:00",
+          "poc_count": 0,
+          "epss": 0.0031,
+          "epss_percentile": 0.25,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-161321",
           "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution…",
           "score": 9,
@@ -4441,6 +4487,108 @@
           "epss_percentile": 0.68,
           "cvss": 9.2,
           "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-160427",
+          "title": "Mojo::UserAgent::CookieJar versions before 9.56 for Perl store an unlimited…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T10:18:10.733+09:00",
+          "poc_count": 0,
+          "epss": 0.0033,
+          "epss_percentile": 0.27,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-160334",
+          "title": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T10:18:09.64+09:00",
+          "poc_count": 0,
+          "epss": 0.0027,
+          "epss_percentile": 0.20,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-160288",
+          "title": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via many…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T10:18:08.347+09:00",
+          "poc_count": 0,
+          "epss": 0.0027,
+          "epss_percentile": 0.20,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
           "severity": "CRITICAL",
           "primary_product": null,
           "product_family": null,
@@ -4511,6 +4659,74 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-162629",
+          "title": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-31T03:19:39.317+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.7,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-160279",
+          "title": "Mojo::DOM versions before 9.56 for Perl allow CPU exhaustion via long runs of…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-30T10:18:07.75+09:00",
+          "poc_count": 0,
+          "epss": 0.0027,
+          "epss_percentile": 0.20,
+          "cvss": 8.6,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": null,
           "attack_types": [
@@ -4860,218 +5076,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-116373",
-          "title": "A remote attacker who can connect to spamd can cause a denial of service in…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -2.6
-          },
-          "why_now": "CVSS 10.0, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-18T01:18:14.67+09:00",
-          "poc_count": 0,
-          "epss": 0.010,
-          "epss_percentile": 0.64,
-          "cvss": 10.0,
-          "cvss_version": "4.0",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-155560",
-          "title": "Template::VMethods versions before 3.107 for Perl allow CPU exhaustion via a…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-29T07:19:23.89+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.73,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-162450",
-          "title": "Pterodactyl Wings before 1.13.4 contains an uncontrolled resource consumption…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.0,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.7,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-30T21:19:33.3+09:00",
-          "poc_count": 0,
-          "epss": null,
-          "epss_percentile": null,
-          "cvss": 7.7,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-161361",
-          "title": "getID3 before 1.9.29 contains an allocation of resources without limits…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-29T11:25:35.473+09:00",
-          "poc_count": 0,
-          "epss": 0.012,
-          "epss_percentile": 0.70,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-162252",
-          "title": "ws is an open source WebSocket client and server for Node.js",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-30T07:19:38.763+09:00",
-          "poc_count": 0,
-          "epss": 0.0068,
-          "epss_percentile": 0.54,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-160794",
-          "title": "NUglify before 1.24.2 contains an uncontrolled recursion vulnerability in the…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-30T04:25:46.437+09:00",
-          "poc_count": 0,
-          "epss": 0.0074,
-          "epss_percentile": 0.56,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 124,
-      "count_30d": 958,
+      "count_7d": 125,
+      "count_30d": 959,
       "kev_count": 170,
       "top": [
         {
@@ -5153,14 +5165,14 @@
         {
           "id": "CVE-2026-160618",
           "title": "PaperCut MF does not adequately validate the destination folder supplied with…",
-          "score": 56,
+          "score": 55,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 5.9,
+            "cvss": 4.9,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -5172,8 +5184,8 @@
           "poc_count": 0,
           "epss": 0.0061,
           "epss_percentile": 0.50,
-          "cvss": 5.9,
-          "cvss_version": "4.0",
+          "cvss": 4.9,
+          "cvss_version": "3.1",
           "severity": "MEDIUM",
           "primary_product": "PaperCut NG·MF",
           "product_family": "server",
@@ -5181,8 +5193,11 @@
             "path"
           ],
           "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "25.0.15",
+            "26.0.8"
+          ],
+          "patch_url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
         },
         {
           "id": "CVE-2026-146868",
@@ -5789,8 +5804,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 93,
-      "count_30d": 762,
+      "count_7d": 94,
+      "count_30d": 763,
       "kev_count": 38,
       "top": [
         {
@@ -5803,7 +5818,7 @@
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 10.0,
+            "cvss": 9.8,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -5815,10 +5830,10 @@
           "poc_count": 0,
           "epss": 0.0068,
           "epss_percentile": 0.54,
-          "cvss": 10.0,
-          "cvss_version": "4.0",
+          "cvss": 9.8,
+          "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "Trellix HX Console",
+          "primary_product": "Endpoint Security Hx Server",
           "product_family": null,
           "attack_types": [
             "request_forgery"
@@ -6493,8 +6508,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 451,
-      "count_30d": 2705,
+      "count_7d": 457,
+      "count_30d": 2711,
       "kev_count": 248,
       "top": [
         {
@@ -6543,7 +6558,7 @@
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 7.1,
+            "cvss": 6.5,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -6555,17 +6570,20 @@
           "poc_count": 0,
           "epss": 0.0054,
           "epss_percentile": 0.46,
-          "cvss": 7.1,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": "PaperCut NG/MF",
-          "product_family": null,
+          "cvss": 6.5,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": "PaperCut NG·MF",
+          "product_family": "server",
           "attack_types": [
             "other"
           ],
           "summary_what": "PaperCut MF/NG의 외부 API에서 권한 검사가 충분하지 않아, 인증된 비권한 공격자가 API에 네트워크로 접근해 제한된 설정과 연동 설정을 변경하거나 보안 통제를 제거할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "25.0.15",
+            "26.0.8"
+          ],
+          "patch_url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
         },
         {
           "id": "CVE-2026-105519",
@@ -7961,7 +7979,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 0,
-      "count_30d": 774,
+      "count_30d": 779,
       "kev_count": 113,
       "top": [
         {
@@ -10169,21 +10187,132 @@
     {
       "key": "server",
       "label": "서버·DB·미들웨어",
-      "count_7d": 1,
-      "count_30d": 107,
-      "kev_count": 173,
+      "count_7d": 3,
+      "count_30d": 110,
+      "kev_count": 176,
       "top": [
         {
-          "id": "CVE-2026-160618",
-          "title": "PaperCut MF does not adequately validate the destination folder supplied with…",
-          "score": 56,
+          "id": "CVE-2026-160619",
+          "title": "일부 상황에서 신뢰할 수 없는 데이터를 역직렬화해, 네트워크 접근과 민감한 위치에 조작된 파일을 쓸 수 있는 비인증 공격자가 애플리케이션 서버…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-29T09:18:45.793+09:00",
+          "poc_count": 0,
+          "epss": 0.015,
+          "epss_percentile": 0.75,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "PaperCut NG·MF",
+          "product_family": "server",
+          "attack_types": [
+            "rce"
+          ],
+          "summary_what": "일부 상황에서 신뢰할 수 없는 데이터를 역직렬화해, 네트워크 접근과 민감한 위치에 조작된 파일을 쓸 수 있는 비인증 공격자가 애플리케이션 서버 권한으로 임의 코드를 실행할 수 있습니다.",
+          "fix_versions": [
+            "25.0.15",
+            "26.0.8"
+          ],
+          "patch_url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        },
+        {
+          "id": "CVE-2026-94182",
+          "title": "PaperCut NG/MF의 XML-RPC 시스템에 약한 인증 취약점이 있어, 공격자가 유효한 토큰을 얻어 제한된 기능을 악용할 수 있습니다",
+          "score": 60,
           "score_breakdown": {
             "kev": 50.0,
             "ransomware": 0.0,
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 5.9,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-10T14:20:13.563+09:00",
+          "poc_count": 0,
+          "epss": 0.0076,
+          "epss_percentile": 0.57,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "PaperCut NG·MF",
+          "product_family": "server",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "PaperCut NG/MF의 XML-RPC 시스템에 약한 인증 취약점이 있어, 공격자가 유효한 토큰을 얻어 제한된 기능을 악용할 수 있습니다.",
+          "fix_versions": [
+            "25.0.14",
+            "26.0.7"
+          ],
+          "patch_url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+        },
+        {
+          "id": "CVE-2026-160616",
+          "title": "PaperCut MF/NG의 외부 API에서 권한 검사가 충분하지 않아, 인증된 비권한 공격자가 API에 네트워크로 접근해 제한된 설정과 연동…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 6.5,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-13",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-29T09:18:45.43+09:00",
+          "poc_count": 0,
+          "epss": 0.0054,
+          "epss_percentile": 0.46,
+          "cvss": 6.5,
+          "cvss_version": "3.1",
+          "severity": "MEDIUM",
+          "primary_product": "PaperCut NG·MF",
+          "product_family": "server",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": "PaperCut MF/NG의 외부 API에서 권한 검사가 충분하지 않아, 인증된 비권한 공격자가 API에 네트워크로 접근해 제한된 설정과 연동 설정을 변경하거나 보안 통제를 제거할 수 있습니다.",
+          "fix_versions": [
+            "25.0.15",
+            "26.0.8"
+          ],
+          "patch_url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        },
+        {
+          "id": "CVE-2026-160618",
+          "title": "PaperCut MF does not adequately validate the destination folder supplied with…",
+          "score": 55,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 4.9,
             "decay": 0.0
           },
           "why_now": "CISA 악용 목록 등재",
@@ -10195,8 +10324,8 @@
           "poc_count": 0,
           "epss": 0.0061,
           "epss_percentile": 0.50,
-          "cvss": 5.9,
-          "cvss_version": "4.0",
+          "cvss": 4.9,
+          "cvss_version": "3.1",
           "severity": "MEDIUM",
           "primary_product": "PaperCut NG·MF",
           "product_family": "server",
@@ -10204,8 +10333,11 @@
             "path"
           ],
           "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "25.0.15",
+            "26.0.8"
+          ],
+          "patch_url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
         },
         {
           "id": "CVE-2023-45648",
@@ -10784,113 +10916,6 @@
             "1.43.3.10861"
           ],
           "patch_url": "https://forums.plex.tv/t/plex-media-server/30447/711"
-        },
-        {
-          "id": "CVE-2026-96655",
-          "title": "Plex Media Server before 1.43.3.10861 allows an authenticated user to request…",
-          "score": 12,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 5.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 4.3,
-            "decay": -48.1
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-03",
-          "kev_added_at": "2026-10-20",
-          "published_at": "2026-09-24T02:17:23.677+09:00",
-          "poc_count": 0,
-          "epss": 0.18,
-          "epss_percentile": 0.97,
-          "cvss": 4.3,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "Plex Media Server",
-          "product_family": "server",
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "1.43.3.10861"
-          ],
-          "patch_url": "https://forums.plex.tv/t/plex-media-server/30447/711"
-        },
-        {
-          "id": "CVE-2026-102489",
-          "title": "Zammad versions 6.3.0 to 6.5.4 are vulnerable a session hijack vulnerability…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 16.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -66.7
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-05",
-          "kev_added_at": "2026-10-02",
-          "published_at": "2026-10-01T02:16:40.55+09:00",
-          "poc_count": 0,
-          "epss": 0.56,
-          "epss_percentile": 0.991,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Zammad",
-          "product_family": "server",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": "https://community.zammad.org/t/take-care-local-privilege-escalation-cve-2026-102490-is-reported-as-being-actively-exploited/21297/2"
-        },
-        {
-          "id": "CVE-2026-5430",
-          "title": "The JWT authentication mechanism accepts tokens signed with algorithms other…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 23.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -74.2
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-27",
-          "kev_added_at": "2026-09-24",
-          "published_at": "2026-08-06T17:16:33.24+09:00",
-          "poc_count": 0,
-          "epss": 0.77,
-          "epss_percentile": 0.996,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "WSO2 API Control Plane",
-          "product_family": "server",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "4.5.0.58",
-            "4.6.0.22"
-          ],
-          "patch_url": "https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2026/WSO2-2026-5328/"
         }
       ]
     },
@@ -11738,8 +11763,11 @@
             "injection"
           ],
           "summary_what": "인증된 명령 삽입 취약점으로, 네트워크 접근과 관리자 권한이 있는 공격자가 vCenter에서 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "9.0.2.0400",
+            "9.1.2.0100"
+          ],
+          "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
         },
         {
           "id": "CVE-2026-123890",
@@ -13083,7 +13111,7 @@
       "key": "mobile",
       "label": "모바일",
       "count_7d": 0,
-      "count_30d": 169,
+      "count_30d": 172,
       "kev_count": 102,
       "top": [
         {
