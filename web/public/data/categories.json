@@ -3,9 +3,9 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 198,
-      "count_30d": 1185,
-      "kev_count": 345,
+      "count_7d": 168,
+      "count_30d": 1158,
+      "kev_count": 347,
       "top": [
         {
           "id": "CVE-2026-125615",
@@ -159,6 +159,75 @@
             "9.3.3"
           ],
           "patch_url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+        },
+        {
+          "id": "CVE-2026-160619",
+          "title": "일부 상황에서 신뢰할 수 없는 데이터를 역직렬화해, 네트워크 접근과 민감한 위치에 조작된 파일을 쓸 수 있는 비인증 공격자가 애플리케이션 서버…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-29T09:18:45.793+09:00",
+          "poc_count": 0,
+          "epss": 0.015,
+          "epss_percentile": 0.75,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "MF",
+          "product_family": null,
+          "attack_types": [
+            "rce"
+          ],
+          "summary_what": "일부 상황에서 신뢰할 수 없는 데이터를 역직렬화해, 네트워크 접근과 민감한 위치에 조작된 파일을 쓸 수 있는 비인증 공격자가 애플리케이션 서버 권한으로 임의 코드를 실행할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-149566",
+          "title": "인증된 명령 삽입 취약점으로, 네트워크 접근과 관리자 권한이 있는 공격자가 vCenter에서 임의 명령을 실행할 수 있습니다",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-18T02:20:29.443+09:00",
+          "poc_count": 0,
+          "epss": 0.013,
+          "epss_percentile": 0.71,
+          "cvss": 7.2,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "VMware vCenter Server",
+          "product_family": "cloud",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "인증된 명령 삽입 취약점으로, 네트워크 접근과 관리자 권한이 있는 공격자가 vCenter에서 임의 명령을 실행할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-52728",
@@ -664,90 +733,15 @@
           "summary_what": "신뢰할 수 없는 데이터 역직렬화 취약점으로 원격 비인증 공격자가 객체 주입을 통해 코드를 실행할 수 있습니다.",
           "fix_versions": [],
           "patch_url": "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md"
-        },
-        {
-          "id": "CVE-2026-90817",
-          "title": "인증되지 않은 공격자가 공개 설문 경로와 가져오기 처리 과정의 취약점을 악용해 REDCap 서버에서 임의 코드를 원격 실행할 수 있습니다",
-          "score": 29,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 15.8,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -46.9
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-21",
-          "kev_added_at": "2026-11-18",
-          "published_at": "2026-09-20T22:17:44.973+09:00",
-          "poc_count": 0,
-          "epss": 0.53,
-          "epss_percentile": 0.991,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Redcap",
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection",
-            "path"
-          ],
-          "summary_what": "인증되지 않은 공격자가 공개 설문 경로와 가져오기 처리 과정의 취약점을 악용해 REDCap 서버에서 임의 코드를 원격 실행할 수 있습니다.",
-          "fix_versions": [
-            "16.0.49",
-            "17.3.10",
-            "17.4.4"
-          ],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-133323",
-          "title": "Mitel MiCollab의 AWV 구성 요소에서 매개변수 검증이 부족해 비인증 공격자가 블라인드 명령 주입을 수행하고 시스템 권한으로 임의…",
-          "score": 29,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 4.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -35.5
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-28",
-          "kev_added_at": "2026-11-25",
-          "published_at": "2026-11-20T02:18:52.88+09:00",
-          "poc_count": 0,
-          "epss": 0.14,
-          "epss_percentile": 0.96,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Micollab",
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "Mitel MiCollab의 AWV 구성 요소에서 매개변수 검증이 부족해 비인증 공격자가 블라인드 명령 주입을 수행하고 시스템 권한으로 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
         }
       ]
     },
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 272,
-      "count_30d": 1647,
-      "kev_count": 329,
+      "count_7d": 218,
+      "count_30d": 1576,
+      "kev_count": 330,
       "top": [
         {
           "id": "CVE-2026-125615",
@@ -901,6 +895,41 @@
             "9.3.3"
           ],
           "patch_url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+        },
+        {
+          "id": "CVE-2026-149566",
+          "title": "인증된 명령 삽입 취약점으로, 네트워크 접근과 관리자 권한이 있는 공격자가 vCenter에서 임의 명령을 실행할 수 있습니다",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-18T02:20:29.443+09:00",
+          "poc_count": 0,
+          "epss": 0.013,
+          "epss_percentile": 0.71,
+          "cvss": 7.2,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "VMware vCenter Server",
+          "product_family": "cloud",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "인증된 명령 삽입 취약점으로, 네트워크 접근과 관리자 권한이 있는 공격자가 vCenter에서 임의 명령을 실행할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-52728",
@@ -1453,49 +1482,14 @@
             "17.4.4"
           ],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-133323",
-          "title": "Mitel MiCollab의 AWV 구성 요소에서 매개변수 검증이 부족해 비인증 공격자가 블라인드 명령 주입을 수행하고 시스템 권한으로 임의…",
-          "score": 29,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 4.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -35.5
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-28",
-          "kev_added_at": "2026-11-25",
-          "published_at": "2026-11-20T02:18:52.88+09:00",
-          "poc_count": 0,
-          "epss": 0.14,
-          "epss_percentile": 0.96,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Micollab",
-          "product_family": null,
-          "attack_types": [
-            "rce",
-            "injection"
-          ],
-          "summary_what": "Mitel MiCollab의 AWV 구성 요소에서 매개변수 검증이 부족해 비인증 공격자가 블라인드 명령 주입을 수행하고 시스템 권한으로 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
         }
       ]
     },
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 328,
-      "count_30d": 2206,
+      "count_7d": 272,
+      "count_30d": 2185,
       "kev_count": 36,
       "top": [
         {
@@ -2196,9 +2190,9 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 844,
-      "count_30d": 4875,
-      "kev_count": 294,
+      "count_7d": 684,
+      "count_30d": 4773,
+      "kev_count": 297,
       "top": [
         {
           "id": "CVE-2022-0342",
@@ -2311,6 +2305,108 @@
             "9.1.2.0"
           ],
           "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+        },
+        {
+          "id": "CVE-2026-94182",
+          "title": "PaperCut NG/MF의 XML-RPC 시스템에 약한 인증 취약점이 있어, 공격자가 유효한 토큰을 얻어 제한된 기능을 악용할 수 있습니다",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.3,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-10T14:20:13.563+09:00",
+          "poc_count": 0,
+          "epss": 0.0076,
+          "epss_percentile": 0.57,
+          "cvss": 9.3,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "PaperCut NG/MF",
+          "product_family": null,
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "PaperCut NG/MF의 XML-RPC 시스템에 약한 인증 취약점이 있어, 공격자가 유효한 토큰을 얻어 제한된 기능을 악용할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-107105",
+          "title": "인증되지 않은 원격 공격자가 권한 통제를 우회해 보안 콘텐츠 업데이트 디렉터리에 임의 파일을 제한 없이 업로드할 수 있습니다",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-15T05:18:33.527+09:00",
+          "poc_count": 0,
+          "epss": 0.0080,
+          "epss_percentile": 0.58,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "Trellix HX Console",
+          "product_family": null,
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "인증되지 않은 원격 공격자가 권한 통제를 우회해 보안 콘텐츠 업데이트 디렉터리에 임의 파일을 제한 없이 업로드할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-107101",
+          "title": "호스트 헤더 인젝션을 통한 인증 우회 취약점으로, 공격자가 보호된 정보를 얻을 수 있습니다",
+          "score": 59,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-15T05:18:33.38+09:00",
+          "poc_count": 0,
+          "epss": 0.0081,
+          "epss_percentile": 0.58,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "Trellix HX Console",
+          "product_family": null,
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "호스트 헤더 인젝션을 통한 인증 우회 취약점으로, 공격자가 보호된 정보를 얻을 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2024-37152",
@@ -2821,124 +2917,14 @@
           "summary_what": "iControl REST 취약점으로, Manager 이상 권한을 가진 인증된 공격자가 설정 객체를 만들어 임의 명령을 실행할 수 있습니다.",
           "fix_versions": [],
           "patch_url": "https://my.f5.com/manage/s/article/K000160916"
-        },
-        {
-          "id": "CVE-2026-132165",
-          "title": "Drupal core의 중요 기능에 인증이 누락되고 접근 제어 보안 수준이 잘못 설정되어, 공격자가 해당 기능을 악용할 수 있습니다",
-          "score": 40,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 28.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -47.9
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-27",
-          "kev_added_at": "2026-11-24",
-          "published_at": "2026-11-26T10:17:10.29+09:00",
-          "poc_count": 0,
-          "epss": 0.94,
-          "epss_percentile": 0.999,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Drupal",
-          "product_family": "web_cms",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "Drupal core의 중요 기능에 인증이 누락되고 접근 제어 보안 수준이 잘못 설정되어, 공격자가 해당 기능을 악용할 수 있습니다.",
-          "fix_versions": [
-            "10.6.22",
-            "11.3.22",
-            "11.4.13"
-          ],
-          "patch_url": "https://www.drupal.org/sa-core-2026-017"
-        },
-        {
-          "id": "CVE-2026-147577",
-          "title": "부적절한 인증 취약점으로 인증되지 않은 공격자가 조작된 HTTP 또는 HTTPS 요청을 보내 허가되지 않은 코드나 명령을 실행할 수 있습니다",
-          "score": 40,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 3.7,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -23.5
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-12-13",
-          "kev_added_at": "2026-12-10",
-          "published_at": "2026-12-10T07:17:53.057+09:00",
-          "poc_count": 0,
-          "epss": 0.12,
-          "epss_percentile": 0.96,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Fortianalyzer",
-          "product_family": null,
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "부적절한 인증 취약점으로 인증되지 않은 공격자가 조작된 HTTP 또는 HTTPS 요청을 보내 허가되지 않은 코드나 명령을 실행할 수 있습니다.",
-          "fix_versions": [
-            "8.0.3"
-          ],
-          "patch_url": "https://fortiguard.fortinet.com/psirt/#9222"
-        },
-        {
-          "id": "CVE-2026-0342",
-          "title": "SAML 인증의 부적절한 검증 취약점으로 인증되지 않은 공격자가 서비스 거부를 일으키거나 방화벽에서 내부 서비스로 무단 요청을 보낼 수…",
-          "score": 37,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 1.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -21.8
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-12-24",
-          "kev_added_at": "2026-12-10",
-          "published_at": "2026-12-10T08:17:06.5+09:00",
-          "poc_count": 0,
-          "epss": 0.051,
-          "epss_percentile": 0.92,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Palo Alto PAN-OS",
-          "product_family": "network",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "SAML 인증의 부적절한 검증 취약점으로 인증되지 않은 공격자가 서비스 거부를 일으키거나 방화벽에서 내부 서비스로 무단 요청을 보낼 수 있으며, 반복 공격 시 방화벽이 재부팅되어 유지보수 모드에 진입할 수 있습니다.",
-          "fix_versions": [
-            "10.2.7"
-          ],
-          "patch_url": "https://security.paloaltonetworks.com/CVE-2026-0342"
         }
       ]
     },
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 89,
-      "count_30d": 861,
+      "count_7d": 76,
+      "count_30d": 838,
       "kev_count": 29,
       "top": [
         {
@@ -3649,8 +3635,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 186,
-      "count_30d": 3141,
+      "count_7d": 135,
+      "count_30d": 3116,
       "kev_count": 469,
       "top": [
         {
@@ -4284,6 +4270,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-162177",
+          "title": "A vulnerability was detected in Mercury MNVR816 3.0.1.0.6",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-31T00:18:10.977+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-155555",
           "title": "Template::Stash::XS versions before 3.107 for Perl read freed memory when a…",
           "score": 10,
@@ -4350,48 +4370,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-151086",
-          "title": "Heap-based buffer overflow vulnerability in Apache Perl",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-28T22:18:08.37+09:00",
-          "poc_count": 0,
-          "epss": 0.0085,
-          "epss_percentile": 0.60,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 273,
-      "count_30d": 1442,
+      "count_7d": 220,
+      "count_30d": 1401,
       "kev_count": 14,
       "top": [
         {
@@ -5084,9 +5070,9 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 151,
-      "count_30d": 979,
-      "kev_count": 169,
+      "count_7d": 120,
+      "count_30d": 954,
+      "kev_count": 170,
       "top": [
         {
           "id": "CVE-2026-161211",
@@ -5163,6 +5149,40 @@
             "8.0.6"
           ],
           "patch_url": "https://fortiguard.fortinet.com/psirt/#7607"
+        },
+        {
+          "id": "CVE-2026-160618",
+          "title": "PaperCut MF does not adequately validate the destination folder supplied with…",
+          "score": 56,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 5.9,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-13",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-29T09:18:45.673+09:00",
+          "poc_count": 0,
+          "epss": 0.0061,
+          "epss_percentile": 0.50,
+          "cvss": 5.9,
+          "cvss_version": "4.0",
+          "severity": "MEDIUM",
+          "primary_product": "PaperCut NG·MF",
+          "product_family": "server",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-146868",
@@ -5763,50 +5783,50 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-162355",
-          "title": "A malicious actor with access to the network and low privileges could exploit…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.6,
-            "decay": 0.0
-          },
-          "why_now": "CVSS 9.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-30T18:18:21.523+09:00",
-          "poc_count": 0,
-          "epss": 0.0052,
-          "epss_percentile": 0.45,
-          "cvss": 9.6,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 129,
-      "count_30d": 772,
-      "kev_count": 37,
+      "count_7d": 93,
+      "count_30d": 762,
+      "kev_count": 38,
       "top": [
+        {
+          "id": "CVE-2026-13403",
+          "title": "인증되지 않은 사용자가 임의의 코드 쿼리 매개변수를 이용해 PDF 생성 엔드포인트에 접근하면 서버 측 요청 위조와 임의 명령 실행이 발생할 수…",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 10.0,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-15T05:18:34.073+09:00",
+          "poc_count": 0,
+          "epss": 0.0068,
+          "epss_percentile": 0.54,
+          "cvss": 10.0,
+          "cvss_version": "4.0",
+          "severity": "CRITICAL",
+          "primary_product": "Trellix HX Console",
+          "product_family": null,
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": "인증되지 않은 사용자가 임의의 코드 쿼리 매개변수를 이용해 PDF 생성 엔드포인트에 접근하면 서버 측 요청 위조와 임의 명령 실행이 발생할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
+        },
         {
           "id": "CVE-2026-155261",
           "title": "Rocket Terminal Emulator Web Edition (RTE Web) versions 10.1.4 and 10.2.0 allow…",
@@ -6467,50 +6487,15 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-160766",
-          "title": "XWiki Platform is a generic wiki platform",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.3,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-28T23:19:42.393+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.67,
-          "cvss": 8.3,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "injection",
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 510,
-      "count_30d": 2765,
-      "kev_count": 247,
+      "count_7d": 439,
+      "count_30d": 2693,
+      "kev_count": 248,
       "top": [
         {
           "id": "CVE-2020-15175",
@@ -6547,6 +6532,40 @@
             "9.5.2"
           ],
           "patch_url": "https://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65"
+        },
+        {
+          "id": "CVE-2026-160616",
+          "title": "PaperCut MF/NG의 외부 API에서 권한 검사가 충분하지 않아, 인증된 비권한 공격자가 API에 네트워크로 접근해 제한된 설정과 연동…",
+          "score": 57,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.1,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-13",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-29T09:18:45.43+09:00",
+          "poc_count": 0,
+          "epss": 0.0054,
+          "epss_percentile": 0.46,
+          "cvss": 7.1,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": "PaperCut NG/MF",
+          "product_family": null,
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": "PaperCut MF/NG의 외부 API에서 권한 검사가 충분하지 않아, 인증된 비권한 공격자가 API에 네트워크로 접근해 제한된 설정과 연동 설정을 변경하거나 보안 통제를 제거할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-105519",
@@ -7225,43 +7244,6 @@
             "7.1.4"
           ],
           "patch_url": "https://core.trac.wordpress.org/browser/tags/7.1.4/src/wp-admin/includes/class-wp-upgrader.php#L346"
-        },
-        {
-          "id": "CVE-2026-19868",
-          "title": "SonicOS SSLVPN 서비스의 인증 강제 취약점으로, 대체 인증 방식의 유효한 자격 증명을 가진 사용자가 SAML 인증 제어와 SAML…",
-          "score": 18,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 2.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -42.5
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-11-20",
-          "kev_added_at": "2026-11-06",
-          "published_at": "2026-11-07T04:17:48.437+09:00",
-          "poc_count": 0,
-          "epss": 0.086,
-          "epss_percentile": 0.95,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "Sonicos",
-          "product_family": null,
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": "SonicOS SSLVPN 서비스의 인증 강제 취약점으로, 대체 인증 방식의 유효한 자격 증명을 가진 사용자가 SAML 인증 제어와 SAML 적용 다중 인증을 우회할 수 있습니다.",
-          "fix_versions": [
-            "7.3.4-7015",
-            "8.2.2-8015"
-          ],
-          "patch_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014"
         }
       ]
     }
@@ -7270,8 +7252,8 @@
     {
       "key": "os",
       "label": "운영체제",
-      "count_7d": 307,
-      "count_30d": 3143,
+      "count_7d": 308,
+      "count_30d": 3144,
       "kev_count": 289,
       "top": [
         {
@@ -7526,6 +7508,230 @@
           "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96951"
         },
         {
+          "id": "CVE-2026-157840",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T21:19:22.647+09:00",
+          "poc_count": 0,
+          "epss": 0.0088,
+          "epss_percentile": 0.61,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "os",
+          "attack_types": [],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-157741",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nxdp: Size…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T21:19:10.943+09:00",
+          "poc_count": 0,
+          "epss": 0.0017,
+          "epss_percentile": 0.06,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "os",
+          "attack_types": [],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-157805",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nvdpa/mlx5…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T21:19:18.597+09:00",
+          "poc_count": 0,
+          "epss": 0.0029,
+          "epss_percentile": 0.22,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "os",
+          "attack_types": [],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-157839",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fix…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T21:19:22.53+09:00",
+          "poc_count": 0,
+          "epss": 0.0026,
+          "epss_percentile": 0.18,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "os",
+          "attack_types": [],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-157765",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T21:19:13.68+09:00",
+          "poc_count": 0,
+          "epss": 0.0016,
+          "epss_percentile": 0.05,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "os",
+          "attack_types": [],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-157755",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: s390…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T21:19:12.53+09:00",
+          "poc_count": 0,
+          "epss": 0.0016,
+          "epss_percentile": 0.05,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "os",
+          "attack_types": [],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-157721",
+          "title": "In the Linux kernel, the following vulnerability has been resolved…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": -0.1
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T21:19:08.057+09:00",
+          "poc_count": 0,
+          "epss": 0.0029,
+          "epss_percentile": 0.21,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "os",
+          "attack_types": [],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-146269",
           "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb…",
           "score": 8,
@@ -7558,28 +7764,28 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-146275",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb…",
+          "id": "CVE-2026-161637",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpiolib…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.2,
+            "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
+            "cvss": 8.4,
+            "decay": -0.1
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-22T23:19:33.497+09:00",
+          "published_at": "2026-12-30T01:20:07.383+09:00",
           "poc_count": 0,
-          "epss": 0.0051,
-          "epss_percentile": 0.44,
-          "cvss": 8.8,
+          "epss": 0.0027,
+          "epss_percentile": 0.20,
+          "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -7590,8 +7796,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-146327",
-          "title": "In the Linux kernel, the following vulnerability has been resolved…",
+          "id": "CVE-2026-161612",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nDrivers…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -7599,19 +7805,19 @@
             "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
+            "cvss": 8.4,
+            "decay": -0.1
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-22T23:19:39.943+09:00",
+          "published_at": "2026-12-29T21:19:33.37+09:00",
           "poc_count": 0,
-          "epss": 0.0042,
-          "epss_percentile": 0.37,
-          "cvss": 8.8,
+          "epss": 0.0033,
+          "epss_percentile": 0.27,
+          "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -7622,8 +7828,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-146267",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb…",
+          "id": "CVE-2026-161599",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -7631,19 +7837,19 @@
             "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
+            "cvss": 8.4,
+            "decay": -0.1
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-22T23:19:32.543+09:00",
+          "published_at": "2026-12-29T21:19:31.897+09:00",
           "poc_count": 0,
-          "epss": 0.0040,
-          "epss_percentile": 0.36,
-          "cvss": 8.8,
+          "epss": 0.0033,
+          "epss_percentile": 0.27,
+          "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -7654,8 +7860,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-146264",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb…",
+          "id": "CVE-2026-161597",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -7663,19 +7869,19 @@
             "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
+            "cvss": 8.4,
+            "decay": -0.1
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.4, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-22T23:19:32.24+09:00",
+          "published_at": "2026-12-29T21:19:31.683+09:00",
           "poc_count": 0,
-          "epss": 0.0036,
-          "epss_percentile": 0.31,
-          "cvss": 8.8,
+          "epss": 0.0033,
+          "epss_percentile": 0.27,
+          "cvss": 8.4,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -7686,8 +7892,8 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-146257",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb…",
+          "id": "CVE-2026-161656",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: make…",
           "score": 8,
           "score_breakdown": {
             "kev": 0.0,
@@ -7695,51 +7901,19 @@
             "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
+            "cvss": 8.1,
+            "decay": -0.1
           },
-          "why_now": "CVSS 8.8, 최근 공개",
+          "why_now": "CVSS 8.1, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-22T23:19:31.477+09:00",
-          "poc_count": 0,
-          "epss": 0.0036,
-          "epss_percentile": 0.31,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-146330",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvme-fc…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.4
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-22T23:19:40.29+09:00",
+          "published_at": "2026-12-30T01:20:09.727+09:00",
           "poc_count": 0,
           "epss": 0.0030,
-          "epss_percentile": 0.23,
-          "cvss": 8.8,
+          "epss_percentile": 0.24,
+          "cvss": 8.1,
           "cvss_version": "3.1",
           "severity": "HIGH",
           "primary_product": null,
@@ -7750,256 +7924,36 @@
           "patch_url": null
         },
         {
-          "id": "CVE-2026-146045",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvme…",
-          "score": 7,
+          "id": "CVE-2026-157713",
+          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nvlan…",
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 0.3,
+            "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -2.7
+            "cvss": 8.1,
+            "decay": -0.1
           },
-          "why_now": "CVSS 9.8, 최근 공개",
+          "why_now": "CVSS 8.1, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-17T01:19:18.61+09:00",
+          "published_at": "2026-12-29T21:19:07.15+09:00",
           "poc_count": 0,
-          "epss": 0.010,
-          "epss_percentile": 0.66,
-          "cvss": 9.8,
+          "epss": 0.0036,
+          "epss_percentile": 0.31,
+          "cvss": 8.1,
           "cvss_version": "3.1",
-          "severity": "CRITICAL",
+          "severity": "HIGH",
           "primary_product": null,
           "product_family": "os",
           "attack_types": [],
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-145393",
-          "title": "A validation issue was addressed with improved input sanitization",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -3.1
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:53.537+09:00",
-          "poc_count": 0,
-          "epss": 0.019,
-          "epss_percentile": 0.81,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "macOS",
-          "product_family": "os",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "15.8.4",
-            "26.7.4",
-            "27.3"
-          ],
-          "patch_url": "https://support.apple.com/en-us/150143"
-        },
-        {
-          "id": "CVE-2026-132473",
-          "title": "A path handling issue was addressed with improved validation",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.5,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -3.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:33.18+09:00",
-          "poc_count": 0,
-          "epss": 0.017,
-          "epss_percentile": 0.78,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "macOS",
-          "product_family": "os",
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "27.3"
-          ],
-          "patch_url": "https://support.apple.com/en-us/150143"
-        },
-        {
-          "id": "CVE-2026-146174",
-          "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nusbip…",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.4,
-            "decay": -2.6
-          },
-          "why_now": "CVSS 9.4, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-17T01:19:36.06+09:00",
-          "poc_count": 0,
-          "epss": 0.012,
-          "epss_percentile": 0.69,
-          "cvss": 9.4,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "os",
-          "attack_types": [],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-132533",
-          "title": "A stack overflow was addressed with improved input validation",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -3.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:37.23+09:00",
-          "poc_count": 0,
-          "epss": 0.012,
-          "epss_percentile": 0.68,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "macOS",
-          "product_family": "os",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "15.8.4",
-            "26.7.4",
-            "27.3"
-          ],
-          "patch_url": "https://support.apple.com/en-us/150143"
-        },
-        {
-          "id": "CVE-2026-145390",
-          "title": "An integer overflow was addressed with improved input validation",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -3.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:53.213+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.66,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "macOS",
-          "product_family": "os",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "15.8.4",
-            "26.7.4",
-            "27.3"
-          ],
-          "patch_url": "https://support.apple.com/en-us/150143"
-        },
-        {
-          "id": "CVE-2026-145389",
-          "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-          "score": 7,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -3.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:53.103+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.66,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "macOS",
-          "product_family": "os",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "15.8.4",
-            "26.7.4",
-            "27.3"
-          ],
-          "patch_url": "https://support.apple.com/en-us/150143"
         }
       ]
     },
@@ -9486,8 +9440,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 428,
-      "count_30d": 2538,
+      "count_7d": 391,
+      "count_30d": 2525,
       "kev_count": 27,
       "top": [
         {
@@ -10215,10 +10169,44 @@
     {
       "key": "server",
       "label": "서버·DB·미들웨어",
-      "count_7d": 0,
-      "count_30d": 106,
-      "kev_count": 172,
+      "count_7d": 1,
+      "count_30d": 107,
+      "kev_count": 173,
       "top": [
+        {
+          "id": "CVE-2026-160618",
+          "title": "PaperCut MF does not adequately validate the destination folder supplied with…",
+          "score": 56,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 5.9,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-13",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-29T09:18:45.673+09:00",
+          "poc_count": 0,
+          "epss": 0.0061,
+          "epss_percentile": 0.50,
+          "cvss": 5.9,
+          "cvss_version": "4.0",
+          "severity": "MEDIUM",
+          "primary_product": "PaperCut NG·MF",
+          "product_family": "server",
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
         {
           "id": "CVE-2023-45648",
           "title": "HTTP 트레일러 헤더의 부적절한 입력 검증으로 인해 리버스 프록시 뒤에서 요청 스머글링이 발생할 수 있습니다",
@@ -10903,42 +10891,6 @@
             "4.6.0.22"
           ],
           "patch_url": "https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2026/WSO2-2026-5328/"
-        },
-        {
-          "id": "CVE-2026-130196",
-          "title": "Deserialization of untrusted data in Microsoft Office SharePoint allows an…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 3.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -5.0
-          },
-          "why_now": "30일 내 악용 확률 상위 4%",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-09T03:21:40.003+09:00",
-          "poc_count": 0,
-          "epss": 0.11,
-          "epss_percentile": 0.96,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Microsoft SharePoint Server",
-          "product_family": "server",
-          "attack_types": [
-            "rce"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "16.0.20326.20440"
-          ],
-          "patch_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130196"
         }
       ]
     },
@@ -10946,7 +10898,7 @@
       "key": "dev",
       "label": "개발 라이브러리·도구",
       "count_7d": 0,
-      "count_30d": 51,
+      "count_30d": 50,
       "kev_count": 76,
       "top": [
         {
@@ -11714,8 +11666,8 @@
       "key": "cloud",
       "label": "클라우드·가상화",
       "count_7d": 0,
-      "count_30d": 0,
-      "kev_count": 20,
+      "count_30d": 1,
+      "kev_count": 21,
       "top": [
         {
           "id": "CVE-2026-123903",
@@ -11753,6 +11705,41 @@
             "9.1.2.0"
           ],
           "patch_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+        },
+        {
+          "id": "CVE-2026-149566",
+          "title": "인증된 명령 삽입 취약점으로, 네트워크 접근과 관리자 권한이 있는 공격자가 vCenter에서 임의 명령을 실행할 수 있습니다",
+          "score": 58,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.2,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-02",
+          "kev_added_at": "2026-12-30",
+          "published_at": "2026-12-18T02:20:29.443+09:00",
+          "poc_count": 0,
+          "epss": 0.013,
+          "epss_percentile": 0.71,
+          "cvss": 7.2,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "VMware vCenter Server",
+          "product_family": "cloud",
+          "attack_types": [
+            "rce",
+            "injection"
+          ],
+          "summary_what": "인증된 명령 삽입 취약점으로, 네트워크 접근과 관리자 권한이 있는 공격자가 vCenter에서 임의 명령을 실행할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-123890",
@@ -12386,42 +12373,6 @@
             "4.17.0"
           ],
           "patch_url": "https://xenbits.xenproject.org/xsa/advisory-472.html"
-        },
-        {
-          "id": "CVE-2025-27466",
-          "title": "[This CNA information record relates to multiple CVEs; the\ntext explains which…",
-          "score": 0,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -10.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2025-09-11T23:15:41.413+09:00",
-          "poc_count": 0,
-          "epss": 0.0056,
-          "epss_percentile": 0.47,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Xen",
-          "product_family": "cloud",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "4.17.0"
-          ],
-          "patch_url": "https://xenbits.xenproject.org/xsa/advisory-472.html"
         }
       ]
     },
@@ -12429,7 +12380,7 @@
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
       "count_7d": 12,
-      "count_30d": 158,
+      "count_30d": 157,
       "kev_count": 143,
       "top": [
         {
