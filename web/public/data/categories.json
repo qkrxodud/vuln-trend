@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 224,
-      "count_30d": 1188,
+      "count_7d": 227,
+      "count_30d": 1191,
       "kev_count": 347,
       "top": [
         {
@@ -745,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 268,
-      "count_30d": 1607,
+      "count_7d": 272,
+      "count_30d": 1611,
       "kev_count": 330,
       "top": [
         {
@@ -1497,8 +1497,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 329,
-      "count_30d": 2215,
+      "count_7d": 330,
+      "count_30d": 2216,
       "kev_count": 36,
       "top": [
         {
@@ -2199,8 +2199,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 784,
-      "count_30d": 4768,
+      "count_7d": 788,
+      "count_30d": 4772,
       "kev_count": 298,
       "top": [
         {
@@ -3648,8 +3648,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 151,
-      "count_30d": 3094,
+      "count_7d": 164,
+      "count_30d": 3107,
       "kev_count": 469,
       "top": [
         {
@@ -4389,8 +4389,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 249,
-      "count_30d": 1382,
+      "count_7d": 260,
+      "count_30d": 1393,
       "kev_count": 14,
       "top": [
         {
@@ -5805,8 +5805,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 106,
-      "count_30d": 742,
+      "count_7d": 107,
+      "count_30d": 743,
       "kev_count": 38,
       "top": [
         {
@@ -6301,6 +6301,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-109880",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in Elementor Elementor Website…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2027-01-01T05:19:11.69+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-159720",
           "title": "Cross-Site Request Forgery (CSRF) vulnerability in Cusmin Absolutely Glamorous…",
           "score": 9,
@@ -6469,48 +6503,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-161905",
-          "title": "XWiki Platform is a generic wiki platform",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.6,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.6, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-29T23:19:58.3+09:00",
-          "poc_count": 0,
-          "epss": 0.0038,
-          "epss_percentile": 0.33,
-          "cvss": 8.6,
-          "cvss_version": "4.0",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 474,
-      "count_30d": 2652,
+      "count_7d": 482,
+      "count_30d": 2660,
       "kev_count": 248,
       "top": [
         {
@@ -9459,8 +9459,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 429,
-      "count_30d": 2545,
+      "count_7d": 430,
+      "count_30d": 2546,
       "kev_count": 27,
       "top": [
         {
