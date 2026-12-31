@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 184,
-      "count_30d": 1174,
+      "count_7d": 188,
+      "count_30d": 1178,
       "kev_count": 347,
       "top": [
         {
@@ -745,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 240,
-      "count_30d": 1598,
+      "count_7d": 245,
+      "count_30d": 1603,
       "kev_count": 330,
       "top": [
         {
@@ -1497,8 +1497,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 285,
-      "count_30d": 2198,
+      "count_7d": 287,
+      "count_30d": 2200,
       "kev_count": 36,
       "top": [
         {
@@ -1719,6 +1719,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-162910",
+          "title": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-31T13:18:03.86+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.0,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-141967",
           "title": "Joomla Extension - fabrikar.com - Reflected XSS via unescaped request parameter…",
           "score": 9,
@@ -1774,6 +1808,40 @@
           "poc_count": 0,
           "epss": 0.0056,
           "epss_percentile": 0.47,
+          "cvss": 8.7,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-52352",
+          "title": "Casdoor before 3.128.0 serves files uploaded through POST /api/upload-resource…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.7,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.7, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-31T13:18:04.99+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
           "cvss": 8.7,
           "cvss_version": "3.1",
           "severity": "HIGH",
@@ -2125,82 +2193,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-159444",
-          "title": "Platypush before 1.4.2 contains a stored cross-site scripting vulnerability…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-24T23:19:41.333+09:00",
-          "poc_count": 0,
-          "epss": 0.0084,
-          "epss_percentile": 0.59,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-159700",
-          "title": "TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.7,
-            "decay": -0.9
-          },
-          "why_now": "CVSS 8.7, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-25T20:18:03.483+09:00",
-          "poc_count": 0,
-          "epss": 0.0033,
-          "epss_percentile": 0.27,
-          "cvss": 8.7,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 768,
-      "count_30d": 4857,
+      "count_7d": 769,
+      "count_30d": 4858,
       "kev_count": 297,
       "top": [
         {
@@ -2935,8 +2935,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 90,
-      "count_30d": 852,
+      "count_7d": 91,
+      "count_30d": 853,
       "kev_count": 29,
       "top": [
         {
@@ -3646,8 +3646,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 162,
-      "count_30d": 3143,
+      "count_7d": 165,
+      "count_30d": 3146,
       "kev_count": 469,
       "top": [
         {
@@ -4387,8 +4387,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 249,
-      "count_30d": 1430,
+      "count_7d": 254,
+      "count_30d": 1435,
       "kev_count": 14,
       "top": [
         {
@@ -5081,8 +5081,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 130,
-      "count_30d": 964,
+      "count_7d": 131,
+      "count_30d": 965,
       "kev_count": 170,
       "top": [
         {
@@ -7270,7 +7270,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 308,
-      "count_30d": 3144,
+      "count_30d": 3145,
       "kev_count": 289,
       "top": [
         {
@@ -7978,7 +7978,7 @@
       "key": "browser",
       "label": "브라우저",
       "count_7d": 0,
-      "count_30d": 788,
+      "count_30d": 795,
       "kev_count": 113,
       "top": [
         {
@@ -10921,8 +10921,8 @@
     {
       "key": "dev",
       "label": "개발 라이브러리·도구",
-      "count_7d": 0,
-      "count_30d": 50,
+      "count_7d": 12,
+      "count_30d": 62,
       "kev_count": 76,
       "top": [
         {
@@ -11341,348 +11341,326 @@
           "patch_url": "http://www.oracle.com/technetwork/security-advisory/cpujul2016-2881720.html"
         },
         {
-          "id": "CVE-2026-85706",
-          "title": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.7…",
-          "score": 7,
+          "id": "CVE-2026-161288",
+          "title": "Forge, also called node-forge, is a native implementation of Transport Layer…",
+          "score": 9,
           "score_breakdown": {
-            "kev": 50.0,
+            "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 29.2,
+            "epss": 0.1,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -82.0
+            "cvss": 9.1,
+            "decay": -0.2
           },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
           "kev_ransomware": false,
-          "kev_due_date": "2026-09-14",
-          "kev_added_at": "2026-09-11",
-          "published_at": "2026-09-12T12:16:30.473+09:00",
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T08:18:34.02+09:00",
           "poc_count": 0,
-          "epss": 0.97,
-          "epss_percentile": 0.999,
-          "cvss": 10.0,
+          "epss": 0.0048,
+          "epss_percentile": 0.42,
+          "cvss": 9.1,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "GitLab",
+          "primary_product": "Forge",
           "product_family": "dev",
           "attack_types": [
-            "path"
+            "auth"
           ],
           "summary_what": null,
           "fix_versions": [
-            "18.11.12",
-            "19.0.9",
-            "19.1.8",
-            "19.2.6",
-            "19.3.2"
+            "1.4.5"
           ],
-          "patch_url": null
+          "patch_url": "https://github.com/digitalbazaar/forge/commit/75157bcba75996c2aa6cda56fe116cea81ae5d82"
         },
         {
-          "id": "CVE-2026-42018",
-          "title": "JFrog Artifactory could return an internal anonymous-user token to an…",
-          "score": 6,
+          "id": "CVE-2026-161290",
+          "title": "Forge, also called node-forge, is a native implementation of Transport Layer…",
+          "score": 9,
           "score_breakdown": {
-            "kev": 50.0,
+            "kev": 0.0,
             "ransomware": 0.0,
-            "epss": 18.9,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.1,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 9.1, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T08:18:34.24+09:00",
+          "poc_count": 0,
+          "epss": 0.0038,
+          "epss_percentile": 0.33,
+          "cvss": 9.1,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "Forge",
+          "product_family": "dev",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "1.4.5"
+          ],
+          "patch_url": "https://github.com/digitalbazaar/forge/commit/0653709cb4f512a40cc41973a04fc16dbff6c65f"
+        },
+        {
+          "id": "CVE-2026-161315",
+          "title": "Forge, also called node-forge, is a native implementation of Transport Layer…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
             "cvss": 7.5,
-            "decay": -70.4
+            "decay": -0.2
           },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
           "kev_ransomware": false,
-          "kev_due_date": "2026-09-25",
-          "kev_added_at": "2026-09-11",
-          "published_at": "2026-08-13T03:17:29.473+09:00",
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T08:18:36.08+09:00",
           "poc_count": 0,
-          "epss": 0.63,
-          "epss_percentile": 0.993,
+          "epss": 0.0056,
+          "epss_percentile": 0.47,
           "cvss": 7.5,
           "cvss_version": "3.1",
           "severity": "HIGH",
-          "primary_product": "JFrog Artifactory",
-          "product_family": "dev",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "7.111.20",
-            "7.117.27",
-            "7.125.19",
-            "7.133.28",
-            "7.146.8"
-          ],
-          "patch_url": "https://docs.jfrog.com/releases/docs/jfrog-security-advisories"
-        },
-        {
-          "id": "CVE-2026-146635",
-          "title": "supertokens-python before 0.29.3, 0.30.4, and 0.31.4 contains an open redirect…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -3.8
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T00:22:52.407+09:00",
-          "poc_count": 0,
-          "epss": 0.0066,
-          "epss_percentile": 0.53,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Supertokens",
+          "primary_product": "Forge",
           "product_family": "dev",
           "attack_types": [
             "other"
           ],
           "summary_what": null,
           "fix_versions": [
-            "0.29.3",
-            "0.30.4",
-            "0.31.4"
+            "1.4.5"
           ],
-          "patch_url": "https://github.com/supertokens/supertokens-python/commit/633ccae0baa6dc52032b3a3c7d08e04fb9afb835"
+          "patch_url": "https://github.com/digitalbazaar/forge/commit/1ae944440ba1e58814078fea270915971cf94f84"
         },
         {
-          "id": "CVE-2026-146634",
-          "title": "supertokens-node before 22.1.2, 23.1.1, and 24.0.4 contains an open redirect…",
-          "score": 6,
+          "id": "CVE-2026-161287",
+          "title": "Forge, also called node-forge, is a native implementation of Transport Layer…",
+          "score": 8,
           "score_breakdown": {
             "kev": 0.0,
             "ransomware": 0.0,
             "epss": 0.2,
             "news": 0.0,
             "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -3.8
+            "cvss": 7.5,
+            "decay": -0.2
           },
-          "why_now": "CVSS 9.3, 최근 공개",
+          "why_now": "CVSS 7.5, 최근 공개",
           "is_kev": false,
           "kev_ransomware": false,
           "kev_due_date": null,
           "kev_added_at": null,
-          "published_at": "2026-12-08T00:22:52.19+09:00",
+          "published_at": "2026-12-29T08:18:33.797+09:00",
           "poc_count": 0,
-          "epss": 0.0067,
-          "epss_percentile": 0.53,
-          "cvss": 9.3,
+          "epss": 0.0050,
+          "epss_percentile": 0.44,
+          "cvss": 7.5,
           "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Supertokens",
+          "severity": "HIGH",
+          "primary_product": "Forge",
           "product_family": "dev",
           "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "22.1.2",
-            "23.1.1",
-            "24.0.4"
-          ],
-          "patch_url": "https://github.com/supertokens/supertokens-node/commit/e1907c925bfda240efbf7a80a64681b207c69cd9"
-        },
-        {
-          "id": "CVE-2026-146636",
-          "title": "supertokens-golang before 0.26.1 contains an open redirect vulnerability in…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -3.8
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-08T00:22:52.607+09:00",
-          "poc_count": 0,
-          "epss": 0.0064,
-          "epss_percentile": 0.52,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Supertokens",
-          "product_family": "dev",
-          "attack_types": [
-            "other"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "0.26.1"
-          ],
-          "patch_url": "https://github.com/supertokens/supertokens-golang/commit/37e2e13cc80a1380f7a884e49efa345ac94ff44d"
-        },
-        {
-          "id": "CVE-2026-82329",
-          "title": "JFrog Artifactory contains an authentication weakness that, under default…",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 27.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -81.8
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-09-05",
-          "kev_added_at": "2026-09-02",
-          "published_at": "2026-08-29T05:20:21.293+09:00",
-          "poc_count": 0,
-          "epss": 0.92,
-          "epss_percentile": 0.999,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "JFrog Artifactory",
-          "product_family": "dev",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "7.111.21",
-            "7.117.28",
-            "7.125.20",
-            "7.133.29",
-            "7.146.38",
-            "7.161.20"
-          ],
-          "patch_url": "https://docs.jfrog.com/releases/docs/jfrog-security-advisories"
-        },
-        {
-          "id": "CVE-2026-110264",
-          "title": "An issue has been discovered in GitLab CE/EE affecting all versions from 7.0…",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 16.6,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 10.0,
-            "decay": -21.2
-          },
-          "why_now": "30일 내 악용 확률 상위 1%",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-10-22T10:16:57.603+09:00",
-          "poc_count": 0,
-          "epss": 0.55,
-          "epss_percentile": 0.991,
-          "cvss": 10.0,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "GitLab",
-          "product_family": "dev",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "18.11.13",
-            "19.0.10",
-            "19.1.9",
-            "19.2.9",
-            "19.3.6",
-            "19.4.3"
-          ],
-          "patch_url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/"
-        },
-        {
-          "id": "CVE-2026-133644",
-          "title": "Incorrect authorization vulnerability in Apache Struts",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -5.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-30T21:18:02.86+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.68,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Apache Struts",
-          "product_family": "dev",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "7.5.0"
-          ],
-          "patch_url": "https://cwiki.apache.org/confluence/display/WW/S2-088"
-        },
-        {
-          "id": "CVE-2026-133649",
-          "title": "Incorrect authorization vulnerability in Apache Struts",
-          "score": 5,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -5.0
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-11-30T20:17:43.713+09:00",
-          "poc_count": 0,
-          "epss": 0.011,
-          "epss_percentile": 0.67,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "Apache Struts",
-          "product_family": "dev",
-          "attack_types": [
-            "auth"
+            "dos"
           ],
           "summary_what": null,
           "fix_versions": [],
-          "patch_url": "https://cwiki.apache.org/confluence/display/WW/S2-079"
+          "patch_url": "https://github.com/digitalbazaar/forge/commit/7eac9a33f64075c0f5699fea60a2c491f5a957cf"
+        },
+        {
+          "id": "CVE-2026-161317",
+          "title": "Forge, also called node-forge, is a native implementation of Transport Layer…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.5,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 7.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T08:18:36.463+09:00",
+          "poc_count": 0,
+          "epss": 0.0042,
+          "epss_percentile": 0.37,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Forge",
+          "product_family": "dev",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "1.4.5"
+          ],
+          "patch_url": "https://github.com/digitalbazaar/forge/commit/f83026aa68130c22a1e43eff5c7dedd3d8480229"
+        },
+        {
+          "id": "CVE-2026-161320",
+          "title": "Forge, also called node-forge, is a native implementation of Transport Layer…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 7.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T08:18:37.043+09:00",
+          "poc_count": 0,
+          "epss": 0.0038,
+          "epss_percentile": 0.33,
+          "cvss": 7.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Forge",
+          "product_family": "dev",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "1.4.5"
+          ],
+          "patch_url": "https://github.com/digitalbazaar/forge/commit/3a05ecdd25e4eb4e5d561838d8861b31f7038a2c"
+        },
+        {
+          "id": "CVE-2026-161319",
+          "title": "Forge, also called node-forge, is a native implementation of Transport Layer…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 7.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T08:18:36.853+09:00",
+          "poc_count": 0,
+          "epss": 0.0038,
+          "epss_percentile": 0.33,
+          "cvss": 7.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Forge",
+          "product_family": "dev",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "1.4.5"
+          ],
+          "patch_url": "https://github.com/digitalbazaar/forge/commit/3150ff55e7ec58784b4202629b416462c3a97317"
+        },
+        {
+          "id": "CVE-2026-161318",
+          "title": "Forge, also called node-forge, is a native implementation of Transport Layer…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 7.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T08:18:36.657+09:00",
+          "poc_count": 0,
+          "epss": 0.0039,
+          "epss_percentile": 0.34,
+          "cvss": 7.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Forge",
+          "product_family": "dev",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "1.4.5"
+          ],
+          "patch_url": "https://github.com/digitalbazaar/forge/commit/ad1e0a403df78e08f8fa63bc6f52bc6627bf70e6"
+        },
+        {
+          "id": "CVE-2026-159117",
+          "title": "Forge, also called node-forge, is a native implementation of Transport Layer…",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.1,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 7.4,
+            "decay": -0.2
+          },
+          "why_now": "CVSS 7.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-29T02:24:42.887+09:00",
+          "poc_count": 0,
+          "epss": 0.0026,
+          "epss_percentile": 0.18,
+          "cvss": 7.4,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": "Forge",
+          "product_family": "dev",
+          "attack_types": [
+            "other"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "1.5.0"
+          ],
+          "patch_url": "https://github.com/digitalbazaar/forge/commit/9e6e469120a3924fbc4ff7f20c8a4e04517b2503"
         }
       ]
     },
@@ -13110,7 +13088,7 @@
       "key": "mobile",
       "label": "모바일",
       "count_7d": 0,
-      "count_30d": 172,
+      "count_30d": 175,
       "kev_count": 102,
       "top": [
         {
@@ -13324,6 +13302,79 @@
           ],
           "summary_what": null,
           "fix_versions": [
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "id": "CVE-2026-132555",
+          "title": "A use after free issue was addressed with improved memory management",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -3.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:39.44+09:00",
+          "poc_count": 0,
+          "epss": 0.0096,
+          "epss_percentile": 0.63,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "27.3"
+          ],
+          "patch_url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "id": "CVE-2026-132541",
+          "title": "A session management issue was addressed with improved checks",
+          "score": 7,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.3,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": -3.0
+          },
+          "why_now": "CVSS 9.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-15T07:18:37.713+09:00",
+          "poc_count": 0,
+          "epss": 0.0089,
+          "epss_percentile": 0.61,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "iOS·iPadOS",
+          "product_family": "mobile",
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": null,
+          "fix_versions": [
+            "26.7.4",
             "27.3"
           ],
           "patch_url": "https://support.apple.com/en-us/150141"
@@ -13770,80 +13821,6 @@
             "27.2"
           ],
           "patch_url": "https://support.apple.com/en-us/149230"
-        },
-        {
-          "id": "CVE-2026-112650",
-          "title": "An out-of-bounds write issue was addressed with improved input validation",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -2.6
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:06.03+09:00",
-          "poc_count": 0,
-          "epss": 0.0047,
-          "epss_percentile": 0.41,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "iOS·iPadOS",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "26.7.2",
-            "27.2"
-          ],
-          "patch_url": "https://support.apple.com/en-us/149227"
-        },
-        {
-          "id": "CVE-2026-112649",
-          "title": "An out-of-bounds write issue was addressed with improved input validation",
-          "score": 6,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.1,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.8,
-            "decay": -2.6
-          },
-          "why_now": "CVSS 8.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-15T07:18:05.92+09:00",
-          "poc_count": 0,
-          "epss": 0.0047,
-          "epss_percentile": 0.41,
-          "cvss": 8.8,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": "iOS·iPadOS",
-          "product_family": "mobile",
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "26.7.2",
-            "27.2"
-          ],
-          "patch_url": "https://support.apple.com/en-us/149227"
         }
       ]
     },
