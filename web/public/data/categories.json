@@ -745,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 265,
-      "count_30d": 1604,
+      "count_7d": 266,
+      "count_30d": 1605,
       "kev_count": 330,
       "top": [
         {
@@ -1497,8 +1497,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 321,
-      "count_30d": 2207,
+      "count_7d": 324,
+      "count_30d": 2210,
       "kev_count": 36,
       "top": [
         {
@@ -1923,6 +1923,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-160904",
+          "title": "Joomla Extension - astroidframe.work - Stored XSS through the title of the Map…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.4,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.4, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2027-01-01T02:18:05.77+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.4,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-160905",
+          "title": "Joomla Extension - astroidframe.work - Stored XSS through javascript: links in…",
+          "score": 8,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.3,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.3, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2027-01-01T02:18:05.9+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.3,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "xss"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-116495",
           "title": "The Real Cookie Banner: GDPR & ePrivacy Cookie Consent WordPress plugin before…",
           "score": 8,
@@ -2125,83 +2193,15 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-158278",
-          "title": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.3,
-            "decay": -1.6
-          },
-          "why_now": "CVSS 9.3, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-23T08:18:37.67+09:00",
-          "poc_count": 0,
-          "epss": 0.0057,
-          "epss_percentile": 0.48,
-          "cvss": 9.3,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-160674",
-          "title": "The Magic Cloud OAuth module before 1.0.1 contains a cross-site scripting and…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.2,
-            "decay": -0.5
-          },
-          "why_now": "CVSS 8.2, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-28T11:19:24.26+09:00",
-          "poc_count": 0,
-          "epss": 0.0064,
-          "epss_percentile": 0.51,
-          "cvss": 8.2,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "xss"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 756,
-      "count_30d": 4740,
-      "kev_count": 297,
+      "count_7d": 765,
+      "count_30d": 4749,
+      "kev_count": 298,
       "top": [
         {
           "id": "CVE-2022-0342",
@@ -2277,6 +2277,40 @@
             "15.2.3"
           ],
           "patch_url": "https://github.com/vercel/next.js/commit/52a078da3884efe6501613c7834a3d02a91676d2"
+        },
+        {
+          "id": "CVE-2026-160777",
+          "title": "인증 우회 취약점으로 익명 공격자가 관리자 API 애플리케이션을 만들고, 관리자 비밀번호를 재설정하거나 티켓을 삭제할 수 있습니다",
+          "score": 60,
+          "score_breakdown": {
+            "kev": 50.0,
+            "ransomware": 0.0,
+            "epss": 0.4,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.8,
+            "decay": 0.0
+          },
+          "why_now": "CISA 악용 목록 등재",
+          "is_kev": true,
+          "kev_ransomware": false,
+          "kev_due_date": "2027-01-03",
+          "kev_added_at": "2026-12-31",
+          "published_at": "2026-12-29T07:19:27.153+09:00",
+          "poc_count": 0,
+          "epss": 0.014,
+          "epss_percentile": 0.74,
+          "cvss": 9.8,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": "HaloPSA",
+          "product_family": null,
+          "attack_types": [
+            "auth"
+          ],
+          "summary_what": "인증 우회 취약점으로 익명 공격자가 관리자 API 애플리케이션을 만들고, 관리자 비밀번호를 재설정하거나 티켓을 삭제할 수 있습니다.",
+          "fix_versions": [],
+          "patch_url": null
         },
         {
           "id": "CVE-2026-107101",
@@ -2895,40 +2929,6 @@
             "9.3.0.35057"
           ],
           "patch_url": "https://www.veeam.com/kb4893"
-        },
-        {
-          "id": "CVE-2026-41225",
-          "title": "iControl REST 취약점으로, Manager 이상 권한을 가진 인증된 공격자가 설정 객체를 만들어 임의 명령을 실행할 수 있습니다",
-          "score": 42,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -17.4
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-12-19",
-          "kev_added_at": "2026-12-16",
-          "published_at": "2026-05-14T01:16:44.777+09:00",
-          "poc_count": 0,
-          "epss": 0.0088,
-          "epss_percentile": 0.61,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": "F5 BIG-IP",
-          "product_family": "network",
-          "attack_types": [
-            "auth"
-          ],
-          "summary_what": "iControl REST 취약점으로, Manager 이상 권한을 가진 인증된 공격자가 설정 객체를 만들어 임의 명령을 실행할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": "https://my.f5.com/manage/s/article/K000160916"
         }
       ]
     },
@@ -3645,8 +3645,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 144,
-      "count_30d": 3087,
+      "count_7d": 148,
+      "count_30d": 3091,
       "kev_count": 469,
       "top": [
         {
@@ -5080,8 +5080,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 125,
-      "count_30d": 923,
+      "count_7d": 126,
+      "count_30d": 924,
       "kev_count": 170,
       "top": [
         {
@@ -6506,8 +6506,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 463,
-      "count_30d": 2641,
+      "count_7d": 465,
+      "count_30d": 2643,
       "kev_count": 248,
       "top": [
         {
@@ -12383,8 +12383,8 @@
     {
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
-      "count_7d": 12,
-      "count_30d": 148,
+      "count_7d": 13,
+      "count_30d": 149,
       "kev_count": 143,
       "top": [
         {
