@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 223,
-      "count_30d": 1187,
+      "count_7d": 224,
+      "count_30d": 1188,
       "kev_count": 347,
       "top": [
         {
@@ -745,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 266,
-      "count_30d": 1605,
+      "count_7d": 268,
+      "count_30d": 1607,
       "kev_count": 330,
       "top": [
         {
@@ -1497,8 +1497,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 324,
-      "count_30d": 2210,
+      "count_7d": 329,
+      "count_30d": 2215,
       "kev_count": 36,
       "top": [
         {
@@ -2199,8 +2199,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 765,
-      "count_30d": 4749,
+      "count_7d": 784,
+      "count_30d": 4768,
       "kev_count": 298,
       "top": [
         {
@@ -2303,14 +2303,17 @@
           "cvss": 9.8,
           "cvss_version": "3.1",
           "severity": "CRITICAL",
-          "primary_product": "HaloPSA",
+          "primary_product": "Halopsa",
           "product_family": null,
           "attack_types": [
             "auth"
           ],
           "summary_what": "인증 우회 취약점으로 익명 공격자가 관리자 API 애플리케이션을 만들고, 관리자 비밀번호를 재설정하거나 티켓을 삭제할 수 있습니다.",
-          "fix_versions": [],
-          "patch_url": null
+          "fix_versions": [
+            "2.250.115",
+            "2.264.9"
+          ],
+          "patch_url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
         },
         {
           "id": "CVE-2026-107101",
@@ -2935,8 +2938,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 84,
-      "count_30d": 826,
+      "count_7d": 86,
+      "count_30d": 828,
       "kev_count": 29,
       "top": [
         {
@@ -3645,8 +3648,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 148,
-      "count_30d": 3091,
+      "count_7d": 151,
+      "count_30d": 3094,
       "kev_count": 469,
       "top": [
         {
@@ -4386,8 +4389,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 248,
-      "count_30d": 1381,
+      "count_7d": 249,
+      "count_30d": 1382,
       "kev_count": 14,
       "top": [
         {
@@ -5080,8 +5083,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 126,
-      "count_30d": 924,
+      "count_7d": 128,
+      "count_30d": 926,
       "kev_count": 170,
       "top": [
         {
@@ -5802,8 +5805,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 105,
-      "count_30d": 741,
+      "count_7d": 106,
+      "count_30d": 742,
       "kev_count": 38,
       "top": [
         {
@@ -6506,8 +6509,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 465,
-      "count_30d": 2643,
+      "count_7d": 474,
+      "count_30d": 2652,
       "kev_count": 248,
       "top": [
         {

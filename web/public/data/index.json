@@ -216,14 +216,17 @@
     "cvss": 9.8,
     "cvss_version": "3.1",
     "severity": "CRITICAL",
-    "primary_product": "HaloPSA",
+    "primary_product": "Halopsa",
     "product_family": null,
     "attack_types": [
       "auth"
     ],
     "summary_what": "인증 우회 취약점으로 익명 공격자가 관리자 API 애플리케이션을 만들고, 관리자 비밀번호를 재설정하거나 티켓을 삭제할 수 있습니다.",
-    "fix_versions": [],
-    "patch_url": null
+    "fix_versions": [
+      "2.250.115",
+      "2.264.9"
+    ],
+    "patch_url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
   },
   {
     "id": "CVE-2026-142748",
