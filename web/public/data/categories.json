@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 188,
-      "count_30d": 1178,
+      "count_7d": 206,
+      "count_30d": 1196,
       "kev_count": 347,
       "top": [
         {
@@ -745,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 245,
-      "count_30d": 1603,
+      "count_7d": 265,
+      "count_30d": 1623,
       "kev_count": 330,
       "top": [
         {
@@ -1497,8 +1497,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 287,
-      "count_30d": 2200,
+      "count_7d": 290,
+      "count_30d": 2203,
       "kev_count": 36,
       "top": [
         {
@@ -2199,8 +2199,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 769,
-      "count_30d": 4858,
+      "count_7d": 773,
+      "count_30d": 4862,
       "kev_count": 297,
       "top": [
         {
@@ -3646,8 +3646,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 165,
-      "count_30d": 3146,
+      "count_7d": 167,
+      "count_30d": 3148,
       "kev_count": 469,
       "top": [
         {
@@ -4213,6 +4213,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-162635",
+          "title": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 10.0,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 10.0, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-31T15:18:18.03+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 10.0,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "memory"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-162129",
           "title": "A security flaw has been discovered in Vantiva SBG10 9.1.103AA72",
           "score": 10,
@@ -4347,48 +4381,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-155555",
-          "title": "Template::Stash::XS versions before 3.107 for Perl read freed memory when a…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -0.2
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-29T07:19:23.487+09:00",
-          "poc_count": 0,
-          "epss": 0.012,
-          "epss_percentile": 0.68,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "memory"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 254,
-      "count_30d": 1435,
+      "count_7d": 257,
+      "count_30d": 1438,
       "kev_count": 14,
       "top": [
         {
@@ -5081,8 +5081,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 131,
-      "count_30d": 965,
+      "count_7d": 132,
+      "count_30d": 966,
       "kev_count": 170,
       "top": [
         {
@@ -5803,8 +5803,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 108,
-      "count_30d": 777,
+      "count_7d": 110,
+      "count_30d": 779,
       "kev_count": 38,
       "top": [
         {
@@ -6231,6 +6231,74 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-159880",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in WS Form WS Form LITE ws-form…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-31T16:18:41.477+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-159843",
+          "title": "Cross-Site Request Forgery (CSRF) vulnerability in codepeople Calculated Fields…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.8,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.8, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2026-12-31T16:18:40.747+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.8,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "request_forgery"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-159720",
           "title": "Cross-Site Request Forgery (CSRF) vulnerability in Cusmin Absolutely Glamorous…",
           "score": 9,
@@ -6433,82 +6501,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-11599",
-          "title": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.9,
-            "decay": -1.6
-          },
-          "why_now": "CVSS 9.9, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-22T21:19:18.833+09:00",
-          "poc_count": 0,
-          "epss": 0.0064,
-          "epss_percentile": 0.52,
-          "cvss": 9.9,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-160888",
-          "title": "Jarvis Registry before asc0.6.0 contains a server-side request forgery…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.2,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 8.5,
-            "decay": -0.3
-          },
-          "why_now": "CVSS 8.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-29T01:20:03.543+09:00",
-          "poc_count": 0,
-          "epss": 0.0072,
-          "epss_percentile": 0.55,
-          "cvss": 8.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "request_forgery"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 489,
-      "count_30d": 2743,
+      "count_7d": 490,
+      "count_30d": 2744,
       "kev_count": 248,
       "top": [
         {
@@ -9457,8 +9457,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 393,
-      "count_30d": 2527,
+      "count_7d": 400,
+      "count_30d": 2534,
       "kev_count": 27,
       "top": [
         {
