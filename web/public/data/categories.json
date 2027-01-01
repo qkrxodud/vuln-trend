@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 227,
-      "count_30d": 1191,
+      "count_7d": 231,
+      "count_30d": 1195,
       "kev_count": 347,
       "top": [
         {
@@ -745,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 272,
-      "count_30d": 1611,
+      "count_7d": 282,
+      "count_30d": 1621,
       "kev_count": 330,
       "top": [
         {
@@ -1497,8 +1497,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 330,
-      "count_30d": 2216,
+      "count_7d": 335,
+      "count_30d": 2221,
       "kev_count": 36,
       "top": [
         {
@@ -2199,8 +2199,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 788,
-      "count_30d": 4772,
+      "count_7d": 813,
+      "count_30d": 4797,
       "kev_count": 298,
       "top": [
         {
@@ -2938,8 +2938,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 86,
-      "count_30d": 828,
+      "count_7d": 91,
+      "count_30d": 833,
       "kev_count": 29,
       "top": [
         {
@@ -3648,8 +3648,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 164,
-      "count_30d": 3107,
+      "count_7d": 172,
+      "count_30d": 3115,
       "kev_count": 469,
       "top": [
         {
@@ -4389,8 +4389,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 260,
-      "count_30d": 1393,
+      "count_7d": 271,
+      "count_30d": 1404,
       "kev_count": 14,
       "top": [
         {
@@ -4737,6 +4737,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-138584",
+          "title": "Pexip Infinity before 42.2 is affected by improper input validation that allows…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.6,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.6, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2027-01-01T16:18:08.27+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.6,
+          "cvss_version": "3.1",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-107233",
           "title": "Improper Input Validation vulnerability in Apache Mynewt mcumgr device…",
           "score": 9,
@@ -5043,48 +5077,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-162591",
-          "title": "python-textile (textile) before version 4.0.7 contains a regular expression…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 7.5,
-            "decay": -0.1
-          },
-          "why_now": "CVSS 7.5, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-31T01:19:27.283+09:00",
-          "poc_count": 0,
-          "epss": 0.010,
-          "epss_percentile": 0.65,
-          "cvss": 7.5,
-          "cvss_version": "3.1",
-          "severity": "HIGH",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 128,
-      "count_30d": 926,
+      "count_7d": 139,
+      "count_30d": 937,
       "kev_count": 170,
       "top": [
         {
@@ -5805,8 +5805,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 107,
-      "count_30d": 743,
+      "count_7d": 111,
+      "count_30d": 747,
       "kev_count": 38,
       "top": [
         {
@@ -6509,8 +6509,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 482,
-      "count_30d": 2660,
+      "count_7d": 520,
+      "count_30d": 2698,
       "kev_count": 248,
       "top": [
         {
