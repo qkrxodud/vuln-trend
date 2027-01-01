@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 232,
-      "count_30d": 1196,
+      "count_7d": 221,
+      "count_30d": 1142,
       "kev_count": 347,
       "top": [
         {
@@ -745,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 284,
-      "count_30d": 1623,
+      "count_7d": 272,
+      "count_30d": 1536,
       "kev_count": 330,
       "top": [
         {
@@ -1497,8 +1497,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 351,
-      "count_30d": 2237,
+      "count_7d": 331,
+      "count_30d": 2174,
       "kev_count": 36,
       "top": [
         {
@@ -2199,8 +2199,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 820,
-      "count_30d": 4804,
+      "count_7d": 763,
+      "count_30d": 4596,
       "kev_count": 299,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 91,
-      "count_30d": 833,
+      "count_7d": 85,
+      "count_30d": 789,
       "kev_count": 29,
       "top": [
         {
@@ -3646,8 +3646,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 172,
-      "count_30d": 3115,
+      "count_7d": 169,
+      "count_30d": 3062,
       "kev_count": 469,
       "top": [
         {
@@ -4387,8 +4387,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 274,
-      "count_30d": 1407,
+      "count_7d": 261,
+      "count_30d": 1331,
       "kev_count": 14,
       "top": [
         {
@@ -5081,8 +5081,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 140,
-      "count_30d": 938,
+      "count_7d": 139,
+      "count_30d": 883,
       "kev_count": 170,
       "top": [
         {
@@ -5803,8 +5803,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 115,
-      "count_30d": 751,
+      "count_7d": 104,
+      "count_30d": 696,
       "kev_count": 38,
       "top": [
         {
@@ -6507,8 +6507,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 521,
-      "count_30d": 2699,
+      "count_7d": 498,
+      "count_30d": 2561,
       "kev_count": 248,
       "top": [
         {
@@ -7270,7 +7270,7 @@
       "key": "os",
       "label": "운영체제",
       "count_7d": 308,
-      "count_30d": 3144,
+      "count_30d": 2521,
       "kev_count": 289,
       "top": [
         {
@@ -9457,8 +9457,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 454,
-      "count_30d": 2570,
+      "count_7d": 422,
+      "count_30d": 2542,
       "kev_count": 27,
       "top": [
         {
@@ -9699,6 +9699,41 @@
           "product_family": "web_cms",
           "attack_types": [
             "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
+          "id": "CVE-2026-160013",
+          "title": "Improper Control of Generation of Code ('Code Injection') vulnerability in…",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2027-01-01T23:18:42.44+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": "web_cms",
+          "attack_types": [
+            "rce",
+            "injection"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -10142,40 +10177,6 @@
           "product_family": "web_cms",
           "attack_types": [
             "injection"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
-        },
-        {
-          "id": "CVE-2026-124824",
-          "title": "The IndyPress WordPress plugin through 1.1.0 does not properly validate the…",
-          "score": 9,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.8,
-            "decay": -1.1
-          },
-          "why_now": "CVSS 9.8, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-27T15:18:04.073+09:00",
-          "poc_count": 0,
-          "epss": 0.013,
-          "epss_percentile": 0.71,
-          "cvss": 9.8,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": "web_cms",
-          "attack_types": [
-            "path"
           ],
           "summary_what": null,
           "fix_versions": [],
@@ -10922,7 +10923,7 @@
       "key": "dev",
       "label": "개발 라이브러리·도구",
       "count_7d": 12,
-      "count_30d": 49,
+      "count_30d": 48,
       "kev_count": 76,
       "top": [
         {
@@ -12385,7 +12386,7 @@
       "key": "ics_iot",
       "label": "산업제어·IoT·펌웨어",
       "count_7d": 13,
-      "count_30d": 149,
+      "count_30d": 144,
       "kev_count": 143,
       "top": [
         {
