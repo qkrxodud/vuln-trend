@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 224,
-      "count_30d": 1145,
+      "count_7d": 228,
+      "count_30d": 1149,
       "kev_count": 347,
       "top": [
         {
@@ -745,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 276,
-      "count_30d": 1540,
+      "count_7d": 282,
+      "count_30d": 1546,
       "kev_count": 330,
       "top": [
         {
@@ -1497,8 +1497,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 336,
-      "count_30d": 2179,
+      "count_7d": 340,
+      "count_30d": 2183,
       "kev_count": 36,
       "top": [
         {
@@ -2199,8 +2199,8 @@
     {
       "key": "auth",
       "label": "인증·권한 우회",
-      "count_7d": 789,
-      "count_30d": 4622,
+      "count_7d": 803,
+      "count_30d": 4636,
       "kev_count": 299,
       "top": [
         {
@@ -2936,8 +2936,8 @@
     {
       "key": "info",
       "label": "정보 노출",
-      "count_7d": 87,
-      "count_30d": 791,
+      "count_7d": 88,
+      "count_30d": 792,
       "kev_count": 29,
       "top": [
         {
@@ -3646,8 +3646,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 173,
-      "count_30d": 3066,
+      "count_7d": 197,
+      "count_30d": 3090,
       "kev_count": 469,
       "top": [
         {
@@ -4387,8 +4387,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 263,
-      "count_30d": 1333,
+      "count_7d": 268,
+      "count_30d": 1338,
       "kev_count": 14,
       "top": [
         {
@@ -4735,6 +4735,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-82374",
+          "title": "ZNC 1.7.0 before 1.10.3 has a NULL Pointer Dereference vulnerability in the…",
+          "score": 9,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 8.5,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 8.5, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2027-01-02T13:18:17.88+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 8.5,
+          "cvss_version": "4.0",
+          "severity": "HIGH",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "dos"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-160279",
           "title": "Mojo::DOM versions before 9.56 for Perl allow CPU exhaustion via long runs of…",
           "score": 8,
@@ -5041,48 +5075,14 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2026-118033",
-          "title": "An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of…",
-          "score": 8,
-          "score_breakdown": {
-            "kev": 0.0,
-            "ransomware": 0.0,
-            "epss": 0.3,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 9.1,
-            "decay": -1.6
-          },
-          "why_now": "CVSS 9.1, 최근 공개",
-          "is_kev": false,
-          "kev_ransomware": false,
-          "kev_due_date": null,
-          "kev_added_at": null,
-          "published_at": "2026-12-24T06:18:37.523+09:00",
-          "poc_count": 0,
-          "epss": 0.0089,
-          "epss_percentile": 0.61,
-          "cvss": 9.1,
-          "cvss_version": "3.1",
-          "severity": "CRITICAL",
-          "primary_product": null,
-          "product_family": null,
-          "attack_types": [
-            "dos"
-          ],
-          "summary_what": null,
-          "fix_versions": [],
-          "patch_url": null
         }
       ]
     },
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 151,
-      "count_30d": 895,
+      "count_7d": 154,
+      "count_30d": 898,
       "kev_count": 170,
       "top": [
         {
@@ -5803,8 +5803,8 @@
     {
       "key": "request_forgery",
       "label": "요청 위조(CSRF·SSRF)",
-      "count_7d": 111,
-      "count_30d": 703,
+      "count_7d": 112,
+      "count_30d": 704,
       "kev_count": 38,
       "top": [
         {
@@ -6507,8 +6507,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 510,
-      "count_30d": 2573,
+      "count_7d": 527,
+      "count_30d": 2590,
       "kev_count": 248,
       "top": [
         {
