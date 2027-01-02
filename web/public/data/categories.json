@@ -3,8 +3,8 @@
     {
       "key": "rce",
       "label": "원격 코드 실행",
-      "count_7d": 228,
-      "count_30d": 1149,
+      "count_7d": 229,
+      "count_30d": 1150,
       "kev_count": 347,
       "top": [
         {
@@ -745,8 +745,8 @@
     {
       "key": "injection",
       "label": "주입(SQL·명령)",
-      "count_7d": 282,
-      "count_30d": 1546,
+      "count_7d": 283,
+      "count_30d": 1547,
       "kev_count": 330,
       "top": [
         {
@@ -1497,8 +1497,8 @@
     {
       "key": "xss",
       "label": "크로스 사이트 스크립팅",
-      "count_7d": 340,
-      "count_30d": 2183,
+      "count_7d": 341,
+      "count_30d": 2184,
       "kev_count": 36,
       "top": [
         {
@@ -3646,8 +3646,8 @@
     {
       "key": "memory",
       "label": "메모리 손상",
-      "count_7d": 197,
-      "count_30d": 3090,
+      "count_7d": 199,
+      "count_30d": 3092,
       "kev_count": 469,
       "top": [
         {
@@ -4387,8 +4387,8 @@
     {
       "key": "dos",
       "label": "서비스 거부",
-      "count_7d": 268,
-      "count_30d": 1338,
+      "count_7d": 269,
+      "count_30d": 1339,
       "kev_count": 14,
       "top": [
         {
@@ -5081,8 +5081,8 @@
     {
       "key": "path",
       "label": "경로 조작·파일 업로드",
-      "count_7d": 154,
-      "count_30d": 898,
+      "count_7d": 155,
+      "count_30d": 899,
       "kev_count": 170,
       "top": [
         {
@@ -5660,6 +5660,40 @@
           "patch_url": null
         },
         {
+          "id": "CVE-2026-163814",
+          "title": "A weakness has been identified in TRENDnet TEW-752DRU 1.03B01",
+          "score": 10,
+          "score_breakdown": {
+            "kev": 0.0,
+            "ransomware": 0.0,
+            "epss": 0.0,
+            "news": 0.0,
+            "poc": 0.0,
+            "cvss": 9.9,
+            "decay": 0.0
+          },
+          "why_now": "CVSS 9.9, 최근 공개",
+          "is_kev": false,
+          "kev_ransomware": false,
+          "kev_due_date": null,
+          "kev_added_at": null,
+          "published_at": "2027-01-02T15:18:04.67+09:00",
+          "poc_count": 0,
+          "epss": null,
+          "epss_percentile": null,
+          "cvss": 9.9,
+          "cvss_version": "3.1",
+          "severity": "CRITICAL",
+          "primary_product": null,
+          "product_family": null,
+          "attack_types": [
+            "path"
+          ],
+          "summary_what": null,
+          "fix_versions": [],
+          "patch_url": null
+        },
+        {
           "id": "CVE-2026-147485",
           "title": "Path traversal in Alchemy Phraseanet 4.1.20 and lower allowing an authenticated…",
           "score": 10,
@@ -5760,43 +5794,6 @@
           "summary_what": null,
           "fix_versions": [],
           "patch_url": null
-        },
-        {
-          "id": "CVE-2025-61624",
-          "title": "An Improper Limitation of a Pathname to a Restricted Directory ('Path…",
-          "score": 10,
-          "score_breakdown": {
-            "kev": 50.0,
-            "ransomware": 0.0,
-            "epss": 0.4,
-            "news": 0.0,
-            "poc": 0.0,
-            "cvss": 6.5,
-            "decay": -47.3
-          },
-          "why_now": "CISA 악용 목록 등재",
-          "is_kev": true,
-          "kev_ransomware": false,
-          "kev_due_date": "2026-10-19",
-          "kev_added_at": "2026-10-16",
-          "published_at": "2026-04-15T01:16:31.3+09:00",
-          "poc_count": 0,
-          "epss": 0.014,
-          "epss_percentile": 0.73,
-          "cvss": 6.5,
-          "cvss_version": "3.1",
-          "severity": "MEDIUM",
-          "primary_product": "FortiOS",
-          "product_family": "network",
-          "attack_types": [
-            "path"
-          ],
-          "summary_what": null,
-          "fix_versions": [
-            "7.4.10",
-            "7.6.5"
-          ],
-          "patch_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-122"
         }
       ]
     },
@@ -6507,8 +6504,8 @@
     {
       "key": "other",
       "label": "기타",
-      "count_7d": 527,
-      "count_30d": 2590,
+      "count_7d": 529,
+      "count_30d": 2592,
       "kev_count": 248,
       "top": [
         {
@@ -9457,8 +9454,8 @@
     {
       "key": "web_cms",
       "label": "웹 CMS·플러그인",
-      "count_7d": 427,
-      "count_30d": 2547,
+      "count_7d": 429,
+      "count_30d": 2549,
       "kev_count": 27,
       "top": [
         {
